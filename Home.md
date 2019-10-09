@@ -1,5 +1,5 @@
 Welcome to the under-construction mobagen wiki 
-You will here find 
+You will find 
 
 * How to obtain access to data (currently in [README](https://github.com/folkehelseinstituttet/mobagen/blob/master/README.md))
 * Reference documentation, like 
