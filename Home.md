@@ -1,5 +1,4 @@
-Welcome to the under-construction mobagen wiki 
-You will find 
+Welcome to the under-construction MoBa Genetics wiki. It contains
 
 * How to obtain access to data (currently in [README](https://github.com/folkehelseinstituttet/mobagen/blob/master/README.md))
 * Reference documentation, like 
