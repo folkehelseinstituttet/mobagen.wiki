@@ -1,2 +1,6 @@
-### I am still waiting for my access or my data. When will I get it?
-Her kan maria skrive noe passende
+## Where can i get more help/info?
+### Slack
+Slack is an instant messaging app widely used. You will find information on how to a specially created 'channel' on [the README file](https://github.com/folkehelseinstituttet/mobagen/blob/master/README.md) .
+
+
+
