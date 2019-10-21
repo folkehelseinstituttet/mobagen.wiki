@@ -1,24 +1,43 @@
 This page is so much under construction - you should not even use it. Yet :-)
 
-Assuming that you are working at/from FHI/NIPH here are what you need to do to connect and use Hunt Cloud. You will probably do this only once - so follow the instructions closely - and help update them if they are outdated. https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect describes the steps needed to access data - but described more in detalis as every new member of the team struggles here. 
+This page has currently been tested only for users working from within the infrastructure of the NIPH. Nevertheless, it could be useful for others as well. It us a wrapper on other info found for HuntCloud, but tries to be more tailored to use of the moba data. 
+ 
+Most of the stuff here you will hopefully do only once - so follow the instructions closely - and help update them if they are outdated.
+
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
+**Table of Contents**
+
+- [Preliminaries / paperwork](#preliminaries--paperwork)
+- [Software and setup](#software-and-setup)
+    - [NIPH  preliminaries](#niph--preliminaries)
+        - [Windows](#windows)
+        - [Linux (Ubuntu)](#linux-ubuntu)
+    - [First time login](#first-time-login)
+    - [Later logins](#later-logins)
+    - [Setup of your Hunt Cloud environment](#setup-of-your-hunt-cloud-environment)
+- [General tips once everything is in place](#general-tips-once-everything-is-in-place)
+    - [Issuing commands](#issuing-commands)
+- [Git (or rather Github)](#git-or-rather-github)
+- [Crude and unsorted tips](#crude-and-unsorted-tips)
+
+<!-- markdown-toc end -->
 
 
 
-Preliminaries / paperwork 
+# Preliminaries / paperwork
+If you read this, you have hopefully allready secured access to the data. If not, refer to [this link](https://github.com/folkehelseinstituttet/mobagen/blob/master/README.md)
 The genotype data store on Hunt Cloud are sensitive and thus need special access rights that must be in place before you can do anything. 
-A  Hunt Clod user agreement needs to be signed and approved by the ‘project  owner’ - in our case this is Øyvind.
+Also a Hunt Clod user agreement needs to be signed - (<todo: describe/link)
 
-Software and setup
-This is based on the official docs found at https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect . 
+# Software and setup
 
-When all is done, you will have access to a linux environment where you have superuser privileges. Meaning you can install software from the internet, as well as access moba-data.
-Special notes:
-Signal: I did allow it to read my contacts, but not to become my default sms . I don’t think anyone of these are necessary
+The main source for setting up you connection is [on the official HuntCloud wiki](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) 
+When everything is donee, you will have access to a linux environment where you have a lot of privileges (but not full superuser). You can install a lot of software, as well as access moba-data.
 
 
+## NIPH  preliminaries
 
-NIPH  preliminaries
-
+If you are not superuser/root on your machine, you will need help form one. 
 
 Install OpenVPN client - but do not start it yet
 For Linux you can simply follow instructions from Hunt
@@ -27,10 +46,12 @@ For Windows NHN PC - grab it from Software Center
 
 Once this is done you will be able to follow the instructions on https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect . 
 
-Windows
+### Windows
 After you have placed your .7z file, you should be able to unpack it by right-clicking it and using a ‘pakk ut’ kommand (assuming Norwegian as language)
 <SHOWSTOPPER>: You are not ‘enough administrator’ to complete the description.
-Linux (Ubuntu)
+
+
+### Linux (Ubuntu)
 VPN setup
 You might have to do a “sudo apt-get install p7zip-full” in order to unpack your .7z file
 unpacking: p7zip -d theFileHuntCloudSentYou.7z
@@ -41,25 +62,35 @@ After having started the Network Connections
 Private Key Password  was called User key passwd
 also turned off the defaut (make available to other users )
 
-First time login:
+
+## First time login
 To clarify the readme instructions: You will log on twice, 
 first to a entry-server (might be called harvest-entry) - having no MoBa data
 From there to another server - this one with data.
-Later logins
+## Later logins
 The VPN connection you have made will time out every 12 hours. This mean that you will have to reconnect (using your google authenticator). Do note that if you have long-running sessions depending on vpn, they will crash. Also, if you are working really late hours, it could be a could be a good idea to close/reopen the vpn now and then.
 
 
 Also you are encouraged to follow the ssh instucttions from https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect - permitting you to log into your Hunt Cloud Account/lab without password.
 
 
-Setup of your Hunt Cloud environment
+## Setup of your Hunt Cloud environment
 
 Software to install if not there
 Use ‘which program’ to check if the program (i.e snakemake) is already installed .
 We have sudo privileges, but not for everything.
 snakemake
 sudo apt install snakemake
-Github
+
+
+# General tips once everything is in place
+Once logged into Hunt Cloud - here are some tips
+
+## Issuing commands
+
+Depending on how much of a graphical environment Use terminal byobu (terminal manager) . https://help.ubuntu.com/community/Byobu for shortcuts
+
+# Git (or rather Github)
 If you use github (and you should), you don’t want to type passwords all the time.
 
 https://github.com/SelectionPredisposed/Help/wiki/Hunt-Configuration takes you through this (might be moved).
@@ -87,9 +118,6 @@ Check that you did it right:  git config --global --list
 
 
 
-
-
-
 (Todo: Also check https://help.github.com/en/articles/connecting-to-github-with-ssh i was able to set this up under ubuntu - but have not done it yet on Huntcloud)
 
 Since you have set up SSH ident earlier, make sure you are using it, and not https when talking to github. Here is an example of cloning (getting a local copy) of the repository SelectionPredisposed/mobaGenetics-qc to a subdir of where you are.
@@ -98,11 +126,7 @@ git clone git@github.com:SelectionPredisposed/mobaGenetics-qc.git
 if you are into heavy wiki/documentation editing, the wiki can also be cloned, having a repository like SelectionPredisposed/mobaGenetics-qc.wiki
 
 
-
-General tips
-Once logged into Hunt Cloud - here are some tips
-Use terminal byobu (terminal manager) . https://help.ubuntu.com/community/Byobu for shortcuts
-
+# Crude and unsorted tips
 
 (to be described) Use pip to 
 create your own virtual environment (pip venv)
