@@ -12,12 +12,14 @@ Most of the stuff here you will hopefully do only once - so follow the instructi
     - [NIPH  preliminaries](#niph--preliminaries)
         - [Windows](#windows)
         - [Linux (Ubuntu)](#linux-ubuntu)
+            - [VPN setup](#vpn-setup)
     - [First time login](#first-time-login)
     - [Later logins](#later-logins)
     - [Setup of your Hunt Cloud environment](#setup-of-your-hunt-cloud-environment)
 - [General tips once everything is in place](#general-tips-once-everything-is-in-place)
-    - [Issuing commands](#issuing-commands)
-- [Git (or rather Github)](#git-or-rather-github)
+    - [Getting things done: Issuing commands](#getting-things-done-issuing-commands)
+    - [Git (or rather Github)](#git-or-rather-github)
+        - [Set user/email](#set-useremail)
 - [Crude and unsorted tips](#crude-and-unsorted-tips)
 
 <!-- markdown-toc end -->
