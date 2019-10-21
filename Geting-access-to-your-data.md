@@ -48,25 +48,32 @@ Once this is done you will be able to follow the instructions on https://gitlab.
 
 ### Windows
 After you have placed your .7z file, you should be able to unpack it by right-clicking it and using a ‘pakk ut’ kommand (assuming Norwegian as language)
-<SHOWSTOPPER>: You are not ‘enough administrator’ to complete the description.
+<SHOWSTOPPER>: You are not ‘enough administrator’ to complete the description. Will be described later
 
+And you can now skip to the First time login section!
 
 ### Linux (Ubuntu)
-VPN setup
-You might have to do a “sudo apt-get install p7zip-full” in order to unpack your .7z file
-unpacking: p7zip -d theFileHuntCloudSentYou.7z
-if you have no network icon (sudo apt install openvpn network-manager-openvpn-gnome 
-and then finish the install of (nm-tray)
-After having started the Network Connections
-+ iconf for ADD new connection
-Private Key Password  was called User key passwd
-also turned off the defaut (make available to other users )
+#### VPN setup
+The HuntCloud instructions will carry you all the way through, but if you find yourself with a clean Ubuntu, be prepared to install some of the programs. 
+
+For example, you might have to do a 
+* sudo apt-get install p7zip-full
+in order to unpack your .7z file - as instructed by HuntCloud. 
+
+The instructions also assume you have a network network icon but on a fresh linux installation that might not be present.
+* sudo apt install openvpn network-manager-openvpn-gnome 
+install the Network Manager, but you will need to  finish the install of nm-tray interactively. 
+
+After having started the Network Connections, depending on you version there might be a
+* + iconf for ADD new connection
+* Private Key Password  could be called User key passwd
+
+If multiple users could get access to the machine, some having no business getting to Moba data, also turned off the defaut sharing of the VPN (make available to other users )
 
 
 ## First time login
-To clarify the readme instructions: You will log on twice, 
-first to a entry-server (might be called harvest-entry) - having no MoBa data
-From there to another server - this one with data.
+To clarify the [connection instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect): You will actually log on twice, first to a entry-server (typically called yourlab-entry) - but you will not see MoBa data there. The entry-server is a security device giving you access to your real lab server - and this one will have Moba data.
+Follow the instructions carefully, and unless you are really savvy - do everything as described.
 ## Later logins
 The VPN connection you have made will time out every 12 hours. This mean that you will have to reconnect (using your google authenticator). Do note that if you have long-running sessions depending on vpn, they will crash. Also, if you are working really late hours, it could be a could be a good idea to close/reopen the vpn now and then.
 
@@ -76,54 +83,44 @@ Also you are encouraged to follow the ssh instucttions from https://gitlab.com/h
 
 ## Setup of your Hunt Cloud environment
 
-Software to install if not there
-Use ‘which program’ to check if the program (i.e snakemake) is already installed .
-We have sudo privileges, but not for everything.
-snakemake
-sudo apt install snakemake
+When you get your fresh lab, it will be running on a clean Linux Ubuntu machine. You probably will need to install programs you need, many of those are made available but not installed by Hunt Cloud.
+
+Use ‘which program’ to check if the _program_ (i.e snakemake) is already installed .
+We have sudo privileges, but not for everything. If, for example you like to install snakemake , you would issue
+* sudo apt install snakemake
+
+Examples of Other programs you might need are (
+* R
+* <make a list>
 
 
 # General tips once everything is in place
 Once logged into Hunt Cloud - here are some tips
 
-## Issuing commands
+## Getting things done: Issuing commands
 
 Depending on how much of a graphical environment Use terminal byobu (terminal manager) . https://help.ubuntu.com/community/Byobu for shortcuts
 
-# Git (or rather Github)
-If you use github (and you should), you don’t want to type passwords all the time.
+## Git (or rather Github)
+If you use github or another repository for you files, you don’t want to type passwords all the time.
+Check out https://gitlab.com/huntgenes/hunt-cloud-community/wikis/git for a description of what to do 
 
-https://github.com/SelectionPredisposed/Help/wiki/Hunt-Configuration takes you through this (might be moved).
-You will get error messages while running sh -T git@github.com
-The authenticity of host '[ssh.github.com]:443 ([192.30.253.122]:443)' can't be established.
-RSA key fingerprint is SHA256:nThbg6kXUpJWGl7E1IGOCspRomTxdCARLviKw6E5SY8.
-Are you sure you want to continue connecting (yes/no)? yes
-Warning: Permanently added '[ssh.github.com]:443,[192.30.253.122]:443' (RSA) to the list of known hosts.
-Hi Gutorm! You've successfully authenticated, but GitHub does not provide shell access.
+In addition (?) you might want to tell git who you are:
 
-Seems like the .ssh/config file only needs the first two lines of 
-Host github.com
-  Hostname ssh.github.com
-  Port 443
-  RSAAuthentication yes 
-  IdentityFile ~/.ssh/id_rsa
+### Set user/email
+
+The commands below assumes that you are using only on git server (for example github), with the same username for all repositories.
+* $ git config --global user.email "you@fhi.no"
+* $ git config --global user.name “yourGitName”
+* Check that you did it right:  git config --global --list
 
 
-(CHECK: Are the two final lines necessary?)
+Since you have set up SSH ident earlier, make sure you are using it, and not https when talking to github.
+Here is an example of cloning (getting a local copy) of the repository SelectionPredisposed/mobaGenetics-qc to a subdir of where you are.
 
-Set user/email
-$ git config --global user.email "you@fhi.no"
-$ git config --global user.name “yourGitName”
-Check that you did it right:  git config --global --list
+* git clone git@github.com:SelectionPredisposed/mobaGenetics-qc.git
 
-
-
-(Todo: Also check https://help.github.com/en/articles/connecting-to-github-with-ssh i was able to set this up under ubuntu - but have not done it yet on Huntcloud)
-
-Since you have set up SSH ident earlier, make sure you are using it, and not https when talking to github. Here is an example of cloning (getting a local copy) of the repository SelectionPredisposed/mobaGenetics-qc to a subdir of where you are.
-
-git clone git@github.com:SelectionPredisposed/mobaGenetics-qc.git
-if you are into heavy wiki/documentation editing, the wiki can also be cloned, having a repository like SelectionPredisposed/mobaGenetics-qc.wiki
+If you are into heavy wiki/documentation editing, the github wiki can also be cloned, having a repository like SelectionPredisposed/mobaGenetics-qc.wiki
 
 
 # Crude and unsorted tips
