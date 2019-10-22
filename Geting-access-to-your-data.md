@@ -9,8 +9,10 @@ Most of the stuff here you will hopefully do only once - so follow the instructi
 
 - [Preliminaries / paperwork](#preliminaries--paperwork)
 - [Software and setup](#software-and-setup)
-    - [NIPH  preliminaries](#niph--preliminaries)
+    - [Ekstra instructons/precisions for computers on the NIPH network](#ekstra-instructonsprecisions-for-computers-on-the-niph-network)
         - [Windows](#windows)
+            - [OpenVPN instructions (Windows)](#openvpn-instructions-windows)
+            - [putty instructions (Windows)](#putty-instructions-windows)
         - [Linux (Ubuntu)](#linux-ubuntu)
             - [VPN setup](#vpn-setup)
     - [First time login](#first-time-login)
@@ -20,7 +22,9 @@ Most of the stuff here you will hopefully do only once - so follow the instructi
     - [Getting things done: Issuing commands](#getting-things-done-issuing-commands)
     - [Git (or rather Github)](#git-or-rather-github)
         - [Set user/email](#set-useremail)
-- [Crude and unsorted tips](#crude-and-unsorted-tips)
+    - [Crude and unsorted tips](#crude-and-unsorted-tips)
+        - [Python](#python)
+- [The directory structure](#the-directory-structure)
 
 <!-- markdown-toc end -->
 
@@ -29,37 +33,71 @@ Most of the stuff here you will hopefully do only once - so follow the instructi
 # Preliminaries / paperwork
 If you read this, you have hopefully allready secured access to the data. If not, refer to [this link](https://github.com/folkehelseinstituttet/mobagen/blob/master/README.md)
 The genotype data store on Hunt Cloud are sensitive and thus need special access rights that must be in place before you can do anything. 
-Also a Hunt Clod user agreement needs to be signed - (<todo: describe/link)
+
+Also a Hunt Clod user agreement needs to be signed - (<todo: describe/link>)
 
 # Software and setup
 
-The main source for setting up you connection is [on the official HuntCloud wiki](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) 
+The main source for setting up you connection is [on the official HuntCloud wiki](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) . For Windows, and especially if you have a computer on the NIPH net, be sure to read the instructions below! The most important there is the instructions on how to sort out securities issues connected to not having admin.privileges on your computer. Therefor, these instructions might be relevant for others as well.
 
 When everything is done, you will have access to a linux environment where you have a lot of privileges (but not full superuser). You can install a lot of software, as well as access moba-data.
 
-=======
-When everything is donee, you will have access to a linux environment where you have a lot of privileges (but not as full superuser). You can install a lot of software, as well as access moba-data.
+
+## Ekstra instructons/precisions for computers on the NIPH network
+
+Unless you are superuser/root on your computer, you will need help from one. And that will most probably be the case if you have a NIPH owned Windows computer.
+
+Start with [The HuntCloud instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) 
+as it might take some days, but read the instructions below once you have completed the Google Authenticator step.
 
 
-## NIPH  preliminaries
+### Windows 
 
-Unless you are superuser/root on your machine, you will need help from one. 
+Open the Software center and install the following:
 
-Install OpenVPN client - but do not start it yet
-For Linux you can simply follow instructions from Hunt
-For Windows NHN PC - grab it from Software Center
+* putty  (more instructions below)
+* OpenVPN client see the section below - you might not even see it in Software Center. 
 
 (Deprecated: We used to have to Ask NHN to open UDP port 1149 - but it is now open for anyone trying to reach 129.241.176.121 )
 
-Once this is done you will be able to follow the instructions on https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect . 
-
-### Windows
-After you have placed your .7z file, you should be able to unpack it by right-clicking it and using a ‘pakk ut’ kommand (assuming Norwegian as language)
 
 
-And you can now skip to the First time login section!
+#### OpenVPN instructions (Windows)
+
+If you cannot see the OpenVPN client on the Software Center, contact the IT Helpdesk and ask for access. (necessary as October 2019)
+
+[The HuntCloud instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect)  will carry you most of  the way through, but here are a couple of tricks that with save you time.
+
+
+After you have gotten your username.7z file as per Hunt Cloud instructions, you should be able to unpack it by right-clicking it and using the ‘pakk ut’ command (assuming Norwegian as language). The username.ovpn is used to configure OpenVPN.
+
+However, only someone with admin privileges can import that file - and they might make you open a ticket. 
+What I did was to say I needed admin-access to set up the VPN, and they then got remote access to my computer. 
+As soon as they have imported the file, you can manage the rest yourself. 
+
+Remember that you will have see two usernames: 
+1. The username that you will use every time you set up a VPN connection, and where the Google Authenticator os used.
+2. The username with the passphrase (see instructions) that will be saved.
+
+
+Once this is done you will be able to follow the instructions on [how to connect to Hunct Cloud](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) . 
+
+#### putty instructions (Windows)
+
+Here are a list over putty parameters you might want to set
+* Hostname (mandatory, and described in 'How to Connect'
+* Under the Data menu (under Conenction)
+** Auto-login username (saves you from typing your name)
+** Terminal-type string putty-256color (if not your F1-F12 keys will not work once logged in)
+* Make sure to save you work (on the Session tab) - and give it a sensible name if you are using multiple vpns.
+
+You should now able to open a terminal window, skip the Linux part below and go right to the [first time login](#First-time-login) section.
 
 ### Linux (Ubuntu)
+
+Install the OpenVPN client if necessary.
+
+
 #### VPN setup
 [The HuntCloud instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect)  will carry you all the way through, but if you find yourself with a clean Ubuntu, be prepared to install some of the programs. 
 
@@ -78,16 +116,21 @@ After having started the Network Connections, depending on you version there mig
 If multiple users could get access to the machine, some having no business getting to Moba data, also turn off the defaut sharing of the VPN (make available to other users )
 
 
-## First time login
-To clarify the [connection instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect): You will actually log on twice, first to a entry-server (typically called yourlab-entry) - but you will not see MoBa data there. The entry-server is a security device giving you access to your real lab server - and this one will have Moba data.
-Follow the instructions carefully, and unless you are really savvy - do everything as described.
 
-Note that the install-instructions will help you set you account up such a way that you will not be conscious og the entry-server:  It will simply automatically send you right to the lab-server. But at first time login, you will have to change the password for both. 
+## First time login
+To clarify the [connection instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect): You will actually log on twice, 
+1. An _entry_ server
+2. The lab. 
+
+The entry-server (typically called yourlab-entry) - does not have MoBa. It is mostly a security device giving you access to your real lab server - and this one will have Moba data.
+
+Follow the connection instructions carefully, and unless you are real savvy - do everything as described.
+
+
 
 ## Later logins
-The VPN connection you have been instructed to make will time out every 12 hours. This mean that you will have to reconnect (using your google authenticator everytime). Do note that if you have long-running sessions depending on vpn, they will crash.  Also, if you are working really late hours, it could be a could be a good idea to close/reopen the vpn now and then.
+The VPN connection you made will time out every 12 hours. This mean that you will have to reconnect (using your google authenticator everytime). Do note that if you have long-running sessions depending on vpn, they will crash.  Also, if you are working really late hours, it could be a could be a good idea to close/reopen the vpn now and then.
 
-You are encouraged to follow the ssh instructions from https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect - permitting you to log into your Hunt Cloud Account/lab without password - unless your ubuntu machine is somehow shared. 
 
 ## Setup of your Hunt Cloud environment
 
@@ -128,16 +171,15 @@ Here is an example of cloning (getting a local copy) of this wiki to a subdir of
 Indeed, a wiki hosted by github is a repository also. If you wanted to clone the mobagen repository itself, the command would simply be 
 * git clone git@github.com:folkehelseinstituttet/mobagen.wiki.git
 
-# Crude and unsorted tips
+## Crude and unsorted tips
+### Python 
 
 (to be described) Use pip to 
 create your own virtual environment (pip venv)
-Install local snakemake
 
+# The directory structure
 
-
-The directory structure
-<to be described later, or rather elsewhere (some github wikipage)
+to be described later.
  
 
 
