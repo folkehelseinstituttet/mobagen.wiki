@@ -38,27 +38,31 @@ Also a Hunt Clod user agreement needs to be signed - (<todo: describe/link>)
 
 # Software and setup
 
-The main source for setting up you connection is [on the official HuntCloud wiki](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) . For Windows, and especially if you have a computer on the NIPH net, be sure to read the instructions below! The most important there is the instructions on how to sort out securities issues connected to not having admin.privileges on your computer. Therefor, these instructions might be relevant for others as well.
+The main source for setting up you connection is [on the official HuntCloud wiki](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) . For Windows, and especially if you have a computer on the NIPH net, be sure to read the instructions below! The most important there is the instructions on how to sort out securities issues connected 
+to not having admin-privileges on your computer. Therefor, these instructions might be relevant for others labs as well.
 
-When everything is done, you will have access to a linux environment where you have a lot of privileges (but not full superuser). You can install a lot of software, as well as access moba-data.
+When everything is done, you will have access to a linux environment where you have a lot of privileges (but not full superuser). 
 
 
-## Ekstra instructons/precisions for computers on the NIPH network
+## Extra instructons/precisions for computers on the NIPH network
 
 Unless you are superuser/root on your computer, you will need help from one. And that will most probably be the case if you have a NIPH owned Windows computer.
 
-Start with [The HuntCloud instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) 
-as it might take some days, but read the instructions below once you have completed the Google Authenticator step.
+Start with credential related items of [HuntCloud instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) until you have set up your Google Authenticator. 
+The app _Signal_ does not need to have access to everything on your phone. 
 
+You can also start preparing for the big day now, but without the authenticator you won't get very far. 
 
 ### Windows 
 
 Open the Software center and install the following:
 
 * putty  (more instructions below)
-* OpenVPN client see the section below - you might not even see it in Software Center. 
+* OpenVPN client see the section below - you might not even see it in Software Center
+* MobaXterm (not available but might be described later. It has nothing to do with the Moba data btw ... 
 
-(Deprecated: We used to have to Ask NHN to open UDP port 1149 - but it is now open for anyone trying to reach 129.241.176.121 )
+
+_(Deprecated? We used to have to Ask NHN to open UDP port 1149 - but it is now open for anyone trying to reach 129.241.176.121 )_
 
 
 
@@ -66,32 +70,33 @@ Open the Software center and install the following:
 
 If you cannot see the OpenVPN client on the Software Center, contact the IT Helpdesk and ask for access. (necessary as October 2019)
 
-[The HuntCloud instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect)  will carry you most of  the way through, but here are a couple of tricks that with save you time.
+[The HuntCloud instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect)  will carry you most of  the way through, but here are a couple of tricks that will save you time.
 
 
 After you have gotten your username.7z file as per Hunt Cloud instructions, you should be able to unpack it by right-clicking it and using the ‘pakk ut’ command (assuming Norwegian as language). The username.ovpn is used to configure OpenVPN.
 
-However, only someone with admin privileges can import that file - and they might make you open a ticket. 
-What I did was to say I needed admin-access to set up the VPN, and they then got remote access to my computer. 
+However, only someone with admin privileges can import that file - and they might make you open a helpdesk-ticket.
+What I did was to say I needed admin-access to set up the VPN, and then gave them remote access to my computer. 
 As soon as they have imported the file, you can manage the rest yourself. 
 
-Remember that you will have see two usernames: 
-1. The username that you will use every time you set up a VPN connection, and where the Google Authenticator os used.
-2. The username with the passphrase (see instructions) that will be saved.
+Remember that you will see two usernames: 
+1. The username that you will use every time you set up a VPN connection, and where the Google Authenticator will give you a new passord every 30 seconds or so.
+2. The username with the passphrase (see instructions) and that will be saved since it won't change.
 
 
-Once this is done you will be able to follow the instructions on [how to connect to Hunct Cloud](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) . 
+From here, you will be able to follow the instructions on [how to connect to Hunct Cloud](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) . 
 
 #### putty instructions (Windows)
 
-Here are a list over putty parameters you might want to set
-* Hostname (mandatory, and described in 'How to Connect'
-* Under the Data menu (under Conenction)
-** Auto-login username (saves you from typing your name)
-** Terminal-type string putty-256color (if not your F1-F12 keys will not work once logged in)
+Here is  a list over putty parameters you might want to set
+* Hostname (mandatory, and described in 'How to Connect')
+* Data menu (under Connection)
+
+  * Auto-login username (saves you from typing your name)
+  * Terminal-type string putty-256color (if not your F1-F12 keys will not work once logged in)
 * Make sure to save you work (on the Session tab) - and give it a sensible name if you are using multiple vpns.
 
-You should now able to open a terminal window, skip the Linux part below and go right to the [first time login](#First-time-login) section.
+You should now able to open a _putty_ terminal window, and can skip the Linux part below and go right to the [first time login](#First-time-login) section.
 
 ### Linux (Ubuntu)
 
@@ -99,7 +104,7 @@ Install the OpenVPN client if necessary.
 
 
 #### VPN setup
-[The HuntCloud instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect)  will carry you all the way through, but if you find yourself with a clean Ubuntu, be prepared to install some of the programs. 
+[The HuntCloud connection instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect)  will carry you all the way through, but if you find yourself with a clean Ubuntu, be prepared to install some of the programs. 
 
 For example, you might have to do a 
 * sudo apt-get install p7zip-full
@@ -110,21 +115,22 @@ The instructions also assume you have a network network icon but on a fresh Linu
 installs the Network Manager, but you will need to  finish the install of nm-tray interactively. 
 
 After having started the Network Connections, depending on you version there might be a
-* + iconf for ADD new connection
+* a + icon to ADD new connection
 * Private Key Password  could be called User key passwd
 
-If multiple users could get access to the machine, some having no business getting to Moba data, also turn off the defaut sharing of the VPN (make available to other users )
+If multiple users could get access to the machine, some having no business getting to Moba data, also turn off default sharing of the VPN (make available to other users )
 
 
 
 ## First time login
+Regardless of your OS, you are now finally ready to connect!
 To clarify the [connection instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect): You will actually log on twice, 
 1. An _entry_ server
 2. The lab. 
 
-The entry-server (typically called yourlab-entry) - does not have MoBa. It is mostly a security device giving you access to your real lab server - and this one will have Moba data.
+The entry-server (typically called yourlab-entry) - does not have Moba-data. It is mostly a security device giving you access to your real lab server - and this one will have Moba data.
 
-Follow the connection instructions carefully, and unless you are real savvy - do everything as described.
+Follow the remaning [The HuntCloud connection instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) carefully.
 
 
 
@@ -160,16 +166,16 @@ In addition (?) you might want to tell git who you are:
 
 ### Set user/email
 The commands below assumes that you are using only on git server (for example github), with the same username for all repositories.
-* $ git config --global user.email "you@fhi.no"
-* $ git config --global user.name “yourGitName”
+* git config --global user.email "you@fhi.no"
+* git config --global user.name “yourGitName”
 * Check that you did it right:  git config --global --list
 
-Since you have set up SSH ident earlier ([git instructions for huntcloud](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/git) ), make sure you are using it - and not https when talking to github.
-Here is an example of cloning (getting a local copy) of this wiki to a subdir of where you are.
+Since you have set up a SSH ident earlier ([git instructions for huntcloud](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/git) ), make sure you are using it when talking to github (as opposed to https urls)
+Here is an example of cloning (getting a local copy) of this wiki to a local directory.
 * git clone git@github.com:folkehelseinstituttet/mobagen.wiki.git
 
-Indeed, a wiki hosted by github is a repository also. If you wanted to clone the mobagen repository itself, the command would simply be 
-* git clone git@github.com:folkehelseinstituttet/mobagen.wiki.git
+(Indeed, a wiki hosted by github is a repository also... If you wanted to clone the mobagen repository itself, the command would simply be 
+* git clone git@github.com:folkehelseinstituttet/mobagen.wiki.git )
 
 ## Crude and unsorted tips
 ### Python 
