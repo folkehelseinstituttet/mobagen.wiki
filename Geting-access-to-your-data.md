@@ -34,12 +34,16 @@ Also a Hunt Clod user agreement needs to be signed - (<todo: describe/link)
 # Software and setup
 
 The main source for setting up you connection is [on the official HuntCloud wiki](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) 
+
 When everything is done, you will have access to a linux environment where you have a lot of privileges (but not full superuser). You can install a lot of software, as well as access moba-data.
 
+=======
+When everything is donee, you will have access to a linux environment where you have a lot of privileges (but not as full superuser). You can install a lot of software, as well as access moba-data.
+>>>>>>> 3252b8b996609bab846e75c1fd59e95f177ba7fe
 
 ## NIPH  preliminaries
 
-If you are not superuser/root on your machine, you will need help form one. 
+Unless you are superuser/root on your machine, you will need help form one. 
 
 Install OpenVPN client - but do not start it yet
 For Linux you can simply follow instructions from Hunt
@@ -56,32 +60,33 @@ And you can now skip to the First time login section!
 
 ### Linux (Ubuntu)
 #### VPN setup
-The HuntCloud instructions will carry you all the way through, but if you find yourself with a clean Ubuntu, be prepared to install some of the programs. 
+[The HuntCloud instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect)  will carry you all the way through, but if you find yourself with a clean Ubuntu, be prepared to install some of the programs. 
 
 For example, you might have to do a 
 * sudo apt-get install p7zip-full
 in order to unpack your .7z file - as instructed by HuntCloud. 
 
-The instructions also assume you have a network network icon but on a fresh linux installation that might not be present.
+The instructions also assume you have a network network icon but on a fresh Linux installation that might not be present.
 * sudo apt install openvpn network-manager-openvpn-gnome 
-install the Network Manager, but you will need to  finish the install of nm-tray interactively. 
+installs the Network Manager, but you will need to  finish the install of nm-tray interactively. 
 
 After having started the Network Connections, depending on you version there might be a
 * + iconf for ADD new connection
 * Private Key Password  could be called User key passwd
 
-If multiple users could get access to the machine, some having no business getting to Moba data, also turned off the defaut sharing of the VPN (make available to other users )
+If multiple users could get access to the machine, some having no business getting to Moba data, also turn off the defaut sharing of the VPN (make available to other users )
 
 
 ## First time login
 To clarify the [connection instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect): You will actually log on twice, first to a entry-server (typically called yourlab-entry) - but you will not see MoBa data there. The entry-server is a security device giving you access to your real lab server - and this one will have Moba data.
 Follow the instructions carefully, and unless you are really savvy - do everything as described.
+
+Note that the install-instructions will help you set you account up such a way that you will not be conscious og the entry-server:  It will simply automatically send you right to the lab-server. But at first time login, you will have to change the password for both. 
+
 ## Later logins
-The VPN connection you have made will time out every 12 hours. This mean that you will have to reconnect (using your google authenticator). Do note that if you have long-running sessions depending on vpn, they will crash. Also, if you are working really late hours, it could be a could be a good idea to close/reopen the vpn now and then.
+The VPN connection you have been instructed to make will time out every 12 hours. This mean that you will have to reconnect (using your google authenticator everytime). Do note that if you have long-running sessions depending on vpn, they will crash.  Also, if you are working really late hours, it could be a could be a good idea to close/reopen the vpn now and then.
 
-
-Also you are encouraged to follow the ssh instucttions from https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect - permitting you to log into your Hunt Cloud Account/lab without password.
-
+You are encouraged to follow the ssh instructions from https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect - permitting you to log into your Hunt Cloud Account/lab without password - unless your ubuntu machine is somehow shared. 
 
 ## Setup of your Hunt Cloud environment
 
@@ -93,7 +98,7 @@ We have sudo privileges, but not for everything. If, for example you like to ins
 
 Examples of Other programs you might need are (
 * R
-* <make a list>
+* ... _more items to come_ 
 
 
 # General tips once everything is in place
@@ -101,29 +106,26 @@ Once logged into Hunt Cloud - here are some tips
 
 ## Getting things done: Issuing commands
 
-Depending on how much of a graphical environment Use terminal byobu (terminal manager) . https://help.ubuntu.com/community/Byobu for shortcuts
+Depending on how much of a graphical environment Use terminal byobu (terminal manager) . byobu lets you have multiple terminal windows based on one login. See https://help.ubuntu.com/community/Byobu for shortcuts. 
 
 ## Git (or rather Github)
 If you use github or another repository for you files, you don’t want to type passwords all the time.
-Check out https://gitlab.com/huntgenes/hunt-cloud-community/wikis/git for a description of what to do 
+Check out [git instructions for huntcloud](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/git) for a description of what to do.
 
 In addition (?) you might want to tell git who you are:
 
 ### Set user/email
-
 The commands below assumes that you are using only on git server (for example github), with the same username for all repositories.
 * $ git config --global user.email "you@fhi.no"
 * $ git config --global user.name “yourGitName”
 * Check that you did it right:  git config --global --list
 
+Since you have set up SSH ident earlier ([git instructions for huntcloud](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/git) ), make sure you are using it - and not https when talking to github.
+Here is an example of cloning (getting a local copy) of this wiki to a subdir of where you are.
+* git clone git@github.com:folkehelseinstituttet/mobagen.wiki.git
 
-Since you have set up SSH ident earlier, make sure you are using it, and not https when talking to github.
-Here is an example of cloning (getting a local copy) of the repository SelectionPredisposed/mobaGenetics-qc to a subdir of where you are.
-
-* git clone git@github.com:SelectionPredisposed/mobaGenetics-qc.git
-
-If you are into heavy wiki/documentation editing, the github wiki can also be cloned, having a repository like SelectionPredisposed/mobaGenetics-qc.wiki
-
+Indeed, a wiki hosted by github is a repository also. If you wanted to clone the mobagen repository itself, the command would simply be 
+* git clone git@github.com:folkehelseinstituttet/mobagen.wiki.git
 
 # Crude and unsorted tips
 
