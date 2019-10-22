@@ -39,15 +39,16 @@ When everything is done, you will have access to a linux environment where you h
 
 =======
 When everything is donee, you will have access to a linux environment where you have a lot of privileges (but not as full superuser). You can install a lot of software, as well as access moba-data.
->>>>>>> 3252b8b996609bab846e75c1fd59e95f177ba7fe
+
 
 ## NIPH  preliminaries
 
-Unless you are superuser/root on your machine, you will need help form one. 
+Unless you are superuser/root on your machine, you will need help from one. 
 
 Install OpenVPN client - but do not start it yet
 For Linux you can simply follow instructions from Hunt
 For Windows NHN PC - grab it from Software Center
+
 (Deprecated: We used to have to Ask NHN to open UDP port 1149 - but it is now open for anyone trying to reach 129.241.176.121 )
 
 Once this is done you will be able to follow the instructions on https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect . 
