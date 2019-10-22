@@ -34,7 +34,7 @@ Also a Hunt Clod user agreement needs to be signed - (<todo: describe/link)
 # Software and setup
 
 The main source for setting up you connection is [on the official HuntCloud wiki](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) 
-When everything is donee, you will have access to a linux environment where you have a lot of privileges (but not full superuser). You can install a lot of software, as well as access moba-data.
+When everything is done, you will have access to a linux environment where you have a lot of privileges (but not full superuser). You can install a lot of software, as well as access moba-data.
 
 
 ## NIPH  preliminaries
@@ -50,7 +50,7 @@ Once this is done you will be able to follow the instructions on https://gitlab.
 
 ### Windows
 After you have placed your .7z file, you should be able to unpack it by right-clicking it and using a ‘pakk ut’ kommand (assuming Norwegian as language)
-<SHOWSTOPPER>: You are not ‘enough administrator’ to complete the description. Will be described later
+
 
 And you can now skip to the First time login section!
 
