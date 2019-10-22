@@ -98,6 +98,8 @@ Here is  a list over putty parameters you might want to set
 
 You should now able to open a _putty_ terminal window, and can skip the Linux part below and go right to the [first time login](#First-time-login) section.
 
+If you are new to putty, note that copy/paste between a putty and windows window is not that obvious: See https://www.techwalla.com/articles/how-to-copy-paste-in-putty .
+
 ### Linux (Ubuntu)
 
 Install the OpenVPN client if necessary.
