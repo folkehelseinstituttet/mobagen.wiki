@@ -158,7 +158,10 @@ Once logged into Hunt Cloud - here are some tips
 
 ## Getting things done: Issuing commands
 
-Depending on how much of a graphical environment Use terminal byobu (terminal manager) . byobu lets you have multiple terminal windows based on one login. See https://help.ubuntu.com/community/Byobu for shortcuts. 
+Depending on how much of a graphical environment Use terminal byobu (terminal manager) . byobu lets you 
+* Have multiple terminal windows based on one login. See https://help.ubuntu.com/community/Byobu for shortcuts. 
+* If your vpn falls down, and you reconnect - just open a new session and run byobu - it will put you rigt back where you were. 
+* Byobu vill actually remember windows and commands started within it. Use F2 to create new windows + F8 to give them sensible names: And you have a little development environment set up.
 
 ## Git (or rather Github)
 If you use github or another repository for you files, you don’t want to type passwords all the time.
