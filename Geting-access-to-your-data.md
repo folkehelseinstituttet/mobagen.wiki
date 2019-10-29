@@ -9,7 +9,7 @@ Most of the stuff here you will hopefully do only once - so follow the instructi
 
 - [Preliminaries / paperwork](#preliminaries--paperwork)
 - [Software and setup](#software-and-setup)
-    - [Ekstra instructons/precisions for computers on the NIPH network](#ekstra-instructonsprecisions-for-computers-on-the-niph-network)
+    - [Extra instructons/precisions for computers on the NIPH network](#extra-instructonsprecisions-for-computers-on-the-niph-network)
         - [Windows](#windows)
             - [OpenVPN instructions (Windows)](#openvpn-instructions-windows)
             - [putty instructions (Windows)](#putty-instructions-windows)
@@ -22,6 +22,7 @@ Most of the stuff here you will hopefully do only once - so follow the instructi
     - [Getting things done: Issuing commands](#getting-things-done-issuing-commands)
     - [Git (or rather Github)](#git-or-rather-github)
         - [Set user/email](#set-useremail)
+    - [Getting results out of HuntCloud](#getting-results-out-of-huntcloud)
     - [Crude and unsorted tips](#crude-and-unsorted-tips)
         - [Python](#python)
 - [The directory structure](#the-directory-structure)
@@ -150,6 +151,7 @@ We have sudo privileges, but not for everything. If, for example you like to ins
 
 Examples of Other programs you might need are (
 * R
+* poppler-utils (will for example let you view the text part of pdf with _less_ (a replacement for _more_)
 * ... _more items to come_ 
 
 
@@ -162,6 +164,7 @@ Depending on how much of a graphical environment Use terminal byobu (terminal ma
 * Have multiple terminal windows based on one login. See https://help.ubuntu.com/community/Byobu for shortcuts. 
 * If your vpn falls down, and you reconnect - just open a new session and run byobu - it will put you rigt back where you were. 
 * Byobu vill actually remember windows and commands started within it. Use F2 to create new windows + F8 to give them sensible names: And you have a little development environment set up.
+* If you switch between large and small screens, ALT-F6 will re-size to the current size of your screen.
 
 ## Git (or rather Github)
 If you use github or another repository for you files, you don’t want to type passwords all the time.
@@ -181,6 +184,16 @@ Here is an example of cloning (getting a local copy) of this wiki to a local dir
 
 (Indeed, a wiki hosted by github is a repository also... If you wanted to clone the mobagen repository itself, the command would simply be 
 * git clone git@github.com:folkehelseinstituttet/mobagen.wiki.git )
+
+## Getting results out of HuntCloud
+
+**NEVER use these methods to export sensitive data. You have signed an agreement where you have promised not do. When in doubt, just don't do it. You could cause a lot of problems for yourself and your lab**
+
+For linux - see the Hunt cloud info on [sshfs](https://gitlab.com/huntgenes/hunt-cloud-community/blob/master/docs/working-in-your-lab/technical-tools/sshfs.md). Note (valid 29.10.2019):  The -o part is not necessary on Ubuntu . 
+
+
+For windows, see https://codeyarns.com/2018/05/03/how-to-mount-remote-directory-on-windows-using-sshfs-win/ 
+
 
 ## Crude and unsorted tips
 ### Python 
