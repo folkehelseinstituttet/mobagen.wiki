@@ -140,6 +140,7 @@ Follow the remaning [The HuntCloud connection instructions](https://gitlab.com/h
 ## Later logins
 The VPN connection you made will time out every 12 hours. This mean that you will have to reconnect (using your google authenticator everytime). Do note that if you have long-running sessions depending on vpn, they will crash.  Also, if you are working really late hours, it could be a could be a good idea to close/reopen the vpn now and then.
 
+Also note that the instructions can be used to set up a VPN connection from different computers/environments. However, only one such VPN channel can be opened at a given time for a particular user- when you create a second connection, the first one will automatically disconnect.
 
 ## Setup of your Hunt Cloud environment
 
