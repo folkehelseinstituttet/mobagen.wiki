@@ -20,6 +20,7 @@ Most of the stuff here you will hopefully do only once - so follow the instructi
     - [Setup of your Hunt Cloud environment](#setup-of-your-hunt-cloud-environment)
 - [General tips once everything is in place](#general-tips-once-everything-is-in-place)
     - [Getting things done: Issuing commands](#getting-things-done-issuing-commands)
+        - [Use _byobu_](#use-byobu)
     - [Git (or rather Github)](#git-or-rather-github)
         - [Set user/email](#set-useremail)
     - [Getting results out of HuntCloud](#getting-results-out-of-huntcloud)
@@ -135,12 +136,17 @@ The entry-server (typically called yourlab-entry) - does not have Moba-data. It 
 
 Follow the remaning [The HuntCloud connection instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) carefully.
 
+These instructions can be used to set up a VPN connection from different computers/environments. However, only one such VPN channel can be active at a given time for a particular user- when you create a second connection, the first one will automatically disconnect.
 
 
 ## Later logins
-The VPN connection you made will time out every 12 hours. This mean that you will have to reconnect (using your google authenticator everytime). Do note that if you have long-running sessions depending on vpn, they will crash.  Also, if you are working really late hours, it could be a could be a good idea to close/reopen the vpn now and then.
+The VPN connection you made will terminate 
+* Every 12 hours. 
+* If you create another connection with the same username/credentialname - even from another machine
+* If your computer goes in hibernation/sleep
 
-Also note that the instructions can be used to set up a VPN connection from different computers/environments. However, only one such VPN channel can be opened at a given time for a particular user- when you create a second connection, the first one will automatically disconnect.
+This mean that you will have to reconnect (using your google authenticator again). 
+Do note that if you have long-running sessions depending on vpn, they will crash and that's why you want to use [byobu](#use-byobu)
 
 ## Setup of your Hunt Cloud environment
 
@@ -161,7 +167,8 @@ Once logged into Hunt Cloud - here are some tips
 
 ## Getting things done: Issuing commands
 
-Depending on how much of a graphical environment Use terminal byobu (terminal manager) . byobu lets you 
+### Use _byobu_
+Depending on how much of a graphical environment Use terminal _byobu_ (a terminal manager) . byobu lets you 
 * Have multiple terminal windows based on one login. See https://help.ubuntu.com/community/Byobu for shortcuts. 
 * If your vpn falls down, and you reconnect - just open a new session and run byobu - it will put you rigt back where you were. 
 * Byobu vill actually remember windows and commands started within it. Use F2 to create new windows + F8 to give them sensible names: And you have a little development environment set up.
