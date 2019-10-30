@@ -24,8 +24,8 @@ Most of the stuff here you will hopefully do only once - so follow the instructi
     - [Git (or rather Github)](#git-or-rather-github)
         - [Set user/email](#set-useremail)
     - [Getting results out of HuntCloud](#getting-results-out-of-huntcloud)
+    - [Python](#python)
     - [Crude and unsorted tips](#crude-and-unsorted-tips)
-        - [Python](#python)
 - [The directory structure](#the-directory-structure)
 
 <!-- markdown-toc end -->
@@ -203,11 +203,19 @@ For linux - see the Hunt cloud info on [sshfs](https://gitlab.com/huntgenes/hunt
 For windows, see https://codeyarns.com/2018/05/03/how-to-mount-remote-directory-on-windows-using-sshfs-win/ 
 
 
-## Crude and unsorted tips
-### Python 
+
+## Python 
+Setting up a 'virtual environment' might be a good idea, see https://linoxide.com/linux-how-to/setup-python-virtual-environment-ubuntu/ for details. Here is a short list of commands to avoid reading the whole description
+
+* python3 -m venv project\_env  (it will create a local subdir called project\_env, you might want to use a name that reflects your project (I use Qc.py.venv).  This environment should be placed on a directory shared  by the team that collaborates. 
+* source qc.pyenv/bin/activate  to start using it (you will see your prompt change to reflect that you are using it)
+
+
 
 (to be described) Use pip to 
 create your own virtual environment (pip venv)
+## Crude and unsorted tips
+
 
 # The directory structure
 
