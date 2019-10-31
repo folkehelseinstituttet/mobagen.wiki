@@ -4,7 +4,7 @@ If you have suggestions for information you think should have been here, feel fr
 
 This wiki will gradually contain
 
-* How to obtain access to data (currently in [README](https://github.com/folkehelseinstituttet/mobagen/blob/master/README.md))
+* [How to obtain access to data](wiki/Getting-access-to-your-data)
 * An [FAQ](wiki/FAQ)
 * Reference documentation, like 
    * [background about projects that have contributed data](wiki/Projects-that-have-contributed-to-MoBa-Genetics)
