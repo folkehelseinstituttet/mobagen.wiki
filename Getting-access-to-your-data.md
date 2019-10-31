@@ -171,7 +171,7 @@ For windows, see https://codeyarns.com/2018/05/03/how-to-mount-remote-directory-
 
 ## Case study: NIPH
 
-The tools that you use will be dependent on your research topic and competence. [NIPH tools](NIPH tools) describes some of the tools in use in the MoboGenetics group of the NIPH. It might or might not contain useful tips for you.
+The tools that you use will be dependent on your research topic and competence. [NIPH tools](NIPH-tools) describes some of the tools in use in the MoboGenetics group of the NIPH. It might or might not contain useful tips for you.
 
 
 ## Crude and unsorted tips
