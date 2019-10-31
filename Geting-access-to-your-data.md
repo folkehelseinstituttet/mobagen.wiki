@@ -1,5 +1,3 @@
-This page is so much under construction - you should not even use it. Yet :-)
-
 This page has currently been tested only for users working from within the infrastructure of the NIPH. Nevertheless, it could be useful for others as well. It us a wrapper on other info found for HuntCloud, but tries to be more tailored to use of the moba data. 
  
 Most of the stuff here you will hopefully do only once - so follow the instructions closely - and help update them if they are outdated.
@@ -19,12 +17,8 @@ Most of the stuff here you will hopefully do only once - so follow the instructi
     - [Later logins](#later-logins)
     - [Setup of your Hunt Cloud environment](#setup-of-your-hunt-cloud-environment)
 - [General tips once everything is in place](#general-tips-once-everything-is-in-place)
-    - [Getting things done: Issuing commands](#getting-things-done-issuing-commands)
-        - [Use _byobu_](#use-byobu)
-    - [Git (or rather Github)](#git-or-rather-github)
-        - [Set user/email](#set-useremail)
     - [Getting results out of HuntCloud](#getting-results-out-of-huntcloud)
-    - [Python](#python)
+    - [Case study: NIPH](#case-study-niph)
     - [Crude and unsorted tips](#crude-and-unsorted-tips)
 - [The directory structure](#the-directory-structure)
 
@@ -146,7 +140,7 @@ The VPN connection you made will terminate
 * If your computer goes in hibernation/sleep
 
 This mean that you will have to reconnect (using your google authenticator again). 
-Do note that if you have long-running sessions depending on vpn, they will crash and that's why you want to use [byobu](#use-byobu)
+Do note that if you have long-running sessions depending on vpn, they will crash and that's one of the reasons to use a terminal manager such as [byobu](https://help.ubuntu.com/community/Byobu). 
 
 ## Setup of your Hunt Cloud environment
 
@@ -165,34 +159,6 @@ Examples of Other programs you might need are (
 # General tips once everything is in place
 Once logged into Hunt Cloud - here are some tips
 
-## Getting things done: Issuing commands
-
-### Use _byobu_
-Depending on how much of a graphical environment Use terminal _byobu_ (a terminal manager) . byobu lets you 
-* Have multiple terminal windows based on one login. See https://help.ubuntu.com/community/Byobu for shortcuts. 
-* If your vpn falls down, and you reconnect - just open a new session and run byobu - it will put you rigt back where you were. 
-* Byobu vill actually remember windows and commands started within it. Use F2 to create new windows + F8 to give them sensible names: And you have a little development environment set up.
-* If you switch between large and small screens, ALT-F6 will re-size to the current size of your screen.
-
-## Git (or rather Github)
-If you use github or another repository for you files, you don’t want to type passwords all the time.
-Check out [git instructions for huntcloud](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/git) for a description of what to do.
-
-In addition (?) you might want to tell git who you are:
-
-### Set user/email
-The commands below assumes that you are using only on git server (for example github), with the same username for all repositories.
-* git config --global user.email "you@fhi.no"
-* git config --global user.name “yourGitName”
-* Check that you did it right:  git config --global --list
-
-Since you have set up a SSH ident earlier ([git instructions for huntcloud](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/git) ), make sure you are using it when talking to github (as opposed to https urls)
-Here is an example of cloning (getting a local copy) of this wiki to a local directory.
-* git clone git@github.com:folkehelseinstituttet/mobagen.wiki.git
-
-(Indeed, a wiki hosted by github is a repository also... If you wanted to clone the mobagen repository itself, the command would simply be 
-* git clone git@github.com:folkehelseinstituttet/mobagen.wiki.git )
-
 ## Getting results out of HuntCloud
 
 **NEVER use these methods to export sensitive data. You have signed an agreement where you have promised not do. When in doubt, just don't do it. You could cause a lot of problems for yourself and your lab**
@@ -203,17 +169,11 @@ For linux - see the Hunt cloud info on [sshfs](https://gitlab.com/huntgenes/hunt
 For windows, see https://codeyarns.com/2018/05/03/how-to-mount-remote-directory-on-windows-using-sshfs-win/ 
 
 
+## Case study: NIPH
 
-## Python 
-Setting up a 'virtual environment' might be a good idea, see https://linoxide.com/linux-how-to/setup-python-virtual-environment-ubuntu/ for details. Here is a short list of commands to avoid reading the whole description
-
-* python3 -m venv project\_env  (it will create a local subdir called project\_env, you might want to use a name that reflects your project (I use Qc.py.venv).  This environment should be placed on a directory shared  by the team that collaborates. 
-* source qc.pyenv/bin/activate  to start using it (you will see your prompt change to reflect that you are using it)
+The tools that you use will be dependent on your research topic and competence. [NIPH tools](NIPH tools) describes some of the tools in use in the MoboGenetics group of the NIPH. It might or might not contain useful tips for you.
 
 
-
-(to be described) Use pip to 
-create your own virtual environment (pip venv)
 ## Crude and unsorted tips
 
 
