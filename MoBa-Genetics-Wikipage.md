@@ -5,6 +5,7 @@ If you have suggestions for information you think should have been here, feel fr
 This wiki will gradually contain
 
 * [How to obtain access to data](Getting-access-to-your-data)
+  * [Case Study NIPH](NIPH-tools) Tools used by the NIPH MobaGenteics team. 
 * An [FAQ](FAQ)
 * Reference documentation, like 
    * [background about projects that have contributed data](Projects-that-have-contributed-to-MoBa-Genetics)
