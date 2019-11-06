@@ -8,6 +8,8 @@ It might or might not contain useful tips for you.
 - [Git (or rather Github)](#git-or-rather-github)
     - [Set user/email](#set-useremail)
 - [Python](#python)
+    - [Modules](#modules)
+        - [pip freeze ouput](#pip-freeze-ouput)
 
 <!-- markdown-toc end -->
 
@@ -59,11 +61,49 @@ Here is an example of cloning (getting a local copy) of this wiki to a local dir
 Python is used a lot, and it has lots of libraries that needs to be in sync. 
 Setting up a 'virtual environment' might is a good idea, see https://linoxide.com/linux-how-to/setup-python-virtual-environment-ubuntu/ for details. Here is a short list of commands to avoid reading the whole description
 
-(This section will be rewritten real soon(t) to use pip freeze and a list of requirement files (as described in https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/ )
-
-In the mean-time
 
 * python3 -m venv project\_env  (it will create a local subdir called project\_env, you might want to use a name that reflects your project (I use Qc.py.venv).  This environment should be placed on a directory shared  by the team that collaborates. 
 * source qc.pyenv/bin/activate  to start using it (you will see your prompt change to reflect that you are using it)
 
+## Modules
+See  https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/ for installing modules.
+
+Some of the modules and the reason for why they are installed
+
+* snakemake is o   # our main workflow tool. Need new version in order to get stuff like reporting
+* Jinja2 for reporting through snakemake
+* pandas numbers and statistics
+
+### pip freeze ouput
+This is a fast and dirty pip freeze command from 2019.11.06 . Might not be complete
+appdirs==1.4.3
+attrs==19.3.0
+certifi==2019.9.11
+chardet==3.0.4
+ConfigArgParse==0.15.1
+datrie==0.8
+docutils==0.15.2
+gitdb2==2.0.6
+GitPython==3.0.4
+idna==2.8
+importlib-metadata==0.23
+Jinja2==2.10.3
+jsonschema==3.1.1
+MarkupSafe==1.1.1
+more-itertools==7.2.0
+numpy==1.17.3
+pandas==0.25.2
+psutil==5.6.3
+pyrsistent==0.15.5
+python-dateutil==2.8.0
+pytz==2019.3
+PyYAML==5.1.2
+ratelimiter==1.2.0.post0
+requests==2.22.0
+six==1.12.0
+smmap2==2.0.5
+snakemake==5.7.4
+urllib3==1.25.6
+wrapt==1.11.2
+zipp==0.6.0
 
