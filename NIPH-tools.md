@@ -72,16 +72,20 @@ Some of the modules and the reason for why they are installed
 
 * snakemake is o   # our main workflow tool. Need new version in order to get stuff like reporting
 * Jinja2 for reporting through snakemake
+* pygraphviz for reporting
+* networkx for reporting
 * pandas numbers and statistics
 
+
 ### pip freeze ouput
-This is a fast and dirty pip freeze command from 2019.11.06 . Might not be complete
+This is a fast and dirty pip freeze command from 2019.11.06 . Might not be complete. Laters we will typically have 
 appdirs==1.4.3
 attrs==19.3.0
 certifi==2019.9.11
 chardet==3.0.4
 ConfigArgParse==0.15.1
 datrie==0.8
+decorator==4.4.1
 docutils==0.15.2
 gitdb2==2.0.6
 GitPython==3.0.4
@@ -91,9 +95,11 @@ Jinja2==2.10.3
 jsonschema==3.1.1
 MarkupSafe==1.1.1
 more-itertools==7.2.0
+networkx==2.4
 numpy==1.17.3
 pandas==0.25.2
 psutil==5.6.3
+pygraphviz==1.5
 pyrsistent==0.15.5
 python-dateutil==2.8.0
 pytz==2019.3
@@ -106,4 +112,3 @@ snakemake==5.7.4
 urllib3==1.25.6
 wrapt==1.11.2
 zipp==0.6.0
-
