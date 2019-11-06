@@ -3,6 +3,7 @@ It might or might not contain useful tips for you.
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Table of Contents**
 
+- [mobaXterm](#mobaxterm)
 - [byobu](#byobu)
 - [Git (or rather Github)](#git-or-rather-github)
     - [Set user/email](#set-useremail)
@@ -11,12 +12,27 @@ It might or might not contain useful tips for you.
 <!-- markdown-toc end -->
 
 
+# mobaXterm
+mobaXterm has nothing to do with Moba, but it lets you display X11 graphics on your local PC if you are running Windows. 
+As of writing, it is not installable on your NHN pc without admin-privileges. 
+https://gitlab.com/huntgenes/hunt-cloud-community/-/wiki_pages/mobaxterm gives a good description on how to install it - but there are two ticks needed to make it work:
+
+* The ip-adress you need to use is not 10.5.5.12, but rather the one of your entry-server (for harvest-home it is 10.5.5.11)
+* when doing a ssh to your lab from your entry-server, enable X11 forwarding: _ssh -X home_
+
+This will for example let you 
+* look at pdf-documents with _xpdf_ (xpdf is an X11 program)
+* See snakemake dependencies through _snakemake --dag | display_ (_display_ needs to know where to display the graph)
+
+
 # byobu
 You will be issuing a lot of shell commands, so use _byobu_ (a terminal manager) for issuing shell commands. byobu lets you 
 * Have multiple terminal windows based on one login. See https://help.ubuntu.com/community/Byobu for shortcuts. 
 * If your vpn falls down, and you reconnect - just open a new session and run byobu - it will put you rigt back where you were. 
 * Byobu vill actually remember windows and commands started within it. Use F2 to create new windows + F8 to give them sensible names: And you have a little development environment set up.
 * If you switch between large and small screens, ALT-F6 will re-size to the current size of your screen.
+
+
 
 # Git (or rather Github)
 If you use github or another repository for you files, you don’t want to type passwords all the time.
