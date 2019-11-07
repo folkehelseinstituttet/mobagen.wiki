@@ -74,11 +74,12 @@ Some of the modules and the reason for why they are installed
 * Jinja2 for reporting through snakemake
 * pygraphviz for reporting
 * networkx for reporting
+* pygments for reporting
 * pandas numbers and statistics
 
 
 ### pip freeze ouput
-This is a fast and dirty pip freeze command from 2019.11.06 . Might not be complete. Laters we will typically have 
+This is a fast and dirty pip freeze command from 2019.11.06 . Is not be complete. Laters we will typically have 
 appdirs==1.4.3
 attrs==19.3.0
 certifi==2019.9.11
