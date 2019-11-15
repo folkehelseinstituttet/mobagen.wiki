@@ -75,10 +75,12 @@ Some of the modules and the reason for why they are installed
 * pygraphviz for reporting
 * networkx for reporting
 * pandas numbers and statistics
+* plotnine for plotting ggplot-style
+* PyYAML yaml parser
 
 
 ### pip freeze ouput
-This is a fast and dirty pip freeze command from 2019.11.06 . Might not be complete. Laters we will typically have 
+This is a fast and dirty pip freeze command from 2019.11.06 . NOT complete. Laters we will typically have 
 appdirs==1.4.3
 attrs==19.3.0
 certifi==2019.9.11
