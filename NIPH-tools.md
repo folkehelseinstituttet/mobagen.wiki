@@ -21,14 +21,14 @@ It might or might not contain useful tips for you.
 You will need some extra software on the client side in order to display graphics, or even a browser. Here are a couple of suggestions
 ## X2Go
 X2Go uses a server on HuntCloud to display graphics to it's client counterpart on the windows machine. 
-As writing, X2Go is not installable on your NHN pc without admin-privileges. 
+Unfortunately it is not installable (November 2019) on your NHN pc without admin-privileges. 
 see https://gitlab.com/huntgenes/hunt-cloud-community/wikis/X2Go#set-up-your-local-computer for installation. (If you use the old harvest server, note that harvest-home holds the ip address 10.5.5.21  which deviate slightly from the guide (the guide says 10.5.5.12))
 
 In addition to what is stated in the setup-guide, you might want to do the following:
 
 ### Mounting you home directory 
 On the Share folder (norwegian Delte mapper), select one or more paths available on your local machine. Do **not** mount shared FHI resources like F: or H:
-Checking automount, will make those folders available for every session - making it easy to get data into and out of your lab. 
+Checking automount will make those folders available for every session - making it easy to get data into and out of your lab. 
 
 Do not forget that *you are responsible for keeping sensitive data within HuntCloud*: This can never be stressed enough.
 
@@ -36,7 +36,7 @@ Do not forget that *you are responsible for keeping sensitive data within HuntCl
 * In order to access it easily, create a soft link to the path you just found. The command would be something like  `ln -s /tmp/.x2go-you/media/disk/_cygdrive_C_Users_YOU_DOCUME1 ~/windowsMyDocuments`
 
 ### Enhancing the terminal
-X2Go gives you a terminal-window `term` without scrollbars. If you want them, here is an minimal .Xdefaults file that will give you just that, and that serves as an example of properties you can set for `xterm`
+X2Go gives you a terminal-window `xterm` without scrollbars. Here is an minimal ~/.Xdefaults file that will give you a scrollbar, and that serves as an example of properties you can set for `xterm`
 
 	xterm*background: black
 	xterm*foreground: white
@@ -52,7 +52,7 @@ X2Go gives you a terminal-window `term` without scrollbars. If you want them, he
 	xterm*utf8Title: true
 
 ## mobaXterm
-mobaXterm has nothing to do with Moba, but it lets you display X11 graphics on your local PC if you are running Windows. 
+'mobaXterm' has nothing to do with Moba, but it lets you display X11 graphics on your local PC if you are running Windows. 
 Currently gutorm is testing out x2go (see above) which gives faster graphical output - and it avoids the X-client on the windows machine.
 This section migth be removed if the test works out well.
 
