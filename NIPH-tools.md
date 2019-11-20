@@ -3,7 +3,11 @@ It might or might not contain useful tips for you.
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Table of Contents**
 
-- [mobaXterm](#mobaxterm)
+- [Windows client side software](#windows-client-side-software)
+    - [X2Go](#x2go)
+        - [Mounting you home directory](#mounting-you-home-directory)
+        - [Enhancing the terminal](#enhancing-the-terminal)
+    - [mobaXterm](#mobaxterm)
 - [byobu](#byobu)
 - [Git (or rather Github)](#git-or-rather-github)
     - [Set user/email](#set-useremail)
@@ -13,10 +17,46 @@ It might or might not contain useful tips for you.
 
 <!-- markdown-toc end -->
 
+# Windows client side software
+You will need some extra software on the client side in order to display graphics, or even a browser. Here are a couple of suggestions
+## X2Go
+X2Go uses a server on HuntCloud to display graphics to it's client counterpart on the windows machine. 
+As writing, X2Go is not installable on your NHN pc without admin-privileges. 
+see https://gitlab.com/huntgenes/hunt-cloud-community/wikis/X2Go#set-up-your-local-computer for installation. (If you use the old harvest server, note that harvest-home holds the ip address 10.5.5.21  which deviate slightly from the guide (the guide says 10.5.5.12))
 
-# mobaXterm
+In addition to what is stated in the setup-guide, you might want to do the following:
+
+### Mounting you home directory 
+On the Share folder (norwegian Delte mapper), select one or more paths available on your local machine. Do **not** mount shared FHI resources like F: or H:
+Checking automount, will make those folders available for every session - making it easy to get data into and out of your lab. 
+
+Do not forget that *you are responsible for keeping sensitive data within HuntCloud*: This can never be stressed enough.
+
+* `mount | grep x2go` will show you the not-so-obvious path were the windows-directory is mounted on the lab-server.
+* In order to access it easily, create a soft link to the path you just found. The command would be something like  `ln -s /tmp/.x2go-you/media/disk/_cygdrive_C_Users_YOU_DOCUME1 ~/windowsMyDocuments`
+
+### Enhancing the terminal
+X2Go gives you a terminal-window `term` without scrollbars. If you want them, here is an minimal .Xdefaults file that will give you just that, and that serves as an example of properties you can set for `xterm`
+
+	xterm*background: black
+	xterm*foreground: white
+	xterm*loginShell: true
+	xterm*scrollBar: true
+	xterm*rightScrollBar: true
+	xterm*saveLines: 50000
+	xterm*jumpScroll: true
+	xterm*scrollTtyOutput: false
+	xterm*scrollKey: true
+	xterm*alwaysUseMods: true
+	xterm*metaSendsEscape: true
+	xterm*utf8Title: true
+
+## mobaXterm
 mobaXterm has nothing to do with Moba, but it lets you display X11 graphics on your local PC if you are running Windows. 
-As of writing, it is not installable on your NHN pc without admin-privileges. 
+Currently gutorm is testing out x2go (see above) which gives faster graphical output - and it avoids the X-client on the windows machine.
+This section migth be removed if the test works out well.
+
+As writing, it is not installable on your NHN pc without admin-privileges. 
 https://gitlab.com/huntgenes/hunt-cloud-community/-/wiki_pages/mobaxterm gives a good description on how to install it - but there are two ticks needed to make it work:
 
 * The ip-adress you need to use is not 10.5.5.12, but rather the one of your entry-server (for harvest-home it is 10.5.5.11)
