@@ -7,7 +7,7 @@ It might or might not contain useful tips for you.
     - [X2Go](#x2go)
         - [Mounting you home directory](#mounting-you-home-directory)
         - [Enhancing the terminal](#enhancing-the-terminal)
-    - [mobaXterm](#mobaxterm)
+    - [(mobaXterm)](#mobaxterm)
 - [byobu](#byobu)
 - [Git (or rather Github)](#git-or-rather-github)
     - [Set user/email](#set-useremail)
