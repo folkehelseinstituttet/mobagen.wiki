@@ -20,7 +20,8 @@ It might or might not contain useful tips for you.
 # Windows client side software
 You will need some extra software on the client side in order to display graphics, or even a browser. Here are a couple of suggestions
 ## X2Go
-X2Go uses a server on HuntCloud to display graphics to it's client counterpart on the windows machine. 
+X2Go uses a X-server on HuntCloud to display graphics to it's client counterpart on the windows machine. It also is very robust wrt to connection loss - as you will experience when the VPN connection times out. 
+
 Unfortunately it is not installable (November 2019) on your NHN pc without admin-privileges. 
 see https://gitlab.com/huntgenes/hunt-cloud-community/wikis/X2Go#set-up-your-local-computer for installation. (If you use the old harvest server, note that harvest-home holds the ip address 10.5.5.21  which deviate slightly from the guide (the guide says 10.5.5.12))
 
@@ -51,9 +52,9 @@ X2Go gives you a terminal-window `xterm` without scrollbars. Here is an minimal 
 	xterm*metaSendsEscape: true
 	xterm*utf8Title: true
 
-## mobaXterm
+## (mobaXterm)
+Currently gutorm is testing out x2go (see above) which gives faster graphical output.
 'mobaXterm' has nothing to do with Moba, but it lets you display X11 graphics on your local PC if you are running Windows. 
-Currently gutorm is testing out x2go (see above) which gives faster graphical output - and it avoids the X-client on the windows machine.
 This section migth be removed if the test works out well.
 
 As writing, it is not installable on your NHN pc without admin-privileges. 
