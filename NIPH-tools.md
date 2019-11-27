@@ -7,6 +7,8 @@ It might or might not contain useful tips for you.
     - [X2Go](#x2go)
         - [Mounting you home directory](#mounting-you-home-directory)
         - [Enhancing the terminal](#enhancing-the-terminal)
+        - [Bugs/workarounds](#bugsworkarounds)
+            - [Cut'n paste stops working between PC and HuntCloud lab](#cutn-paste-stops-working-between-pc-and-huntcloud-lab)
     - [(mobaXterm)](#mobaxterm)
 - [byobu](#byobu)
 - [Git (or rather Github)](#git-or-rather-github)
@@ -51,6 +53,12 @@ X2Go gives you a terminal-window `xterm` without scrollbars. Here is an minimal 
 	xterm*alwaysUseMods: true
 	xterm*metaSendsEscape: true
 	xterm*utf8Title: true
+	
+### Bugs/workarounds
+#### Cut'n paste stops working between PC and HuntCloud lab
+It seems this happens after a disconnect. Have not found any workaround, but sometimes disconnecting/reconnecting  the session helps.
+You might also try to put something on the copy buffer on both side, it is claimed to help (but has not yet worked for me)
+
 
 ## (mobaXterm)
 Currently gutorm is testing out x2go (see above) which gives faster graphical output.
