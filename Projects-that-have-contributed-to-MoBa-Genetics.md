@@ -34,6 +34,7 @@ Pål R. Njølstad/UiB extended genotyping in the project Novel Tools for Childho
 
 ### ROTTERDAM2 (PDB 315) 315/Njølstad/ROTTERDAM2
 Pål R. Njølstad/UiB extended genotyping in the project Novel Tools for Childhood Predisposition to Obesity and Diabetes with 3000 triads (9000 samples) in 2018. The selection criteria were the same as for Harvest. The samples were genotyped at Erasmus MC, Rotterdam, Netherlands using Illumina GSAMDv1.0 (aka. Global Screening Array MD v.1.0). 
+
 If you're up to it, check the [highly technical details about this data-set](QC-Rotterdam2), including QC documentation.
 
 ### NORMENT1 (PDB 1479)
