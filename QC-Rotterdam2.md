@@ -33,5 +33,13 @@ The data in MobaGenetics have been mapped to Build 37 using [GSA 1.0 mapping](ht
 only the first id will be kept (here rs878855075)
 * If the variant is part of the [HuGe-F added Multiple Disease markers](http://glimdna.org/global-screening-array.html) to the standard GSA chip (hence called GSA-MD), the marker-names are left unchanged. 
 
+## Excluded samples/marker-lists
+
+_We might add a link here to a list that show_
+
+* what samples/markers have been removed 
+* at what point in the QC pipeline
+* for what reason
+
 
 
