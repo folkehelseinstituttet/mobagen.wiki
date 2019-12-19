@@ -4,6 +4,7 @@
 - [Genotyping](#genotyping)
 - [QC done by MobaGenetics/NIPH](#qc-done-by-mobageneticsniph)
     - [Markers/variant naming](#markersvariant-naming)
+    - [Excluded samples/marker-lists](#excluded-samplesmarker-lists)
 
 <!-- markdown-toc end -->
 
