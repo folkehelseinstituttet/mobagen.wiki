@@ -53,9 +53,8 @@ You can also start preparing for the big day now, but without the authenticator 
 
 Open the Software center and install the following:
 
-* putty  (more instructions below)
-* OpenVPN client see the section below - you might not even see it in Software Center
-* MobaXterm (not available but might be described later. It has nothing to do with the Moba data btw ... 
+* putty  (more instructions below). 
+* OpenVPN client see the section below - you might not even see it in Software Center but will get it if you ask for it.
 
 
 _(Deprecated? We used to have to Ask NHN to open UDP port 1149 - but it is now open for anyone trying to reach 129.241.176.121 )_
@@ -83,6 +82,8 @@ Remember that you will see two usernames:
 From here, you will be able to follow the instructions on [how to connect to Hunct Cloud](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) . 
 
 #### putty instructions (Windows)
+(Edit/note to self December 2019 : You probably will install [X2Go](NIPH-tools#x2go) anyway that will replace putty : Could anyone check if putty is needed to bootstrap X2Go or if we just could replace this section by an X2Go section?)
+
 
 Here is  a list over putty parameters you might want to set
 * Hostname (mandatory, and described in 'How to Connect')

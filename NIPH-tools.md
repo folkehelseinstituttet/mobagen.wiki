@@ -22,7 +22,7 @@ It might or might not contain useful tips for you.
 # Windows client side software
 You will need some extra software on the client side in order to display graphics, or even a browser. Here are a couple of suggestions
 ## X2Go
-X2Go uses a X-server on HuntCloud to display graphics to it's client counterpart on the windows machine. It also is very robust wrt to connection loss - as you will experience when the VPN connection times out. 
+[X2Go](#x2go) uses the X-server on HuntCloud to display graphics to it's client counterpart on the windows machine. It also is very robust when it comes to connection loss - as you will experience when the VPN connection times out. 
 
 Unfortunately it is not installable (November 2019) on your NHN pc without admin-privileges. 
 see https://gitlab.com/huntgenes/hunt-cloud-community/wikis/X2Go#set-up-your-local-computer for installation. (If you use the old harvest server, note that harvest-home holds the ip address 10.5.5.21  which deviate slightly from the guide (the guide says 10.5.5.12))
@@ -56,12 +56,12 @@ X2Go gives you a terminal-window `xterm` without scrollbars. Here is an minimal 
 	
 ### Bugs/workarounds
 #### Cut'n paste stops working between PC and HuntCloud lab
-It seems this happens after a disconnect. Have not found any workaround, but sometimes disconnecting/reconnecting  the session helps.
+It seems this happens after a vpn drop. Disconnecting/reconnecting the session seems to helps. Since vpn times out ever 12 (?) you should explicitly disconnect the X2Go session (there is a button for that) at the end of the day.
+
 You might also try to put something on the copy buffer on both side, it is claimed to help (but has not yet worked for me)
 
-
 ## (mobaXterm)
-Currently gutorm is testing out x2go (see above) which gives faster graphical output.
+x2go (see above) which gives faster graphical output.
 'mobaXterm' has nothing to do with Moba, but it lets you display X11 graphics on your local PC if you are running Windows. 
 This section migth be removed if the test works out well.
 
@@ -91,6 +91,7 @@ Check out [git instructions for huntcloud](https://gitlab.com/huntgenes/hunt-clo
 
 In addition you might want to tell git who you are, once and for all
 
+
 ## Set user/email
 The commands below assumes that you are using only on git server (for example github), with the same username for all repositories.
 * git config --global user.email "you@fhi.no"
@@ -119,7 +120,7 @@ See  https://packaging.python.org/guides/installing-using-pip-and-virtual-enviro
 
 Some of the modules and the reason for why they are installed
 
-* snakemake is o   # our main workflow tool. Need new version in order to get stuff like reporting
+* snakemake is our main workflow tool. Need new version in order to get stuff like reporting
 * Jinja2 for reporting through snakemake
 * pygraphviz for reporting
 * networkx for reporting
@@ -130,15 +131,17 @@ Some of the modules and the reason for why they are installed
 
 
 ### pip freeze ouput
-This is a fast and dirty pip freeze command from 2019.11.06 . NOT complete. Laters we will typically have 
+This is a fast and dirty pip freeze command from 2019.12.19 . NOT necessarily complete. Laters we will might have som more documentations, ... or not.
 
 appdirs==1.4.3
 attrs==19.3.0
 certifi==2019.9.11
 chardet==3.0.4
 ConfigArgParse==0.15.1
+cycler==0.10.0
 datrie==0.8
 decorator==4.4.1
+descartes==1.1.0
 docutils==0.15.2
 gitdb2==2.0.6
 GitPython==3.0.4
@@ -146,22 +149,32 @@ idna==2.8
 importlib-metadata==0.23
 Jinja2==2.10.3
 jsonschema==3.1.1
+kiwisolver==1.1.0
 MarkupSafe==1.1.1
+matplotlib==3.1.1
+mizani==0.6.0
 more-itertools==7.2.0
 networkx==2.4
 numpy==1.17.3
+palettable==3.3.0
 pandas==0.25.2
+patsy==0.5.1
+plotnine==0.6.0
 psutil==5.6.3
+Pygments==2.4.2
 pygraphviz==1.5
+pyparsing==2.4.5
 pyrsistent==0.15.5
 python-dateutil==2.8.0
 pytz==2019.3
 PyYAML==5.1.2
 ratelimiter==1.2.0.post0
 requests==2.22.0
+scipy==1.3.2
 six==1.12.0
 smmap2==2.0.5
 snakemake==5.7.4
+statsmodels==0.10.1
 urllib3==1.25.6
 wrapt==1.11.2
 zipp==0.6.0
