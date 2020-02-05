@@ -17,6 +17,10 @@ Most of the stuff here you will hopefully do only once - so follow the instructi
     - [Later logins](#later-logins)
     - [Setup of your Hunt Cloud environment](#setup-of-your-hunt-cloud-environment)
 - [General tips once everything is in place](#general-tips-once-everything-is-in-place)
+    - [Getting data into HuntCloud](#getting-data-into-huntcloud)
+        - [TSD](#tsd)
+        - [SFTP](#sftp)
+        - [HTTP](#http)
     - [Getting results out of HuntCloud](#getting-results-out-of-huntcloud)
     - [Case study: NIPH](#case-study-niph)
     - [Crude and unsorted tips](#crude-and-unsorted-tips)
@@ -160,6 +164,21 @@ Examples of Other programs you might need are (
 
 # General tips once everything is in place
 Once logged into Hunt Cloud - here are some tips
+
+## Getting data into HuntCloud
+
+### TSD
+You need export privileges in [TSD](https://www.uio.no/english/services/it/research/sensitive-data/) to get data out. 
+If you have the necessary privileges refer to [import/export](data.tsd.usit.no) .
+### SFTP
+If your data are on a secure ftp server, a port will have to be opened for you. 
+Your project leader will have to send a mail to cloud@hunt.ntnu.no and
+ask for a temporary opening of ports - let them know you are using SFTP.
+### HTTP
+Unix commands such that `wget` will download the results from an URL. 
+You can also use a browser - for big files  make sure that downloads are saved on a 
+locations with enough room ...
+
 
 ## Getting results out of HuntCloud
 
