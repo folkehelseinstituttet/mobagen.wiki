@@ -5,7 +5,11 @@ https://www.fhi.no/en/studies/moba/
 Slack is an instant messaging app widely used. The NIPH has created a channel so that researchers working with MoBa can help each other out/collaborate. See [the README file](https://github.com/folkehelseinstituttet/mobagen/blob/master/README.md) for more information about how to join/connect.
 ## Connection issues
 ### Can I access my HuntCloud lab while travelling abroad?
-You can, but your local IP address will need to be whitelisted by the fine folks running HuntCloud.  
+You can, but your local IP address will need to be whitelisted by the fine folks running HuntCloud.  https://www.whatismyip.org/my-ip-address is a handy way to find your ip-address as seen by HuntCloud.  
+
+### Can't get access to my X2Go windows anymore!
+X2Go can apparently be confused when you multiscreen windows is changed by you removing the extra screens. 
+When nothing else works, the only way I've found to fix this is to close the session (disconnect will not do it) and start over again. Byobu will save your day though ...
 
 
 
