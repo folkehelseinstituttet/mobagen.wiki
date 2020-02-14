@@ -3,9 +3,10 @@ This page is offered as a reference page to describe where MoBa Genetics data ha
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Table of Contents**
 
-- [-](#-)
-    - [HARVEST (PDB 1438, 315) 1438/Magnus/HARVEST24 and 315/Njølstad/HARVEST12](#harvest-pdb-1438-315-1438magnusharvest24-and-315njølstadharvest12)
-        - [Selection criterias for samples in Harvest](#selection-criterias-for-samples-in-harvest)
+- [](#)
+    - [](#-1)
+        - [HARVEST (PDB 1438, 315) 1438/Magnus/HARVEST24 and 315/Njølstad/HARVEST12](#harvest-pdb-1438-315-1438magnusharvest24-and-315njølstadharvest12)
+            - [Selection criterias for samples in Harvest](#selection-criterias-for-samples-in-harvest)
         - [ROTTERDAM1 (PDB315) - 315/Njølstad/ROTTERDAM1](#rotterdam1-pdb315---315njølstadrotterdam1)
         - [ROTTERDAM2 (PDB 315) 315/Njølstad/ROTTERDAM2](#rotterdam2-pdb-315-315njølstadrotterdam2)
         - [NORMENT1 (PDB 1479)](#norment1-pdb-1479)
@@ -22,7 +23,8 @@ This page is offered as a reference page to describe where MoBa Genetics data ha
 
 <!-- markdown-toc end -->
 
-#
+<!-- Gutorm: Keep these two empty headers to let automatic toc content generation by emacs work -->
+# 
 ## 
 
 ### HARVEST (PDB 1438, 315) 1438/Magnus/HARVEST24 and 315/Njølstad/HARVEST12
