@@ -17,7 +17,7 @@ This page is offered as a reference page to describe where MoBa Genetics data ha
 
 
 ### HARVEST (PDB 1438, 315) 1438/Magnus/HARVEST24 and 315/Njølstad/HARVEST12
-The project Better Health by Harvesting Biobanks (aka. Harvest) led by Per Magnus received funding for genotyping 4000 triads (mother, father and child) from the Norwegian Research Council. Together with grants from the European Research Council and the University of Bergen to the project Novel Tools for Childhood Predisposition to Obesity and Diabetes led by Pål R. Njølstad financing 7000 triads, this round of genotyping included approximately 11 000 triads (33 000 samples). The samples were genotyped at Genomics Core Facility, Trondheim, Norway. Two slightly different chips were used; Illumina HumanCoreExome12v1.1 and Illumina HumanCoreExome24v1.0.
+The project Better Health by Harvesting Biobanks (aka. Harvest) led by Per Magnus received funding for genotyping 4000 triads (mother, father and child) from the Norwegian Research Council around 2012/2013. Together with grants from the European Research Council and the University of Bergen to the project Novel Tools for Childhood Predisposition to Obesity and Diabetes led by Pål R. Njølstad financing 7000 triads, this round of genotyping included approximately 11 000 triads (33 000 samples). The samples were genotyped at Genomics Core Facility, Trondheim, Norway. Two slightly different chips were used; Illumina HumanCoreExome12v1.1 and Illumina HumanCoreExome24v1.0.
 
 #### Selection criterias for samples in Harvest
 The triads in the project were selected randomly, however samples matching any of the following criteria were excluded: 
