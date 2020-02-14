@@ -24,13 +24,13 @@ You will need some extra software on the client side in order to display graphic
 ## X2Go
 [X2Go](#x2go) uses the X-server on HuntCloud to display graphics to it's client counterpart on the windows machine. It also is very robust when it comes to connection loss - as you will experience when the VPN connection times out. 
 
-Unfortunately it is not installable (November 2019) on your NHN pc without admin-privileges. 
-see https://gitlab.com/huntgenes/hunt-cloud-community/wikis/X2Go#set-up-your-local-computer for installation. (If you use the old harvest server, note that harvest-home holds the ip address 10.5.5.21  which deviate slightly from the guide (the guide says 10.5.5.12))
+It is available on FHI/NIPH from the Software Center, but install issues have been reported (let Gutorm know if it works smoothly for you so he can remove this warning :-)  
+See https://gitlab.com/huntgenes/hunt-cloud-community/wikis/X2Go#set-up-your-local-computer for installation. (If you use the old harvest server, note that harvest-home holds the ip address 10.5.5.21  which deviate slightly from the guide (the guide says 10.5.5.12))
 
 In addition to what is stated in the setup-guide, you might want to do the following:
 
 ### Mounting you home directory 
-On the Share folder (norwegian Delte mapper), select one or more paths available on your local machine. Do **not** mount shared FHI resources like F: or H:
+On the Share folder (in Norwegian "Delte mapper"), select one or more paths available on your local machine. Do **not** mount shared FHI resources like F: or H:
 Checking automount will make those folders available for every session - making it easy to get data into and out of your lab. 
 
 Do not forget that *you are responsible for keeping sensitive data within HuntCloud*: This can never be stressed enough.
