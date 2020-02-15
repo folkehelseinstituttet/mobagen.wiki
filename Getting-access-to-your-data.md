@@ -21,6 +21,7 @@ Most of the stuff here you will hopefully do only once - so follow the instructi
         - [TSD](#tsd)
         - [SFTP](#sftp)
         - [HTTP](#http)
+            - [Firefox](#firefox)
     - [Getting results out of HuntCloud](#getting-results-out-of-huntcloud)
     - [Case study: NIPH](#case-study-niph)
     - [Crude and unsorted tips](#crude-and-unsorted-tips)
@@ -178,6 +179,10 @@ ask for a temporary opening of ports - let them know you are using SFTP.
 Unix commands such that `wget` will download the results from an URL. 
 You can also use a browser - for big files  make sure that downloads are saved on a 
 locations with enough room ...
+#### Firefox
+For Firefox hosted on HuntCloud for example, you could tell Firefox always to ask where to save data.
+(_Edit|Preferences|Downloads_)
+
 
 
 ## Getting results out of HuntCloud
