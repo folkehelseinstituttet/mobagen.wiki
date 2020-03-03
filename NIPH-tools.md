@@ -4,6 +4,8 @@ It might or might not contain useful tips for you.
 **Table of Contents**
 
 - [Windows client side software](#windows-client-side-software)
+    - [openVPN](#openvpn)
+    - [putty](#putty)
     - [X2Go](#x2go)
         - [Mounting you home directory](#mounting-you-home-directory)
         - [Enhancing the terminal](#enhancing-the-terminal)
@@ -20,12 +22,31 @@ It might or might not contain useful tips for you.
 <!-- markdown-toc end -->
 
 # Windows client side software
-You will need some extra software on the client side in order to display graphics, or even a browser. Here are a couple of suggestions
+You will need some extra software on the client side in order to
+display graphics, or even a browser. Here are a couple of suggestions
+
+As of 3.3.2020, these programs are available on the NIPH Software
+Center, but not visible to everybody. You will need to get access.
+
+## openVPN 
+Mentioned in the [Getting access to your data](Getting-access-to-your-data) page.
+
+## putty 
+Might be necessary before you get your X2Go set up. Mentioned in the [Getting access to your data](Getting-access-to-your-data) page.
+
+
 ## X2Go
-[X2Go](#x2go) uses the X-server on HuntCloud to display graphics to it's client counterpart on the windows machine. It also is very robust when it comes to connection loss - as you will experience when the VPN connection times out. 
+[X2Go](#x2go) uses the X-server on HuntCloud to display graphics to
+it's client counterpart on the windows machine. It also is very robust
+when it comes to connection loss - as you will experience when the VPN
+connection times out.
 
 It is available on FHI/NIPH from the Software Center, but install issues have been reported (let Gutorm know if it works smoothly for you so he can remove this warning :-)  
-See https://gitlab.com/huntgenes/hunt-cloud-community/wikis/X2Go#set-up-your-local-computer for installation. (If you use the old harvest server, note that harvest-home holds the ip address 10.5.5.21  which deviate slightly from the guide (the guide says 10.5.5.12))
+See
+https://gitlab.com/huntgenes/hunt-cloud-community/wikis/X2Go#set-up-your-local-computer
+for installation. (If you use the old harvest server, note that
+harvest-home holds the ip address 10.5.5.21 which deviate slightly
+from the guide (the guide says 10.5.5.12))
 
 In addition to what is stated in the setup-guide, you might want to do the following:
 
