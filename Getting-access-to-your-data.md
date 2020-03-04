@@ -1,6 +1,14 @@
-This page has currently been tested only for users working from within the infrastructure of the NIPH. Nevertheless, it could be useful for others as well. It us a wrapper on other info found for HuntCloud, but tries to be more tailored to use of the moba data. 
+This page has currently been tested only for users working from within
+the infrastructure of the NIPH. Nevertheless, it could be useful for
+others as well. It us a wrapper on other info found for HuntCloud, but
+tries to be more tailored to use of the moba data.
  
-Most of the stuff here you will hopefully do only once - so follow the instructions closely - and help update them if they are outdated.
+Most of the stuff here you will hopefully do only once - so follow the
+instructions closely - and help update them if they are outdated.
+
+NOTE: HuntCloud connections instructions have been updated after this
+was written, so this page can probably be simplified. Please tell gthh
+(at) fhi.no about errors/confusing items.
 
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Table of Contents**
@@ -39,10 +47,16 @@ Also a Hunt Clod user agreement needs to be signed - (<todo: describe/link>)
 
 # Software and setup
 
-The main source for setting up you connection is [on the official HuntCloud wiki](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) . For Windows, and especially if you have a computer on the NIPH net, be sure to read the instructions below! The most important there is the instructions on how to sort out securities issues connected 
-to not having admin-privileges on your computer. Therefor, these instructions might be relevant for others labs as well.
+The main source for setting up you connection is [on the official
+HuntCloud wiki](https://docs.hdc.ntnu.no/getting-started/). For
+Windows, and especially if you have a computer on the NIPH net, be
+sure to read the instructions below! The most important here is the
+instructions on how to sort out securities issues connected to not
+having admin-privileges on your computer. Therefor, these instructions
+might be relevant for others labs as well.
 
-When everything is done, you will have access to a linux environment where you have a lot of privileges (but not full superuser). 
+When everything is done, you will have access to a linux environment
+where you have a lot of privileges (but not full superuser).
 
 
 ## Extra instructons/precisions for computers on the NIPH network
@@ -52,7 +66,7 @@ from one. And that will most probably be the case if you have a NIPH
 owned Windows computer.
 
 Start with credential related items of [HuntCloud
-instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect)
+instructions](https://docs.hdc.ntnu.no/getting-started/)
 until you have set up your Google Authenticator.  The app _Signal_
 does not need to have access to everything on your phone - actually it
 makes sense to install the desktop version of it just for the ability
@@ -81,21 +95,27 @@ _(Deprecated? We used to have to Ask NHN to open UDP port 1149 - but it is now o
 
 If you cannot see the OpenVPN client on the Software Center, contact the IT Helpdesk and ask for access. (necessary as October 2019)
 
-[The HuntCloud instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect)  will carry you most of  the way through, but here are a couple of tricks that will save you time.
+[The HuntCloud instructions](https://docs.hdc.ntnu.no/getting-started/configure-vpn/#_2-1-install-the-vpn-software)  will carry you most of  the way through, but here are a couple of tricks that will save you time.
 
 
-After you have gotten your username.7z file as per Hunt Cloud instructions, you should be able to unpack it by right-clicking it and using the ‘pakk ut’ command (assuming Norwegian as language). The username.ovpn is used to configure OpenVPN.
+After you have gotten your username.7z file as per Hunt Cloud
+instructions, you should be able to unpack it by right-clicking it and
+using the ‘pakk ut’ command (assuming Norwegian as language). The
+username.ovpn is used to configure OpenVPN.
 
-However, only someone with admin privileges can import that file - and they might make you open a helpdesk-ticket.
-What I did was to say I needed admin-access to set up the VPN, and then gave them remote access to my computer. 
-As soon as they have imported the file, you can manage the rest yourself. 
+However, only someone with admin privileges can import that file - and
+they might make you open a helpdesk-ticket.  What I did was to say I
+needed admin-access to set up the VPN, and then gave them remote
+access to my computer.  As soon as they have imported the file, you
+can manage the rest yourself.
 
 Remember that you will see two usernames: 
+
 1. The username that you will use every time you set up a VPN connection, and where the Google Authenticator will give you a new passord every 30 seconds or so.
 2. The username with the passphrase (see instructions) and that will be saved since it won't change.
 
 
-From here, you will be able to follow the instructions on [how to connect to Hunct Cloud](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) . 
+From here, you will be able to follow the instructions on [how to connect to Hunct Cloud](https://docs.hdc.ntnu.no/getting-started/configure-vpn/#_2-1-install-the-vpn-software) . 
 
 #### putty instructions (Windows)
 (Edit/note to self December 2019 : You probably will install [X2Go](NIPH-tools#x2go) anyway that will replace putty : Could anyone check if putty is needed to bootstrap X2Go or if we just could replace this section by an X2Go section?)
