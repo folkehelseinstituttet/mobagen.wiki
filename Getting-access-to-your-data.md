@@ -47,13 +47,23 @@ When everything is done, you will have access to a linux environment where you h
 
 ## Extra instructons/precisions for computers on the NIPH network
 
-Unless you are superuser/root on your computer, you will need help from one. And that will most probably be the case if you have a NIPH owned Windows computer.
+Unless you are superuser/root on your computer, you will need help
+from one. And that will most probably be the case if you have a NIPH
+owned Windows computer.
 
-Start with credential related items of [HuntCloud instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect) until you have set up your Google Authenticator. 
-The app _Signal_ does not need to have access to everything on your phone - actually it makes sense to install the desktop version of it just for the ability to copy/paste passwords.
-You won't need _Signal_ more than once for HuntCloud, but it is a nice and handy app for sharing messages later. 
+Start with credential related items of [HuntCloud
+instructions](https://gitlab.com/huntgenes/hunt-cloud-community/wikis/how-to-connect)
+until you have set up your Google Authenticator.  The app _Signal_
+does not need to have access to everything on your phone - actually it
+makes sense to install the desktop version of it just for the ability
+to copy/paste passwords.  You won't need _Signal_ more than once for
+HuntCloud, but it is a nice and handy app for sharing messages later.
 
-You can also start preparing for the big day now, but without the authenticator you won't get very far. 
+You can also start preparing for the big day now, but without the
+authenticator you won't get very far.
+
+A separate page, [NIPH tools](NIPH-tools) exists for details that are
+beyond the task of getting connected. Feel free to find tips there as well. 
 
 ### Windows 
 
