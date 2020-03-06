@@ -11,6 +11,7 @@ It might or might not contain useful tips for you.
         - [Enhancing the terminal](#enhancing-the-terminal)
         - [Bugs/workarounds](#bugsworkarounds)
             - [Cut'n paste stops working between PC and HuntCloud lab](#cutn-paste-stops-working-between-pc-and-huntcloud-lab)
+            - [Cannot reconnect](#cannot-reconnect)
     - [(mobaXterm)](#mobaxterm)
 - [byobu](#byobu)
 - [Git (or rather Github)](#git-or-rather-github)
@@ -80,6 +81,12 @@ X2Go gives you a terminal-window `xterm` without scrollbars. Here is an minimal 
 It seems this happens after a vpn drop. Disconnecting/reconnecting the session seems to helps. Since vpn times out ever 12 (?) you should explicitly disconnect the X2Go session (there is a button for that) at the end of the day.
 
 You might also try to put something on the copy buffer on both side, it is claimed to help (but has not yet worked for me)
+
+#### Cannot reconnect
+I usually use the de-connect when I leave for the day - this is to
+avoid that closed vpn confuses x2go. Once in a while, you will need to
+restart x2go on the PC side. It's probably best to close x2go all
+together.
 
 ## (mobaXterm)
 x2go (see above) which gives faster graphical output.
