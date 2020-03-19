@@ -49,13 +49,11 @@ The triads in the project were selected randomly, however samples matching any o
  6. pregnancies where the mother did not answer the first questionnaire (Q1) (as a proxy for higher fallout rate)
  7. missing parental DNA samples.
 
-### ROTTERDAM1 (PDB315) - 315/Njølstad/ROTTERDAM1
+### ROTTERDAM1 (PDB 315) - 315/Njølstad/ROTTERDAM1
 Pål R. Njølstad/UiB extended genotyping in the project Novel Tools for Childhood Predisposition to Obesity and Diabetes with 6000 triads (18 000 samples) in 2017. The selection criteria were the same as for Harvest. The samples were genotyped at Erasmus MC, Rotterdam, Netherlands using Illumina GSAMDv1.0 (aka. Global Screening Array MD v.1.0).
 
 ### ROTTERDAM2 (PDB 315) 315/Njølstad/ROTTERDAM2
 Pål R. Njølstad/UiB extended genotyping in the project Novel Tools for Childhood Predisposition to Obesity and Diabetes with 3000 triads (9000 samples) in 2018. The selection criteria were the same as for Harvest. The samples were genotyped at Erasmus MC, Rotterdam, Netherlands using Illumina GSAMDv1.0 (aka. Global Screening Array MD v.1.0). 
-
-If you're up to it, check the [highly technical details about this data-set](QC-Rotterdam2), including QC documentation.
 
 ### NORMENT1 (PDB 1479)
 Ole Andreassen at NORMENT (Norsk senter for forskning på mentale lidelser) have performed genotyping in several sub-projects between 2015 and 2018, all at deCODE genetics, Reykjavik, Iceland. These are internally coded jan15, jun15, may16 and feb18. There should, in principle, not be any overlapping samples in Harvest, Rotterdam1, Rotterdam2, may16 and feb18. However, jan15 and jun15 will have overlapping samples with other projects due to their selection criteria.
