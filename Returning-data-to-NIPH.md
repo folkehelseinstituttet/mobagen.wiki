@@ -24,26 +24,27 @@
 
 # Background
 ## Some historical details
-The Norwegian Institute of Public Health (NIPH) controls of several
-cohorts with available biological samples for research. These
-biological samples have been used in various research projects over
-the last decades, for instance in projects performing genetic
-sequencing, telomere length analyses, methylation analyses, and
-genotyping. In the written agreements between NIPH and the research
-projects there has always been a clause stating that NIPH can obtain a
-copy of the analysis results. However, due to a legal limitation NIPH
-was not allowed to receive such data before a legislative change
-opened for this possibility in 2019. This has created a backlog of
-genetic data that is being returned and hence this page.
+The Norwegian Institute of Public Health
+(NIPH)(https://www.fhi.no/en/) controls of several cohorts with
+available biological samples for research. These biological samples
+have been used in various research projects over the last decades, for
+instance in projects performing genetic sequencing, telomere length
+analyses, methylation analyses, and genotyping. In the written
+agreements between NIPH and the research projects there has always
+been a clause stating that NIPH can obtain a copy of the analysis
+results. However, due to a legal limitation NIPH was not allowed to
+receive such data before a legislative change opened for this
+possibility in 2019. This has created a backlog of genetic data that
+is being returned and hence this page.
 
 ### Consequences 
 
 If your project has conducted analyses on biological samples from
 NIPH, then the data unit at the institute would like a copy of the raw
 and unedited results from these analyses. The Norwegian Mother, Father
-and Child Cohort Study (MoBa) is currently the biggest cohort, however
-the regulations described in this document applies to all NIPH
-controlled cohorts.
+and Child Cohort Study [MoBa](https://www.fhi.no/en/studies/moba/) is
+currently the biggest cohort, however the regulations described in
+this document applies to all NIPH controlled cohorts.
 
 ## Definitions
 In the following
@@ -99,15 +100,14 @@ contributing projects over the last decade.
 
 Before retrieved data is made generally available to other research
 projects, proper quality control (QC) and accompanying documentation
-is necessary.  This is crucial to reduce the risk of errors in
+is necessary. This is crucial to reduce the risk of errors in
 downstream analyses and to ensure easily available information for
-users with varying technical skills.  (In certain cases, raw data (the
+users with varying technical skills. (In certain cases, raw data (the
 original scan) might be available before a full MobaGenetics QC has
 been done)
 
 ### Sharing data
-Any
-data sharing between two projects have to go through NIPH. Direct
+Any data sharing between two projects have to go through NIPH. Direct
 sharing between two projects is forbidden. All projects with the
 required approvals will obtain data directly from NIPH.
 
@@ -179,21 +179,22 @@ The sections typical data needed for different analysis types.
   the samplesheet)
 
 # How to send us data
-## Password/passphrase
+## Password/pass-phrase
 
 As stated before, the archive/compressed file must be encrypted with a
-strong passphrase before you send them to us.  (The passphrase should
+strong passphrase before you send them to us.  (The pass-phrase should
 be at least 20 characters, typos are welcomed …)
 
 * If the files came pre-packed and strongly encrypted from the lab,
   all is well
-* If not, just use a software like 7zip to make an archive. 7zip works
-  on most platforms and let you encrypt the data as a bonus. You can
-  also use zip, gpg and most standard encryption methods.
+* If not, just use a software like [7zip](https://www.7-zip.org/) to
+  make an archive. 7zip works on most platforms and let you encrypt
+  the data as a bonus. You can also use zip, gpg and most standard
+  encryption methods.
 * If you are using uncommon/licensed encryption software: Check before
 sending that we actually will be able to de-crypt.
 
-The passphrase should be sent to us using a secure channel. Email is
+The pass-phrase should be sent to us using a secure channel. Email is
 _not_ secure!
 
 We suggest:
