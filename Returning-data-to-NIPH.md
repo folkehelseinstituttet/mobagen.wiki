@@ -10,8 +10,8 @@
         - [Sharing data](#sharing-data)
 - [What we need from you](#what-we-need-from-you)
     - [Project information](#project-information)
-    - [Info to order/get from the lab  split on scanner technology](#info-to-orderget-from-the-lab--split-on-scanner-technology)
-        - [Common](#common)
+    - [Info to order/get from the lab](#info-to-orderget-from-the-lab)
+        - [Common info](#common-info)
         - [GWAS details](#gwas-details)
         - [Methylation (EWAS) details](#methylation-ewas-details)
 - [How to send us data](#how-to-send-us-data)
@@ -72,14 +72,14 @@ possible after result from the analysis is ready. In order to achieve
 this goal, with limited available staff, we are forced to set some
 strict rules for retrieving data, as described below.
 
-- Any project with analysis results from biological samples in any
+1. Any project with analysis results from biological samples in any
   NIPH controlled cohort are required to transfer a copy of the
   raw/unedited data as described below.
-- All samples delivered to the project from the biobank have to be
+1. All samples delivered to the project from the biobank have to be
   accounted for in the returned results. If a sample for some reason
   does not have any associated analysis results, the reason for this
   need to be listed in an associated document.
-- Documentation describing details of the performed analysis.
+1. Documentation describing details of the performed analysis.
 
 The research project will receive the required connection files to
 link biological samples with phenotypes in their project after the
@@ -90,12 +90,12 @@ their analyses which is why we prioritize this task.
 ## Will my data be available to everybody?
 
 Analysis results transferred back to NIPH will be made available to
-other research projects as soon as possible. While NIPH acknowledges
-the time and resources associated with generating new data, efficient
-sharing of data is beneficial for all projects long term. This is
-exemplified by the 100.000+ genotyped samples in MoBa now available to
-the research community a result of several contributing projects over
-the last decade.
+other acknowledged research projects as soon as possible. While NIPH
+acknowledges the time and resources associated with generating new
+data, efficient sharing of data is beneficial for all projects long
+term. This is exemplified by the 100.000+ genotyped samples in MoBa
+now available to the research community a result of several
+contributing projects over the last decade.
 
 Before retrieved data is made generally available to other research
 projects, proper quality control (QC) and accompanying documentation
@@ -116,24 +116,25 @@ First, please make sure we do _not_ receive
 analysis results from other samples than the ones you received from
 NIPH. In situations where projects include samples from multiple
 sources, make sure only results from the samples sent from the NIPH
-biobank is returned to FHI. NIPH is not allowed to receive data on
-samples not in cohorts controlled by the institution.  
+biobank is returned to NIPH. NIPH is not allowed to receive data on
+samples not in cohorts controlled by the institution.
 
-The information
-below is structured in two sections: Information about your project,
-and data you will receive from the lab you use to analyze the data
-(GWAS/EWAS, Telomere etc). You should tell the lab in advance, what is
-expected from them.  
+The information below is structured in two sections: Information about
+your project, and data you will receive from the lab you use to
+analyze the data (GWAS/EWAS, Telomere etc). You should tell the lab in
+advance, what is
+expected from them.
 
 ## Project information 
 
-General information aboutyour project:
+General information about your project:
 * Project name
 * Contact person for feedback concerning data-delivery
-* NIPH project number (PDBxxxx) 
-* NIPH biobank retrieval/batch number you received with the samples (nnnn)
+* NIPH project number (_PDBxxxx_) 
+* NIPH biobank retrieval/batch number you received with the samples
+  (_nnnn_)
 
-## Info to order/get from the lab  split on scanner technology
+## Info to order/get from the lab
 
 Different analyses necessarily produce different output. It is
 generally difficult to list every single piece of information in a
@@ -141,21 +142,24 @@ detailed list. As a general rule NIPH want a copy of any information
 provided by the lab in an unedited form.
 
 Please send the data provided by the lab in a strongly encrypted
-archive (.zip, .7z, .gzip, .gpg) after having checked that they containt the necessary information(see below). 
+archive (.zip, .7z, .gzip, .gpg) after having checked that they
+contain the necessary information(see below).
 
-See the section about _How to send us data_ concerning encryption.
+See [How to send us data](#how-to-send-us-data) concerning encryption.
 
-### Common
+### Common info
 * Information about run date, chip usually provided in the lab’s own
-  QC report.
-* The chip’s documentation, typically a manifest file.
+  QC report
+* The chip’s documentation, typically a manifest file
 * Samplesheet(s) that at minimum maps chip-positions to the sample-id
   you got from the NIPH biobank (typically 6-digit numbers)
 * Analyzed data for all samples. If you got 1222 samples, we will also
 need data about exactly 1222 samples. Sometime samples are of poor
 quality or tests failed for some reason. This is OK, but we still need
 a description of which samples could not be analyzed and why. This
-information will usually be found in the lab’s QC-report.  
+information will usually be found in the lab’s QC-report
+
+The sections typical data needed for different analysis types.
 
 ### GWAS details
 
@@ -187,16 +191,16 @@ be at least 20 characters, typos are welcomed …)
   on most platforms and let you encrypt the data as a bonus. You can
   also use zip, gpg and most standard encryption methods.
 * If you are using uncommon/licensed encryption software: Check before
-sending that we actually will be able to decrypt.  
+sending that we actually will be able to de-crypt.
 
 The passphrase should be sent to us using a secure channel. Email is
 _not_ secure!
 
 We suggest:
 
-* Signal Can be downloaded for desktop and PC. It has many advantages
-  like being free/open source, encrypts messages and has the option
-  for messages to time out
+* [Signal](https://signal.org/) Can be downloaded for desktop and
+  PC. It has many advantages like being free/open source, encrypts
+  messages and has the option for messages to time out
 * Voice (direct conversation or phone)
 * SMS
 
@@ -212,11 +216,14 @@ alternatives for transferring data.
 
 ### TSD 
 
-If you don’t know what TSD is, just skip this section and go to the
-Upload voucher section.  If you are using TSD, contact them and make
-them transfer files to p229. Note that doing so will not give other
-projects access to the data.  p229 and p229mobagenetics are two
-different projects - p229 is a pure administrative project.
+If you don’t know what
+[TSD](https://www.uio.no/english/services/it/research/sensitive-data/)
+is, just skip this section and go to the Upload voucher section.  
+
+If you are using TSD, contact them and make them transfer files to
+p229. Note that doing so will not give other projects access to the
+data.  p229 and p229mobagenetics are two different projects - p229 is
+a pure administrative project.
 
 ### Upload voucher
 We can provide you with a voucher/link that lets you upload data. We
