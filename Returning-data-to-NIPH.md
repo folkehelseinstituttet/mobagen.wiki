@@ -147,17 +147,23 @@ contain the necessary information(see below).
 
 See [How to send us data](#how-to-send-us-data) concerning encryption.
 
+If the lab run their own analysis (e.g. estimating sex or poor quality
+samples), that is of course OK - but it is not a replacement for the
+raw data. We often see that during such 'enhancing' analysis, certain
+information get lost (like raw data or plate/location information).
+
 ### Common info
-* Information about run date, chip usually provided in the lab’s own
-  QC report
+Much of this could be found in the lab's own QC-report. 
+
+* Information about run date
+* Chip (version and year)
 * The chip’s documentation, typically a manifest file
 * Samplesheet(s) that at minimum maps chip-positions to the sample-id
   you got from the NIPH biobank (typically 6-digit numbers)
 * Analyzed data for all samples. If you got 1222 samples, we will also
 need data about exactly 1222 samples. Sometime samples are of poor
 quality or tests failed for some reason. This is OK, but we still need
-a description of which samples could not be analyzed and why. This
-information will usually be found in the lab’s QC-report
+a description of which samples could not be analyzed and why. 
 
 The sections typical data needed for different analysis types.
 
