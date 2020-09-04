@@ -2,6 +2,7 @@
 **Table of Contents**
 
 - [Background](#background)
+    - [Contacts and more information](#contacts-and-more-information)
     - [Some historical details](#some-historical-details)
         - [Consequences](#consequences)
     - [Definitions](#definitions)
@@ -15,7 +16,7 @@
         - [GWAS details](#gwas-details)
         - [Methylation (EWAS) details](#methylation-ewas-details)
 - [How to send us data](#how-to-send-us-data)
-    - [Password/passphrase](#passwordpassphrase)
+    - [Password/pass-phrase](#passwordpass-phrase)
     - [File transfer](#file-transfer)
         - [TSD](#tsd)
         - [Upload voucher](#upload-voucher)
@@ -23,6 +24,15 @@
 <!-- markdown-toc end -->
 
 # Background
+## Contacts and more information
+This page is made as an extension to the official [Returning data to
+MoBa
+page](https://www.fhi.no/en/studies/moba/for-forskere-artikler/tilbakeforing-av-resultater-og-data-til-MoBa/).
+Contact persons etc. is the same regardless of what kind of data is to
+be returned, but for genetic data there is a lot of scanner-specific
+nitty-gritty details that we try to address here. For these details,
+the official NIPH page refers to this one.
+
 ## Some historical details
 The Norwegian Institute of Public Health
 (NIPH)(https://www.fhi.no/en/) controls of several cohorts with
