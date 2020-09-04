@@ -162,6 +162,7 @@ samples), that is of course OK - but it is not a replacement for the
 raw data. We often see that during such 'enhancing' analysis, certain
 information get lost (like raw data or plate/location information).
 
+
 ### Common info
 Much of this could be found in the lab's own QC-report. 
 
@@ -178,6 +179,7 @@ a description of which samples could not be analyzed and why.
 The sections typical data needed for different analysis types.
 
 ### GWAS details
+In case of using different chips, don't mix the data.
 
 * Raw data files (.idat-files) that themselves can be identified by
   the chip-positions. These will normally have some companion files
