@@ -5,6 +5,14 @@
     - [Status of MoBa Genetics 1.5 vs. 1.0](#status-of-moba-genetics-15-vs-10)
     - [Important warning](#important-warning)
 - [MoBa Genetics1.5](#moba-genetics15)
+    - [Common documentation structure](#common-documentation-structure)
+        - [raw-data](#raw-data)
+            - [idat files](#idat-files)
+            - [bedset files](#bedset-files)
+    - [Norment2](#norment2)
+        - [Norment2Jan20](#norment2jan20)
+            - [Norment2Jan20a](#norment2jan20a)
+            - [Norment2Jan20b](#norment2jan20b)
 
 <!-- markdown-toc end -->
 
@@ -56,10 +64,66 @@ the data.
 Later, the version 1.0 will still be available in it's current form,
 but 1.5 will be a more complete and better data-set.
 
-# MoBa Genetics1.5
+# MoBa Genetics 1.5
 Data is found on TSD, on project p229mobagenetics under the directory
 data/durable/MoBaGenetics-V1.5. As stated above, until this version is
 ready, only raw data are available and only for data not part for MoBa Genetics 1.0. These data are found under the sub-directory Datasets.
+
+
+## Common documentation structure
+Every data-set will be found on its own sub-directory - these are
+listed below. They are organized by the project that scanned
+them. 
+
+### raw-data
+These data are as delivered by the lab that processed the underlying
+biological material. If you want to do your own QC or verify what has
+been done, here is the place to look. The MoBa Genetics team will not
+be able to help you with this, but you can of course use the slack
+channel to discuss this with other members of the mobagenetic
+community.
+
+In most cases you will find both idat-files as well bedsets (suitable
+for plink)
+
+When the project, e.g. Norment2,  scanned the biological material in
+multiple batches, an internal name, i.e. Jan20 will be used. If there
+were multiple chips used, there will be one subdirectory for each chip
+(e.g. Jan20a and Jan20b)
+
+#### idat files
+Contains idat files (directory structure can vary) as well as a sample
+files.
+
+#### bedset files
+Bedset suitable for analysis with programs like `plink`. The bedset
+stem will, in the most complicate case something like Norment2Jan20a
+
+## Norment2
+
+Ole Andreassen at NORMENT (Norsk senter for forskning på mentale
+lidelser) have performed genotyping in several sub-projects between
+2019 and 2020, all at deCODE genetics, Reykjavik, Iceland.
+
+Due to the volume of the data (around 120.000 individuals), these have
+been produced over several months, as well as different chips.
+
+The names of the subsets (like Jan20) denote roughly when data was
+returned to the NIPH.
+
+### Jan20
+Two different chips were used for these 17923
+samples. Subdirecectories are named Norment2Jan20a and Norment2Jan20b. 
+
+#### Jan20a
+Contains 13505 samples, scanned with DeCodeGenetics_V1 (information to
+be updated)
+
+#### Jan20b
+Contains 4418 samples, scanned with DeCodeGenetics_V3, (information to
+be updated)
+
+
 
 
 
