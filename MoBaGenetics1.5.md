@@ -57,8 +57,9 @@ Later, the version 1.0 will still be available in it's current form,
 but 1.5 will be a more complete and better data-set.
 
 # MoBa Genetics1.5
-Data is found on TSD, on project p229mobagenetics under the
-directory data/durable/MoBaGenetics-V1.5.
+Data is found on TSD, on project p229mobagenetics under the directory
+data/durable/MoBaGenetics-V1.5. As stated above, until this version is
+ready, only raw data are available and only for data not part for MoBa Genetics 1.0. These data are found under the sub-directory Datasets.
 
 
 
