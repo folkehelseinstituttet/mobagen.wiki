@@ -92,12 +92,14 @@ were multiple chips used, there will be one subdirectory for each chip
 (e.g. Jan20a and Jan20b)
 
 #### idat files
-Contains idat files (directory structure can vary) as well as a sample
-files.
+Contains idat files (directory structure can vary) as well as a samplesheet.
+
 
 #### bedset files
 Bedset suitable for analysis with programs like `plink`. The bedset
 stem will, in the most complicate case something like Norment2Jan20a
+
+bedsets use the sentrixID as both sample and family id.
 
 ## Norment2
 
@@ -113,15 +115,24 @@ returned to the NIPH.
 
 ### Jan20
 Two different chips were used for these 17923
-samples. Subdirecectories are named Norment2Jan20a and Norment2Jan20b. 
+samples. Sub-directories are named Jan20a and Jan20b. 
 
 #### Jan20a
 Contains 13505 samples, scanned with DeCodeGenetics_V1 (information to
 be updated)
 
+
 #### Jan20b
 Contains 4418 samples, scanned with DeCodeGenetics_V3, (information to
 be updated)
+
+#### Raw files
+Bedsets were produced by deCODE and contains sex as estimated by them.
+
+idat-files are accompanied by sampleSheetV1 and V3. These contain info
+on sex as estimated by deCODE, as well as information on whether the sample 
+is represented in the corresponding bedset (indicated by column plink). There is also some
+estimation on whether the sample was 'impure'.
 
 
 
