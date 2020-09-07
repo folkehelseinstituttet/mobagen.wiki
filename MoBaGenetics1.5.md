@@ -4,15 +4,16 @@
 - [Background](#background)
     - [Status of MoBa Genetics 1.5 vs. 1.0](#status-of-moba-genetics-15-vs-10)
     - [Important warning](#important-warning)
-- [MoBa Genetics1.5](#moba-genetics15)
+- [MoBa Genetics 1.5](#moba-genetics-15)
     - [Common documentation structure](#common-documentation-structure)
         - [raw-data](#raw-data)
             - [idat files](#idat-files)
             - [bedset files](#bedset-files)
     - [Norment2](#norment2)
-        - [Norment2Jan20](#norment2jan20)
-            - [Norment2Jan20a](#norment2jan20a)
-            - [Norment2Jan20b](#norment2jan20b)
+        - [Jan20](#jan20)
+            - [Jan20a](#jan20a)
+            - [Jan20b](#jan20b)
+            - [Raw files](#raw-files)
 
 <!-- markdown-toc end -->
 
@@ -133,9 +134,5 @@ idat-files are accompanied by sampleSheetV1 and V3. These contain info
 on sex as estimated by deCODE, as well as information on whether the sample 
 is represented in the corresponding bedset (indicated by column plink). There is also some
 estimation on whether the sample was 'impure'.
-
-
-
-
 
 
