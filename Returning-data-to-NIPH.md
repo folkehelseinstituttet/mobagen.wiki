@@ -113,7 +113,7 @@ projects, proper quality control (QC) and accompanying documentation
 is necessary. This is crucial to reduce the risk of errors in
 downstream analyses and to ensure easily available information for
 users with varying technical skills. (In certain cases, raw data (the
-original scan) might be available before a full MobaGenetics QC has
+original scan) might be available before a full MoBa Genetics QC has
 been done)
 
 ### Sharing data
