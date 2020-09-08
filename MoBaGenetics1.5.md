@@ -71,7 +71,7 @@ data/durable/MoBaGenetics-V1.5. As stated above, until this version is
 ready, only raw data are available and only for data not part for MoBa Genetics 1.0. These data are found under the sub-directory Datasets.
 
 
-## Common documentation structure
+## Documentation of common structure
 Every data-set will be found on its own sub-directory - these are
 listed below. They are organized by the project that scanned
 them. 
@@ -93,12 +93,13 @@ were multiple chips used, there will be one subdirectory for each chip
 (e.g. Jan20a and Jan20b)
 
 #### idat files
-Contains idat files (directory structure can vary) as well as a samplesheet.
+Contains idat files (directory structure can vary) as well as a
+samplesheet.
 
 
 #### bedset files
 Bedset suitable for analysis with programs like `plink`. The bedset
-stem will, in the most complicate case something like Norment2Jan20a
+stem will, in the most complicate case be something like Norment2Jan20a
 
 bedsets use the sentrixID as both sample and family id.
 
