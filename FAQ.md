@@ -9,6 +9,11 @@
 
 <!-- markdown-toc end -->
 
+# What is ...
+## TSD
+See https://www.uio.no/english/services/it/research/sensitive-data/, it is, for now, the only platform that will let you access the data.
+
+
 #  Where can I get more help and info?
 ## Official info from the Norwegian Institute of Public Health (NIPH)
 https://www.fhi.no/en/studies/moba/
@@ -19,6 +24,9 @@ out/collaborate. See [the README
 file](https://github.com/folkehelseinstituttet/mobagen/blob/master/README.md)
 for more information about how to join/connect.
 
+# How to access data
+## Can I use other platforms to analyze data than TSD?
+For now, according to your contract, the answer is no. 
 
 # How to return analyzed data to MobaGenetics
 First of all, this is only relevant for you if you got biological
