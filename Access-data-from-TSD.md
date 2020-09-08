@@ -95,3 +95,8 @@ There are be two types of files here:
 * Bedset suitable for analysis with programs like `plink` (directory plink)
 * idat files
 
+# Older set - MoBa\_harvest
+An old version of the data are available on MoBa_harvest. This
+directory is only of interest for projects that have started/completed
+their analysis on these data.
+
