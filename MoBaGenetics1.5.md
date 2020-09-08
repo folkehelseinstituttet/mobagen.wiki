@@ -131,7 +131,7 @@ be updated)
 Bedsets were produced by deCODE and contains sex as estimated by them.
 
 idat-files are accompanied by sampleSheetV1.txt and
-sampleSheetV1.txt. These contain info on sex as estimated by deCODE,
+sampleSheetV3.txt. These contain info on sex as estimated by deCODE,
 as well as information on whether the sample is represented in the
 corresponding bedset (indicated by column "plink"). There is also some
 estimation on whether the sample was 'impure'.
