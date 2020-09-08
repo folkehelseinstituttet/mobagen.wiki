@@ -3,11 +3,13 @@
 
 - [Background](#background)
     - [Windows vs Linux clients](#windows-vs-linux-clients)
+        - [First time instructions for Windows users](#first-time-instructions-for-windows-users)
 - [Documentation of MOBAGENETICS-V1](#documentation-of-mobagenetics-v1)
     - [MERGEd data-set](#merged-data-set)
     - [Individual data-sets](#individual-data-sets)
         - [imputed](#imputed)
         - [raw-data](#raw-data)
+- [Older set - MoBa\_harvest](#older-set---mobaharvest)
 
 <!-- markdown-toc end -->
 
@@ -34,7 +36,7 @@ Windows users should mount the disk when accessing TSD for the first
 time: Inside TSD, open the file explorer and right-click _This PC_ and
 select _Map network drive_ from the menu. The drive name could be M:
 (for MoBa) and the folder name is
-\\tsd-evs\p229mobagenetics\data\durable (type it instead of using
+\\\tsd-evs\p229mobagenetics\data\durable (type it instead of using
 Browse). Select “Reconnect at sign-in” for convenience and press
 Finish.
 
