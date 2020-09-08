@@ -4,7 +4,7 @@ construction, to facilitate the migration from the interim version
 [README](https://github.com/folkehelseinstituttet/mobagen/blob/master/README.md)
 to the complete data-set (called version 1.5)
 
-How to access your data is described on [Access data from TSD](access data from TSD)
+How to access your data is described on [Access data from TSD](Access-data-from-TSD)
 
 
 We will for now try to maintain an [FAQ](FAQ)
