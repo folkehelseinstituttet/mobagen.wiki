@@ -183,7 +183,7 @@ In case of using different chips, don't mix the data.
 
 * Raw data files (.idat-files) that themselves can be identified by
   the chip-positions. These will normally have some companion files
-  (like .xml or .jpg files).
+  (like .xml files).
 * Plink-files that corresponds to the idat-files
 * Clusterinfo (.egt file) used to generate plink-files
 * Plate Information: What samples were on what plate (usually found on
@@ -237,12 +237,28 @@ alternatives for transferring data.
 
 If you don’t know what
 [TSD](https://www.uio.no/english/services/it/research/sensitive-data/)
-is, just skip this section and go to the Upload voucher section.  
+is, just skip this section and go to the Upload voucher section below.
 
-If you are using TSD, contact them and make them transfer files to
-p229. Note that doing so will not give other projects access to the
-data.  p229 and p229mobagenetics are two different projects - p229 is
-a pure administrative project.
+If you are allready have the data safely in TSD, you have at least
+3 choices: 
+
+1. Contact TSD and make them transfer files to p229. Note that doing
+so will not by itself give other projects access to the data.  p229
+and p229mobagenetics are two different projects - p229 is a pure
+administrative project.
+1. Include one of us (usually Gutorm Høgåsen) as (temporary)
+   'associated member' of the project. You can then use the
+   [publication
+   portal](https://www.uio.no/english/services/it/research/sensitive-data/use-tsd/publication/index.md)
+   to share data with us, passing us a link. Note that if you use the
+   publication portal for anything else, make sure that the password
+   is extra strong and that the data are removed as soon as we
+   acknowledge the data.
+1. Use the [TSD project
+   sharing](https://www.uio.no/english/services/it/research/sensitive-data/use-tsd/directories-files/project-subproject/index.html)
+   functionality. This might be overkill if you want to do just one
+   transfer, and you might get charged for disk-space.
+
 
 ### Upload voucher
 We can provide you with a voucher/link that lets you upload data. We
