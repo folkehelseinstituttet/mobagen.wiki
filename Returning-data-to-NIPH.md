@@ -167,8 +167,9 @@ information get lost (like raw data or plate/location information).
 Much of this could be found in the lab's own QC-report. 
 
 * Information about run date
-* Chip (version and year)
-* The chip’s documentation, typically a manifest file
+* Chip (version and year). If the chip is a custom chip, what extra
+  markers does it have and what standard chip is it based on.
+* A link to the chip’s documentation, typically a manifest file
 * Samplesheet(s) that at minimum maps chip-positions to the sample-id
   you got from the NIPH biobank (typically 6-digit numbers)
 * Analyzed data for all samples. If you got 1222 samples, we will also
