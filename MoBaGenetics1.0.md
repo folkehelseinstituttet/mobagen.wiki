@@ -1,9 +1,13 @@
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Table of Contents**
 
-- [Background](#background)
-    - [MOBAGENETICS 1.0 (aka Interim September 2019)](#mobagenetics-10-aka-interim-september-2019)
+- [MOBAGENETICS 1.0 (aka Interim September 2019)](#mobagenetics-10-aka-interim-september-2019)
     - [Disclaimer](#disclaimer)
+    - [MERGEd data-set](#merged-data-set)
+    - [Individual data-sets](#individual-data-sets)
+        - [imputed](#imputed)
+        - [raw-data](#raw-data)
+- [Older set - MoBa\_harvest](#older-set---mobaharvest)
 - [Quality control (QC)](#quality-control-qc)
     - [Pre-phasing and imputation](#pre-phasing-and-imputation)
     - [Minor changes](#minor-changes)
@@ -14,17 +18,7 @@
 
 <!-- markdown-toc end -->
 
-# Background
-## MOBAGENETICS 1.0 (aka Interim September 2019)
-MoBa Genetics 1.0 is the merger of all data-sets tagged 1.0 on the
-page for [projects that have contributed to MoBa
-Genetics]([Projects-that-have-contributed-to-MoBa-Genetics) page,
-after quality control and imputation. The merged data-set contains
-98110 samples. The sparse overlap between directly genotyped markers
-on the various chips used in the respective projects resulted in a too
-sparse backbone for pre-phasing all samples together that would have
-made harmonization a lot easier.
-
+# MOBAGENETICS 1.0 (aka Interim September 2019)
 ## Disclaimer
 This release comes with the following disclaimer: Although all the
 batches in version 1.0 have been quality controlled, pre-phased and
@@ -35,6 +29,81 @@ documentation. Although we have no reason to believe there are any
 bugs in the quality control, researchers who want to utilize this
 version 1.0 should be aware of its current status and hence scrutinize
 their results carefully.
+
+MoBa Genetics 1.0 is the merger of all data-sets tagged 1.0 on the
+page for [projects that have contributed to MoBa
+Genetics]([Projects-that-have-contributed-to-MoBa-Genetics) page,
+after quality control and imputation. The merged data-set contains
+98110 samples. The sparse overlap between directly genotyped markers
+on the various chips used in the respective projects resulted in a too
+sparse backbone for pre-phasing all samples together that would have
+made harmonization a lot easier.
+
+Data is found on TSD, on project p229mobagenetics under the directory
+data/durable/MOBAGENETICS-V1.0. It has a MERGE sub-directory that you
+probably will use. However, should you want raw data-files, the other
+sub-directories are the names of the projects that had the samples
+genotyped. Refer to the page [projects that have contributed to MoBa
+Genetics](Projects-that-have-contributed-to-MoBa-Genetics) for name
+and information.
+
+## MERGEd data-set
+This is the merged data-set. Sub-directories are
+
+* plink: bedsets suitable for use with [plink](https://www.cog-genomics.org/plink/) and the source for the other data
+* vcf: imputed data 
+* bgen: Plink2 generated bgen 1.2 files 
+* markerinfo: info on the markers but split in all data-sets (and
+  sub-data-sets of these). This is of great help to find what sets had
+  what markers. Refer to the section on the individual data-sets for
+  more info.
+
+## Individual data-sets
+Every [data-set](Projects-that-have-contributed-to-MoBa-Genetics)
+resides it's own sub-directory. They are organized by the project that
+scanned them. They all contain the following directories under the
+data sub-directory.
+
+Certain projects have scanned multiple data-sets, sometime even with
+different chips.  When the project, e.g. Norment1, scanned the
+biological material in multiple batches, an internal name, i.e. Feb18
+was be used. Se the [complete list of sets for
+v1.0](Projects-that-have-contributed-to-MoBa-Genetics) for details on
+the sets.
+
+If there were multiple chips used, there will be one sub-directory for
+each chip.
+
+### raw-data
+These data are close to what was delivered by the lab that processed
+the underlying biological material. Check out details on the Minor
+changes section of https://github.com/folkehelseinstituttet/mobagen,
+the changes are related to renaming of SNPs and individuals.
+
+If you want to do your own QC or verify what has been done, the
+raw-data area is the place to look. The MoBa Genetics team will not be
+able to help you with this, but you can of course use the slack
+channel to discuss this with other members of the community.
+
+There are be two types of files here:
+* Bedset suitable for analysis with programs like `plink` (directory plink)
+* idat files
+
+
+### imputed
+Imputed based on the corresponding bedset (plink)-files found under
+raw-data.
+
+All batches were imputed at the [Sanger Imputation
+Service](https://imputation.sanger.ac.uk/) using PBWT and the HRC v1.1
+reference panel. Pre-phasing prior to imputation was performed using
+Shapeit2. In batches with available triads, pre-phasing was performed
+locally (pre-phasing using pedigree information was not possible at
+Sanger). In batches without triads pre-phasing and imputation were
+both performed at Sanger. Of special note, the X-chromosome was always
+pre-phased without pedigree information due to limitations in the
+software.
+
 
 
 # Quality control (QC)
@@ -109,6 +178,8 @@ have shown satisfactory reproducibility of previously established
 loci. We highly recommend additional QC if analysts would like to
 investigate rare variants.
 
-
-
+# Older set - MoBa\_harvest
+An old version of the data are available on MoBa_harvest. This
+directory is only of interest for projects that have started/completed
+their analysis on these data.
 

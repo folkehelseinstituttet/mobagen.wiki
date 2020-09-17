@@ -65,10 +65,12 @@ but 1.5 will be a more complete and better data-set.
 Data is found on TSD, on project p229mobagenetics under the directory
 data/durable/MoBaGenetics-V1.5. As stated above, until this version is
 ready, only raw data are available and only for data not part for MoBa
-Genetics 1.0. These data are found under the sub-directory Datasets.
+Genetics 1.0. These data are found under the sub-directory Datasets
+and are described on the page [projects that have contributed to MoBa
+Genetics](Projects-that-have-contributed-to-MoBa-Genetics)
 
 
-## Documentation of common structure
+## Documentation of structure to all data-sets
 Every data-set will be found on its own sub-directory - these are
 listed below. They are organized by the project that scanned them.
 
@@ -77,7 +79,7 @@ These data are as delivered by the lab that processed the underlying
 biological material. If you want to do your own QC or verify what has
 been done, here is the place to look. The MoBa Genetics team will not
 be able to help you with this, but you can of course use the slack
-channel to discuss this with other members of the mobagenetic
+channel to discuss this with other members of the MoBa Genetic
 community.
 
 In most cases you will find both idat-files as well bedsets (suitable
