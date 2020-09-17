@@ -23,7 +23,7 @@
 This release comes with the following disclaimer: Although all the
 batches in version 1.0 have been quality controlled, pre-phased and
 imputed (see description below), there is still ongoing work
-retrieving additional metadata from the respective cohorts, running
+retrieving additional meta-data from the respective cohorts, running
 additional quality assurances and preparing proper
 documentation. Although we have no reason to believe there are any
 bugs in the quality control, researchers who want to utilize this
@@ -60,17 +60,21 @@ This is the merged data-set. Sub-directories are
 * bgen: Plink2 generated bgen 1.2 files 
 * markerinfo: info on the markers but split in all data-sets (and
   sub-data-sets of these). This is of great help to find what sets had
-  what markers. Refer to the section on the individual data-sets for
-  more info.
+  what markers. Refer to the section on the [individual
+  data-sets](Projects-that-have-contributed-to-MoBa-Genetics) for more
+  info.
 
 ## Individual data-sets
-Every [data-set](Projects-that-have-contributed-to-MoBa-Genetics)
-resides it's own sub-directory. They are organized by the project that
-scanned them. 
+(If you are bold enough to face individual data-sets, you might be
+interested in [Version 1.5](MoBaGenetics1.5) before it is officially
+released) Every
+[data-set](Projects-that-have-contributed-to-MoBa-Genetics) resides
+it's own sub-directory. They are organized by the project that scanned
+them.
 
 Certain projects have scanned multiple data-sets, sometime even with
-different chips.  When the project, e.g. Norment1, scanned the
-biological material in multiple batches, an internal name, i.e. Feb18
+different chips.  When a project, e.g. NORMENT1, scanned the
+biological material in multiple batches, an internal name, i.e. FEB18
 was be used. Se the [complete list of sets for
 v1.0](Projects-that-have-contributed-to-MoBa-Genetics) for details on
 the sets.
@@ -83,9 +87,9 @@ that roughly contains the directories described below.
 
 ### raw-data
 These data are close to what was delivered by the lab that processed
-the underlying biological material. Check out details on the Minor
-changes section of https://github.com/folkehelseinstituttet/mobagen,
-the changes are related to renaming of SNPs and individuals.
+the underlying biological material. Check out details on the [Minor
+changes](#minor-changes) below related to renaming of SNPs and
+individuals.
 
 If you want to do your own QC or verify what has been done, the
 raw-data area is the place to look. The MoBa Genetics team will not be
