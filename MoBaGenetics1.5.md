@@ -14,12 +14,15 @@
 
 # Background
 MoBa Genetics has a long history, and projects have historically used
-genotyped data-sets before MoBa Genetics even exited. 
+genotyped data-sets based on the Mother, Father and Child Cohort Study
+([MoBa](https://www.fhi.no/en/studies/moba/)) samples before [MoBa
+Genetics](https://www.fhi.no/en/studies/moba/for-forskere-artikler/genetic-data-from-the-norwegian-mother-and-child-cohort-study-mobagenetics/)
+even exited.
 
-This page is about documenting what will later become the official
-published version of MoBa Genetics (MoBa Genetics 1.5). Keep in mind
-that as for version 1, "publish" here means accessible to projects
-that have been allowed to use MoBa Genetics,
+This page is documenting what will later become the official published
+version of MoBa Genetics (MoBa Genetics 1.5). Keep in mind that as for
+[Version 1.0](MoBaGenetics1.0).  *Publish* in this context means
+accessible to projects that have been allowed to use MoBa Genetics.
 
 ## Status of MoBa Genetics 1.5 vs. 1.0
 [Version 1.0](MoBaGenetics1.0) of MoBa Genetics, also called the
@@ -46,8 +49,8 @@ Since this has proved more time-consuming than expected, the raw-data
 will be published before the QC data and the merged data-set.
 
 ## Important warning
-While we work on MoBa Genetics 1.5 the data-structure and naming conventions
-might change slightly, and data-errors might be corrected.
+While we work on MoBa Genetics 1.5 the data-structure and naming
+conventions might change slightly, and data-errors might be corrected.
 
 You will have access to the same raw-data as we have. The only thing
 we will do is to standardize the naming of samples and the structure

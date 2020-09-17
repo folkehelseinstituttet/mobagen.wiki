@@ -32,16 +32,19 @@ their results carefully.
 
 MoBa Genetics 1.0 is the merger of all data-sets tagged 1.0 on the
 page for [projects that have contributed to MoBa
-Genetics]([Projects-that-have-contributed-to-MoBa-Genetics) page,
+Genetics](Projects-that-have-contributed-to-MoBa-Genetics) page,
 after quality control and imputation. The merged data-set contains
 98110 samples. The sparse overlap between directly genotyped markers
 on the various chips used in the respective projects resulted in a too
 sparse backbone for pre-phasing all samples together that would have
 made harmonization a lot easier.
 
-Data is found on TSD, on project p229mobagenetics under the directory
-data/durable/MOBAGENETICS-V1.0. It has a MERGE sub-directory that you
-probably will use. However, should you want raw data-files, the other
+To find the data, assuming that you have secured access to TSD, is
+described on the [Access data from TSD](Access data from TSD) page.
+
+One you have touched base with V1.0, you will see a MERGE
+sub-directory (see below) that you probably will end up
+using. However, should you want raw data-files, the other
 sub-directories are the names of the projects that had the samples
 genotyped. Refer to the page [projects that have contributed to MoBa
 Genetics](Projects-that-have-contributed-to-MoBa-Genetics) for name
