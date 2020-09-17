@@ -5,15 +5,10 @@
     - [Status of MoBa Genetics 1.5 vs. 1.0](#status-of-moba-genetics-15-vs-10)
     - [Important warning](#important-warning)
 - [MoBa Genetics 1.5](#moba-genetics-15)
-    - [Common documentation structure](#common-documentation-structure)
+    - [Documentation of common structure](#documentation-of-common-structure)
         - [raw-data](#raw-data)
             - [idat files](#idat-files)
             - [bedset files](#bedset-files)
-    - [Norment2](#norment2)
-        - [Jan20](#jan20)
-            - [Jan20a](#jan20a)
-            - [Jan20b](#jan20b)
-            - [Raw files](#raw-files)
 
 <!-- markdown-toc end -->
 
@@ -27,7 +22,7 @@ that as for version 1, "publish" here means accessible to projects
 that have been allowed to use MoBa Genetics,
 
 ## Status of MoBa Genetics 1.5 vs. 1.0
-[Version 1.0](MoBaGenetics1.0.md) of MoBa Genetics, also called the
+[Version 1.0](MoBaGenetics1.0) of MoBa Genetics, also called the
 September 2019 interim version, contains around 100.000 samples from
 the Mother, Father and Child Cohort Study
 ([MoBa](https://www.fhi.no/en/studies/moba/)). The total cohort
@@ -102,40 +97,7 @@ samplesheet.
 Bedset suitable for analysis with programs like `plink`. The bedset
 stem will, in the most complicate case be something like Norment2Jan20a
 
-bedsets use the sentrixID as both sample and family id.
+Bedsets use sentrixID as both sample and family id.
 
-## Norment2
-
-Ole Andreassen at NORMENT (Norsk senter for forskning på mentale
-lidelser) have performed genotyping in several sub-projects between
-2019 and 2020, all at deCODE genetics, Reykjavik, Iceland.
-
-Due to the volume of the data (around 120.000 individuals), these have
-been produced over several months, as well as different chips.
-
-The names of the subsets (like Jan20) denote roughly when data was
-returned to the NIPH.
-
-### Jan20
-Two different chips were used for these 17923
-samples. Sub-directories are named Jan20a and Jan20b. 
-
-#### Jan20a
-Contains 13505 samples, scanned with DeCodeGenetics_V1 (information to
-be updated)
-
-
-#### Jan20b
-Contains 4418 samples, scanned with DeCodeGenetics_V3, (information to
-be updated)
-
-#### Raw files
-Bedsets were produced by deCODE and contains sex as estimated by them.
-
-idat-files are accompanied by sampleSheetV1.txt and
-sampleSheetV3.txt. These contain info on sex as estimated by deCODE,
-as well as information on whether the sample is represented in the
-corresponding bedset (indicated by column "plink"). There is also some
-estimation on whether the sample was 'impure'.
 
 

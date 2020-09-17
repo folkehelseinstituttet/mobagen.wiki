@@ -21,15 +21,20 @@ This page is offered as a reference page to describe where MoBa Genetics data ha
             - [Group C (Mothers of ADHD children)](#group-c-mothers-of-adhd-children)
             - [Group D (Fathers of ADHD children)](#group-d-fathers-of-adhd-children)
 - [Version 1.5 data-sets](#version-15-data-sets)
+    - [Norment2](#norment2)
+        - [Jan20](#jan20)
+            - [Jan20a](#jan20a)
+            - [Jan20b](#jan20b)
+            - [Raw files](#raw-files)
 
 <!-- markdown-toc end -->
 
 # About version 1.0 vs 1.5
 Version 1.0 is complete and will not change, unless serious errors are
-found. [Version 1.5](MoBaGenetics1.5.md) is in the process (from
+found. [Version 1.5](MoBaGenetics1.5) is in the process (from
 September 2020) of being developed and will originally contain
 raw-data sets not found in version 1.0 - so none of the QC described
-on the [version 1.0 page](MoBaGenetics1.0.md) page will apply. Neither
+on the [version 1.0 page](MoBaGenetics1.0) page will apply. Neither
 will there be a merged data-set. This is done to ensure that the
 merging of data/development of QC at the NIPH will not cause delay in
 using (raw) data.
@@ -83,7 +88,15 @@ Netherlands using Illumina GSAMDv1.0 (aka. Global Screening Array MD
 v.1.0).
 
 ## NORMENT1 (PDB 1479)
-Ole Andreassen at NORMENT (Norsk senter for forskning på mentale lidelser) have performed genotyping in several sub-projects between 2015 and 2018, all at deCODE genetics, Reykjavik, Iceland. These are internally coded jan15, jun15, may16 and feb18. There should, in principle, not be any overlapping samples in Harvest, Rotterdam1, Rotterdam2, may16 and feb18. However, jan15 and jun15 will have overlapping samples with other projects due to their selection criteria.
+Ole Andreassen at
+[NORMENT](https://www.med.uio.no/norment/english/)(Norwegian Centre
+for Mental Disorders Research) has performed genotyping in several
+sub-projects between 2015 and 2018, all at deCODE genetics, Reykjavik,
+Iceland. These are internally coded JAN15, JUN15, MAY16 and
+FEB18. There should, in principle, not be any overlapping samples in
+Harvest, Rotterdam1, Rotterdam2, MAY16 and FEB18. However, JAN15 and
+JUN15 will have overlapping samples with other projects due to their
+selection criteria.
 
 ### FEB18 (PDB 1479) 1479/Andreassen/NORMENT-FEB18
 Approximately 3000 triads (9000 samples) were genotyped in 2018 at
@@ -151,3 +164,38 @@ Fulfilling criteria 1-4, parents of Group A, ADHD list provided by project and a
    8. DNA available from father (might also come from other pregnancy, and not depending on available DNA from mother)
 
 # Version 1.5 data-sets 
+## Norment2
+
+Ole Andreassen at [NORMENT](https://www.med.uio.no/norment/english/)
+(Norwegian Centre for Mental Disorders Research) has performed
+genotyping in several sub-projects between 2019 and 2020, all at
+deCODE genetics, Reykjavik, Iceland.
+
+Due to the volume of the data (around 120.000 individuals), these have
+been produced over several months, as well as different chips.
+
+The names of the subsets (like Jan20) denote roughly when data was
+returned to the NIPH.
+
+### Jan20
+Two different chips were used for these 17923
+samples. Sub-directories are therefore named Jan20a and Jan20b. 
+
+#### Jan20a
+Contains 13505 samples, scanned with DeCodeGenetics_V1 (information to
+be updated)
+
+
+#### Jan20b
+Contains 4418 samples, scanned with DeCodeGenetics_V3, (information to
+be updated)
+
+#### Raw files
+Bedsets were produced by deCODE and contains sex as estimated by them.
+
+idat-files are accompanied by sampleSheetV1.txt and
+sampleSheetV3.txt. These contain info on sex as estimated by deCODE,
+as well as information on whether the sample is represented in the
+corresponding bedset (indicated by column "plink"). There is also some
+estimation on whether the sample was 'impure'.
+
