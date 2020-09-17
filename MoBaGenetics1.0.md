@@ -5,9 +5,8 @@
     - [Disclaimer](#disclaimer)
     - [MERGEd data-set](#merged-data-set)
     - [Individual data-sets](#individual-data-sets)
-        - [imputed](#imputed)
         - [raw-data](#raw-data)
-- [Older set - MoBa\_harvest](#older-set---mobaharvest)
+        - [imputed](#imputed)
 - [Quality control (QC)](#quality-control-qc)
     - [Pre-phasing and imputation](#pre-phasing-and-imputation)
     - [Minor changes](#minor-changes)
@@ -15,6 +14,7 @@
         - [Information score](#information-score)
     - [Overlapping samples](#overlapping-samples)
     - [Rare variants](#rare-variants)
+- [Older set - MoBa\_harvest](#older-set---mobaharvest)
 
 <!-- markdown-toc end -->
 
@@ -53,7 +53,9 @@ and information.
 ## MERGEd data-set
 This is the merged data-set. Sub-directories are
 
-* plink: bedsets suitable for use with [plink](https://www.cog-genomics.org/plink/) and the source for the other data
+* plink: bedsets suitable for use with
+  [plink](https://www.cog-genomics.org/plink/) and the source for the
+  other data
 * vcf: imputed data 
 * bgen: Plink2 generated bgen 1.2 files 
 * markerinfo: info on the markers but split in all data-sets (and
@@ -64,8 +66,7 @@ This is the merged data-set. Sub-directories are
 ## Individual data-sets
 Every [data-set](Projects-that-have-contributed-to-MoBa-Genetics)
 resides it's own sub-directory. They are organized by the project that
-scanned them. They all contain the following directories under the
-data sub-directory.
+scanned them. 
 
 Certain projects have scanned multiple data-sets, sometime even with
 different chips.  When the project, e.g. Norment1, scanned the
@@ -76,6 +77,9 @@ the sets.
 
 If there were multiple chips used, there will be one sub-directory for
 each chip.
+
+All sets contain a directory structure (under the data/ sub-directory)
+that roughly contains the directories described below.
 
 ### raw-data
 These data are close to what was delivered by the lab that processed
