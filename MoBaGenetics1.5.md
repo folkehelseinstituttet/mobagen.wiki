@@ -27,24 +27,25 @@ that as for version 1, "publish" here means accessible to projects
 that have been allowed to use MoBa Genetics,
 
 ## Status of MoBa Genetics 1.5 vs. 1.0
-Version 1.0 of
-[MoBa Genetics](https://github.com/folkehelseinstituttet/mobagen), also
-called the interim version, contains around 100.000 samples from the
-Mother, Father and Child Cohort Study
-[MoBa](https://www.fhi.no/en/studies/moba/). The total cohort consists
-of more than 250.000 samples/individuals (90.000 mothers 70.000
-fathers) and the aim of MoBa Genetics 1.5 is to publish all these.
+[Version 1.0](MoBaGenetics1.0.md) of MoBa Genetics, also called the
+September 2019 interim version, contains around 100.000 samples from
+the Mother, Father and Child Cohort Study
+([MoBa](https://www.fhi.no/en/studies/moba/)). The total cohort
+consists of more than 250.000 samples/individuals (90.000 mothers
+70.000 fathers) and the aim of MoBa Genetics 1.5 is to publish all
+these.
 
 As of September 2020, all samples have not been genotyped yet. What we
 plan to do is:
 
 * Getting all genotyped samples in-house
 * Doing a rough check and naming harmonizing of the raw data
+* Make these raw data available as fast as we can
 * Develop a robust QC pipeline
 * Fix/mark pedigree errors due to misplaced samples or unexpected father
 * Run all the samples (including the ones part of MoBa Genetics 1.0) through
   the pipeline
-* Merge all the individual sets to a large 250.000+ set
+* Merge all the individual sets to a large/final 250.000+ set
 
 Since this has proved more time-consuming than expected, the raw-data
 will be published before the QC data and the merged data-set.
@@ -68,13 +69,13 @@ but 1.5 will be a more complete and better data-set.
 # MoBa Genetics 1.5
 Data is found on TSD, on project p229mobagenetics under the directory
 data/durable/MoBaGenetics-V1.5. As stated above, until this version is
-ready, only raw data are available and only for data not part for MoBa Genetics 1.0. These data are found under the sub-directory Datasets.
+ready, only raw data are available and only for data not part for MoBa
+Genetics 1.0. These data are found under the sub-directory Datasets.
 
 
 ## Documentation of common structure
 Every data-set will be found on its own sub-directory - these are
-listed below. They are organized by the project that scanned
-them. 
+listed below. They are organized by the project that scanned them.
 
 ### raw-data
 These data are as delivered by the lab that processed the underlying
@@ -87,7 +88,7 @@ community.
 In most cases you will find both idat-files as well bedsets (suitable
 for plink)
 
-When the project, e.g. Norment2,  scanned the biological material in
+When the project, e.g. Norment2, scanned the biological material in
 multiple batches, an internal name, i.e. Jan20 will be used. If there
 were multiple chips used, there will be one subdirectory for each chip
 (e.g. Jan20a and Jan20b)

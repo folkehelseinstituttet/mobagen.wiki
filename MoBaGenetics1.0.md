@@ -17,7 +17,8 @@
 # Background
 ## MOBAGENETICS 1.0 (aka Interim September 2019)
 MoBa Genetics 1.0 is the merger of all data-sets tagged 1.0 on the
-[Projects-that-have-contributed-to-MoBa-Genetics] page, 
+page for [projects that have contributed to MoBa
+Genetics]([Projects-that-have-contributed-to-MoBa-Genetics) page,
 after quality control and imputation. The merged data-set contains
 98110 samples. The sparse overlap between directly genotyped markers
 on the various chips used in the respective projects resulted in a too
