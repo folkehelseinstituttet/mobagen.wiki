@@ -2,9 +2,16 @@
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Table of Contents**
 
+- [What is ...](#what-is-)
+    - [TSD](#tsd)
+- [What data do you have](#what-data-do-you-have)
+    - [GWAS data](#gwas-data)
+    - [Telomere and Methylation data](#telomere-and-methylation-data)
 - [Where can I get more help and info?](#where-can-i-get-more-help-and-info)
     - [Official info from the Norwegian Institute of Public Health (NIPH)](#official-info-from-the-norwegian-institute-of-public-health-niph)
     - [Slack](#slack)
+- [How to access data](#how-to-access-data)
+    - [Can I use other platforms to analyze data than TSD?](#can-i-use-other-platforms-to-analyze-data-than-tsd)
 - [How to return analyzed data to MobaGenetics](#how-to-return-analyzed-data-to-mobagenetics)
 
 <!-- markdown-toc end -->
@@ -13,6 +20,19 @@
 ## TSD
 See https://www.uio.no/english/services/it/research/sensitive-data/, it is, for now, the only platform that will let you access the data.
 
+# What data do you have
+## GWAS data
+As of September 2020, we only have published GWAS data, see [Version
+1.0](MoBaGenetics1.0) and the unfished [Version 1.5](MoBaGenetics1.5)
+
+## Telomere and Methylation data
+These are not yet part of MoBa Genetics - and maybe the name MoBa
+Genetics will be reserved for GWAS data.
+
+But we work on publishing these (raw) data as well, but the current
+TSD infrastructure and contracts forces us to wait. Furthermore, our
+main effort has been put in GWAS data. We expect at least Methylation
+raw data to be published before 2021.
 
 #  Where can I get more help and info?
 ## Official info from the Norwegian Institute of Public Health (NIPH)
