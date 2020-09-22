@@ -1,4 +1,6 @@
-This page is offered as a reference page to describe where MoBa Genetics data have their origin. 
+This page is offered as a reference page to describe where MoBa
+Genetics data have their origin. It also describes specific details
+about the data-files it contains - should there be anything worth mentioning.
 
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Table of Contents**
@@ -26,6 +28,10 @@ This page is offered as a reference page to describe where MoBa Genetics data ha
             - [Jan20a](#jan20a)
             - [Jan20b](#jan20b)
             - [Raw files](#raw-files)
+        - [Sep20](#sep20)
+            - [Raw files](#raw-files-1)
+                - [Idat files](#idat-files)
+                - [Bedsets](#bedsets)
 
 <!-- markdown-toc end -->
 
@@ -193,9 +199,25 @@ be updated)
 #### Raw files
 Bedsets were produced by deCODE and contains sex as estimated by them.
 
-idat-files are accompanied by sampleSheetV1.txt and
-sampleSheetV3.txt. These contain info on sex as estimated by deCODE,
+idat-files are accompanied by sampleSheetV1.csv and
+sampleSheetV3.csv. These contain info on sex as estimated by deCODE,
 as well as information on whether the sample is represented in the
 corresponding bedset (indicated by column "plink"). There is also some
 estimation on whether the sample was 'impure'.
+
+### Sep20
+Contains 49979 samples total. In order to tamper a minimum with the
+raw-data, and the fact that the plink-files were split in two, the names of files and directory reflect the retrieval ID from the NIPH biobank (996 and 1029). You will recognize those number if poking in raw files. 
+
+#### Raw files
+
+##### Idat files
+These are found on multiple sub-directories. The retrieval IDs
+mentioned above will show up here, and can be of interest if you want
+to make new bedsets. The directory also 
+
+##### Bedsets 
+deCODE genetics produced these, and they are named by the biobank
+retrieval ID the samples belonged to (R996 and R1029).
+
 

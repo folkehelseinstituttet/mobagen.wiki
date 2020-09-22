@@ -95,14 +95,23 @@ were multiple chips used, there will be one subdirectory for each chip
 
 #### idat files
 Contains idat files (directory structure can vary) as well as a
-samplesheet.
+samplesheet, typically called sampleSheet.csv. 
 
+If we have them, cluster files will be placed here as well. 
 
 #### bedset files
 Bedset suitable for analysis with programs like `plink`. The bedset
-stem will, in the most complicate case be something like Norment2Jan20a
+stem will usually be called something like Norment2Jan20a but in rare
+cases, they will have different names.
 
-Bedsets use sentrixID as both sample and family id.
+Bedsets use sentrixID as both sample and family id.  Sometime, there
+can be several bedsets for a set, with non-overlapping samples (and
+that is when the standard name is not used)
+
+We have not tampered with the data apart from changing the sample and
+family ID. Therefore, columns like sex might 
+
+
 
 
 
