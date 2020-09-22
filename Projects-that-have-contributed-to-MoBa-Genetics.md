@@ -206,15 +206,18 @@ corresponding bedset (indicated by column "plink"). There is also some
 estimation on whether the sample was 'impure'.
 
 ### Sep20
-Contains 49979 samples total. In order to tamper a minimum with the
-raw-data, and the fact that the plink-files were split in two, the names of files and directory reflect the retrieval ID from the NIPH biobank (996 and 1029). You will recognize those number if poking in raw files. 
+Contains 49979 samples total, scanned with DeCodeGenetics_V3. In order
+to tamper a minimum with the raw-data, and due to the fact that the
+plink-files were split in two, the names of files and directory
+reflect the retrieval ID from the NIPH biobank (996 and 1029). You
+will recognize those number if poking in raw files/directories.
 
 #### Raw files
 
 ##### Idat files
 These are found on multiple sub-directories. The retrieval IDs
 mentioned above will show up here, and can be of interest if you want
-to make new bedsets. The directory also 
+to make new bedsets. 
 
 ##### Bedsets 
 deCODE genetics produced these, and they are named by the biobank

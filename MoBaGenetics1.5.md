@@ -69,21 +69,25 @@ Data is found on TSD, on project p229mobagenetics under the directory
 data/durable/MoBaGenetics-V1.5. As stated above, until this version is
 ready, only raw data are available and only for data not part for MoBa
 Genetics 1.0. These data are found under the sub-directory Datasets
-and are described on the page [projects that have contributed to MoBa
+and are described on  [projects that have contributed to MoBa
 Genetics](Projects-that-have-contributed-to-MoBa-Genetics)
 
 
-## Documentation of structure to all data-sets
-Every data-set will be found on its own sub-directory - these are
-listed below. They are organized by the project that scanned them.
+## Documentation valid or all data-sets
+Every data-set will be found on its own sub-directory under Datasets.
+They are organized by the project that scanned them and named as
+described on [projects that have contributed to MoBa
+Genetics](Projects-that-have-contributed-to-MoBa-Genetics)
 
 ### raw-data
-These data are as delivered by the lab that processed the underlying
-biological material. If you want to do your own QC or verify what has
-been done, here is the place to look. The MoBa Genetics team will not
-be able to help you with this, but you can of course use the slack
-channel to discuss this with other members of the MoBa Genetic
-community.
+These data are almost as delivered by the lab that processed the
+underlying biological material. We might have done some minor renaming
+in order to protect/standardize IDs. 
+
+If you want to do your own QC or verify what has been done, here is
+the place to look. The MoBa Genetics team will not be able to help you
+with this, but you can of course use the slack channel to discuss this
+with other members of the MoBa Genetic community.
 
 In most cases you will find both idat-files as well bedsets (suitable
 for plink)
@@ -97,21 +101,19 @@ were multiple chips used, there will be one subdirectory for each chip
 Contains idat files (directory structure can vary) as well as a
 samplesheet, typically called sampleSheet.csv. 
 
-If we have them, cluster files will be placed here as well. 
+If we have them, cluster files (often .egt) and manifest (often
+.bpm)will be placed here as well.
 
 #### bedset files
-Bedset suitable for analysis with programs like `plink`. The bedset
-stem will usually be called something like Norment2Jan20a but in rare
-cases, they will have different names.
+Bedset are suitable for analysis with programs like `plink`. The
+bedset stem will usually be called something like Norment2Jan20a but
+in rare cases, they will have different names.
 
 Bedsets use sentrixID as both sample and family id.  Sometime, there
 can be several bedsets for a set, with non-overlapping samples (and
 that is when the standard name is not used)
 
 We have not tampered with the data apart from changing the sample and
-family ID. Therefore, columns like sex might 
-
-
-
-
+family ID. Therefore, columns like sex and pedigree might be
+completely wrong.
 
