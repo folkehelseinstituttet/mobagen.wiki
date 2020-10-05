@@ -101,6 +101,18 @@ were multiple chips used, there will be one subdirectory for each chip
 Contains idat files (directory structure can vary) as well as a
 samplesheet, typically called sampleSheet.csv. 
 
+We are aiming to have sample-files that contain the same information
+as found on the [Illumina sample sheet
+format](https://sapac.support.illumina.com/content/dam/illumina-support/documents/documentation/software_documentation/genomestudio/genomestudio-2011-1/genomestudio-gx-module-v1-0-user-guide-11319121-a.pdf) -
+see appendix A.
+
+Sample names will be named independent on whatever project scanned
+them, typically as they will be named in the bedsets (see below) -
+using sentrix ID. 
+
+We will try to include optional but relevant fields as sample plate/well
+
+
 If we have them, cluster files (often .egt) and manifest (often
 .bpm)will be placed here as well.
 
@@ -116,4 +128,7 @@ that is when the standard name is not used)
 We have not tampered with the data apart from changing the sample and
 family ID. Therefore, columns like sex and pedigree might be
 completely wrong.
+
+You will find .bed, .bim and .fam files. In addition a .log file will
+often be present, showing when the set was generated.
 
