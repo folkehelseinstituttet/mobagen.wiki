@@ -42,7 +42,7 @@ September 2020) of being developed and will originally contain
 raw-data sets not found in version 1.0 - so none of the QC described
 on the [version 1.0 page](MoBaGenetics1.0) page will apply. Neither
 will there be a merged data-set. This is done to ensure that the
-merging of data/development of QC at the NIPH will not cause delay in
+merging of data and development of QC at the NIPH will not cause delay in
 using (raw) data.
 
 After all raw-data has been made available in 1.5, we will merge the
@@ -50,6 +50,10 @@ complete MoBa data-set, after having run QC on both old (1.0)
 data-sets and new 1.5 data. At that point in time, 1.0 will only have
 interest for projects that have started to use 1.0 and don't want to
 switch.
+
+Note that the above apply to genotyped samples. However, there can be
+overlap in individuals: Certain individuals have been genotyped
+several times. If so they will also be found in different sets. 
 
 
 # Version 1.0 data-sets 
