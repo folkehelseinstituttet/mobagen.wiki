@@ -37,7 +37,7 @@ The idats files for HumanCoreExome12v11a have the following samples that should 
 
 * There are two hapmap samples 9965536008\_R02C02 and
   9965557019\_R02C01 . These are tagget with Sample\_Group *Hapmap* in
-  the samplesheet sampleSheet\_mb001\_HumanCoreExome12v11a.csv
+  the samplesheet sampleSheet\_mb001\_HumanCoreExome12v11a.csv . Plate/well information is unknown for these.
 * 9481136038\_R02C01 could not be genotyped and can therefore not be found in the corresponding bedset mb001\_HumanCoreExome12a
 
 
