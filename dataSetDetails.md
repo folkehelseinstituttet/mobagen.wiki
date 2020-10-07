@@ -25,12 +25,12 @@ changed slightly between 1.0 and 1.5: We here use the 1.5 terms.
 
 The set was called Harvest in v1.0 and is divided in 3 subsets:
 
-* HumanCoreExome12v11a is analyzed on Illumina Human Core Exome12 v11
+* HumanCoreExome12v11a is analyzed on Illumina Human Core Exome12 v1.1
   at the same time as the corresponding set 'b'. Due to
   callibration/shift problems with the plates/batches, they need to be
   treated as two different sets. (In v1.0 plink files, this was called m12good)
-* HumanCoreExome12v11b is analyzed on Illumina Human Core Exome12 v11. In v1.0 plink files this was called m12bad)
-* HumanCoreExome24v10 is analyzed om Illumina Human Core Exome 24 v10
+* HumanCoreExome12v11b is analyzed on Illumina Human Core Exome12 v1.1. In v1.0 plink files this was called m12bad)
+* HumanCoreExome24v10 is analyzed om Illumina Human Core Exome 24 v1.0
 
 
 The idats files for HumanCoreExome12v11a have the following samples that should be mentioned
