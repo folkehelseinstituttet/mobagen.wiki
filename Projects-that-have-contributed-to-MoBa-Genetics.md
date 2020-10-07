@@ -1,6 +1,6 @@
 This page is offered as a reference page to describe where MoBa
-Genetics data have their origin. It also describes specific details
-about the data-files it contains - should there be anything worth mentioning.
+Genetics data have their origin. It also describes overall  details
+about the data-files it contains. A corresponding page describes [nitty-gritty details about the sets](dataSetDetails)
 
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Table of Contents**
