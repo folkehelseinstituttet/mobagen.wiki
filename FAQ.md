@@ -7,6 +7,8 @@
 - [What data do you have](#what-data-do-you-have)
     - [GWAS data](#gwas-data)
     - [Telomere and Methylation data](#telomere-and-methylation-data)
+- [Indivuduals and Samples](#indivuduals-and-samples)
+    - [Can individuals have samples in different sets](#can-individuals-have-samples-in-different-sets)
 - [Where can I get more help and info?](#where-can-i-get-more-help-and-info)
     - [Official info from the Norwegian Institute of Public Health (NIPH)](#official-info-from-the-norwegian-institute-of-public-health-niph)
     - [Slack](#slack)
