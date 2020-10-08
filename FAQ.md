@@ -32,7 +32,18 @@ Genetics will be reserved for GWAS data.
 But we work on publishing these (raw) data as well, but the current
 TSD infrastructure and contracts forces us to wait. Furthermore, our
 main effort has been put in GWAS data. We expect at least Methylation
-raw data to be published before 2021.
+raw data to be published before end of 2021.
+
+# Indivuduals and Samples
+## Can individuals have samples in different sets
+Yes. There can be overlap in both samples and individuals. There are two kind of overlap
+
+1. The sample belongs to sets in version 1.0 and 1.5. Version 1.5 is a
+   superset of 1.0, so you will easilly be able to identify these
+1. The individual have had multiple samples (each with uniq
+   sentrix-id) genotyped as part of different data-sets/batches. It is
+   up to you to make sure you take this in account when analyzing your
+   data.
 
 #  Where can I get more help and info?
 ## Official info from the Norwegian Institute of Public Health (NIPH)
