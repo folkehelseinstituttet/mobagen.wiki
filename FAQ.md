@@ -1,4 +1,3 @@
-
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Table of Contents**
 
@@ -24,7 +23,7 @@ See https://www.uio.no/english/services/it/research/sensitive-data/, it is, for 
 
 # What data do you have
 ## GWAS data
-As of September 2020, we only have published GWAS data, see [Version
+As of September 2020, only snpArray/GWAS data are published, see [Version
 1.0](MoBaGenetics1.0) and the unfished [Version 1.5](MoBaGenetics1.5)
 
 ## Telomere and Methylation data
@@ -36,7 +35,7 @@ TSD infrastructure and contracts forces us to wait. Furthermore, our
 main effort has been put in GWAS data. We expect at least Methylation
 raw data to be published before end of 2021.
 
-# Indivuduals and Samples
+# Individuals and Samples
 ## Can individuals have samples in different sets
 Yes. There can be overlap in both samples and individuals. There are two kind of overlap
 
