@@ -5,8 +5,8 @@
     - [TSD](#tsd)
 - [What data do you have](#what-data-do-you-have)
     - [GWAS data](#gwas-data)
-    - [Telomere and Methylation data](#telomere-and-methylation-data)
-- [Indivuduals and Samples](#indivuduals-and-samples)
+    - [Telomere and methylation data](#telomere-and-methylation-data)
+- [Individuals and Samples](#individuals-and-samples)
     - [Can individuals have samples in different sets](#can-individuals-have-samples-in-different-sets)
 - [Where can I get more help and info?](#where-can-i-get-more-help-and-info)
     - [Official info from the Norwegian Institute of Public Health (NIPH)](#official-info-from-the-norwegian-institute-of-public-health-niph)
@@ -26,14 +26,16 @@ See https://www.uio.no/english/services/it/research/sensitive-data/, it is, for 
 As of September 2020, only snpArray/GWAS data are published, see [Version
 1.0](MoBaGenetics1.0) and the unfished [Version 1.5](MoBaGenetics1.5)
 
-## Telomere and Methylation data
+## Telomere and methylation data
 These are not yet part of MoBa Genetics - and maybe the name MoBa
 Genetics will be reserved for GWAS data.
 
 But we work on publishing these (raw) data as well, but the current
 TSD infrastructure and contracts forces us to wait. Furthermore, our
 main effort has been put in GWAS data. We expect at least Methylation
-raw data to be published before end of 2021.
+raw data to be published before end of 2021, check out the
+[methylation](Methylation) for more info.
+
 
 # Individuals and Samples
 ## Can individuals have samples in different sets

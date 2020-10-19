@@ -73,7 +73,7 @@ and are described on  [projects that have contributed to MoBa
 Genetics](Projects-that-have-contributed-to-MoBa-Genetics)
 
 
-## Documentation valid or all data-sets
+## Documentation valid for all data-sets
 Every data-set will be found on its own sub-directory under Datasets.
 They are organized by the project that scanned them and named as
 described on [projects that have contributed to MoBa
