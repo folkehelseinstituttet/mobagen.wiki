@@ -34,7 +34,7 @@ But we work on publishing these (raw) data as well, but the current
 TSD infrastructure and contracts forces us to wait. Furthermore, our
 main effort has been put in GWAS data. We expect at least Methylation
 raw data to be published before end of 2021, check out the
-[methylation](Methylation) for more info.
+[methylation page](Methylation) for more info.
 
 
 # Individuals and Samples

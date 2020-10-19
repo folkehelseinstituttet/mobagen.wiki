@@ -18,7 +18,7 @@ form, the same disclaimers exists as for [MoBa Genetics
 
 # Documentation valid for all data-sets
 Every data-set will be found on its own sub-directory under Datasets.
-They are organized by batches named metnnn. On this very page, you will find further information about the batches. 
+They are organized by batches named met_nnn_. On this very page, you will find further information about the batches. 
 
 ## raw-data
 These data are almost as delivered by the lab that processed the
@@ -28,7 +28,7 @@ in order to protect/standardize IDs.
 
 ### idat files
 Contains idat files (directory structure can vary) as well as a
-samplesheet, typically called sampleSheet_met005.csv. 
+samplesheet, typically called sampleSheet\_met_nnn_.csv. 
 
 We are aiming to have sample-files that contain the same information
 as found on the [Illumina sample sheet
@@ -37,7 +37,7 @@ see appendix A.
 
 We will try to include optional but relevant fields as sample
 plate/well, and extra information that the scanning lab gave us will
-usually be left untouched. We can however not give you any support of
+usually be left untouched. We can however not give you any support on
 these fields.
 
 
@@ -47,11 +47,12 @@ well.
 # Individual datasets
 ## met005
 
-* NIPH reference of the project: PDB2327/Biobankretrieval 1003)
+* NIPH reference of the project: PDB2327/Biobankretrieval 1003
 * Project lead: Per Magnus
 * Processed by lab: Erasmus (Rotterdam)
 * Chip used: Illumina infinium  methylEPIC v1 manifest B5
 * Date scanned: 2020.06.24
+* Number of samples 1000
 
 
 
