@@ -11,7 +11,7 @@
 <!-- markdown-toc end -->
 
 # Introduction
-This page is about methylation data found on p229methylation on TSD.
+This page is about methylation data found on p229methylation/data/durable/Datasets on TSD.
 As of September 2020 the data is neither complete nor in it's final
 form, the same disclaimers exists as for [MoBa Genetics
 1.5](MoBaGenetics1.5)
