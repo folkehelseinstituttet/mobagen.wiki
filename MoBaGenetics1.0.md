@@ -51,18 +51,21 @@ Genetics](Projects-that-have-contributed-to-MoBa-Genetics) for name
 and information.
 
 ## MERGEd data-set
-This is the merged data-set. Sub-directories are
+In MoBaGenetics 1.0 QC pipelines have been run for each individual datasets, see details on [Quality control (QC)](#quality-control-qc) . The MERGEd dataset is simply a merge of these, see details below.
+
+Sub-directories are
 
 * plink: bedsets suitable for use with
   [plink](https://www.cog-genomics.org/plink/) and the source for the
-  other data
-* vcf: imputed data 
+  other data. These are simply the concatenations of all the bedset/plink files described under [Individual data-sets](#individual-data-sets)
+* vcf: imputed data . See details on [Information score](#information-score) below
 * bgen: Plink2 generated bgen 1.2 files 
 * markerinfo: info on the markers but split in all data-sets (and
   sub-data-sets of these). This is of great help to find what sets had
   what markers. Refer to the section on the [individual
   data-sets](Projects-that-have-contributed-to-MoBa-Genetics) for more
   info.
+
 
 ## Individual data-sets
 (If you are bold enough to face individual data-sets, you might be
