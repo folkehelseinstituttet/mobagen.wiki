@@ -5,10 +5,12 @@
     - [Status of MoBa Genetics 1.5 vs. 1.0](#status-of-moba-genetics-15-vs-10)
     - [Important warning](#important-warning)
 - [MoBa Genetics 1.5](#moba-genetics-15)
-    - [Documentation of common structure](#documentation-of-common-structure)
+    - [Documentation valid for all data-sets](#documentation-valid-for-all-data-sets)
         - [raw-data](#raw-data)
             - [idat files](#idat-files)
             - [bedset files](#bedset-files)
+    - [Individual datasets](#individual-datasets)
+        - [snp016](#snp016)
 
 <!-- markdown-toc end -->
 
@@ -117,11 +119,9 @@ If we have them, cluster files (often .egt) and manifest (often
 .bpm)will be placed here as well.
 
 #### bedset files
-Bedset are suitable for analysis with programs like `plink`. The
-bedset stem will usually be called something like Norment2Jan20a but
-in rare cases, they will have different names.
+Bedset are suitable for analysis with programs like `plink`.
 
-Bedsets use sentrixID as both sample and family id.  Sometime, there
+Bedsets use sentrixID as both sample and family id.  In rare cases, there
 can be several bedsets for a set, with non-overlapping samples (and
 that is when the standard name is not used)
 
@@ -132,3 +132,14 @@ completely wrong.
 You will find .bed, .bim and .fam files. In addition a .log file will
 often be present, showing when the set was generated.
 
+## Individual datasets
+As if January 2021, these are only snpArray (GWAS) datasets. More 
+
+### snp016
+* NIPH reference of the project: PDB1437
+* NIPH Biobankretrieval ids
+* Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
+* Processed by lab: DeCODE genetics, Island
+* Chip used: DeCodeGenetics v3 
+* Date scanned: 2020.12
+* Number of samples 50004
