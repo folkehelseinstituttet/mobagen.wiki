@@ -142,4 +142,4 @@ As if January 2021, these are only snpArray (GWAS) datasets. More
 * Processed by lab: DeCODE genetics, Island
 * Chip used: DeCodeGenetics v3 
 * Date scanned: 2020.12
-* Number of samples 50004
+* Number of samples 50004 (not checked yet)
