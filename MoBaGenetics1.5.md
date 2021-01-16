@@ -94,14 +94,10 @@ with other members of the MoBa Genetic community.
 In most cases you will find both idat-files as well bedsets (suitable
 for plink)
 
-When the project, e.g. Norment2, scanned the biological material in
-multiple batches, an internal name, i.e. Jan20 will be used. If there
-were multiple chips used, there will be one subdirectory for each chip
-(e.g. Jan20a and Jan20b)
 
 #### idat files
 Contains idat files (directory structure can vary) as well as a
-samplesheet, typically called sampleSheet.csv. 
+samplesheet, typically called sampleSheet\_snp_nnn_.csv .
 
 We are aiming to have sample-files that contain the same information
 as found on the [Illumina sample sheet
@@ -112,11 +108,18 @@ Sample names will be named independent on whatever project scanned
 them, typically as they will be named in the bedsets (see below) -
 using sentrix ID. 
 
-We will try to include optional but relevant fields as sample plate/well
+The field Sample_group (optional in the Illumina format described
+above) contains information on the chip and MoBaGenetics set where it
+is found.
+
+We try to include optional but relevant fields as sample plate/well,
+as well. In addiotn  extra information the scanning lab gave us will
+usually be left untouched. We can however not give you any support on
+these fields.
 
 
 If we have them, cluster files (often .egt) and manifest (often
-.bpm)will be placed here as well.
+.bpm) will be placed on the idat directory as well.
 
 #### bedset files
 Bedset are suitable for analysis with programs like `plink`.
@@ -125,21 +128,27 @@ Bedsets use sentrixID as both sample and family id.  In rare cases, there
 can be several bedsets for a set, with non-overlapping samples (and
 that is when the standard name is not used)
 
-We have not tampered with the data apart from changing the sample and
-family ID. Therefore, columns like sex and pedigree might be
-completely wrong.
+We have not tampered with the data - they are delivered as the analzying lab did.
+The sole exception is changing the sample and
+family ID so they all used sentrixIs. 
+Additional fields,  like sex and pedigree will be as the lab/project returned them to the NIPH.
 
-You will find .bed, .bim and .fam files. In addition a .log file will
+You will always find .bed, .bim and .fam files. In addition a .log file will
 often be present, showing when the set was generated.
 
 ## Individual datasets
-As if January 2021, these are only snpArray (GWAS) datasets. More 
+As if January 2021, these are only snpArray (GWAS) datasets. 
 
 ### snp016
 * NIPH reference of the project: PDB1437
-* NIPH Biobankretrieval ids
+* NIPH Biobankretrieval ids 1066 1077 1108 1109 1135 1146
 * Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
 * Processed by lab: DeCODE genetics, Island
 * Chip used: DeCodeGenetics v3 
-* Date scanned: 2020.12
-* Number of samples 50004
+* Date scanned: December 2020
+* Number of samples 49972
+
+Since DeCODE delivered idat-files and bedsets in 6 directories
+corresponding to the biobank-retrievals, that's also the way you will
+find them. Files and bedset-files have names containing the biobank retrieval ids, see above.
+
