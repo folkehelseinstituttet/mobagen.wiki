@@ -70,21 +70,27 @@ but 1.5 will be a more complete and better data-set.
 Data is found on TSD, on project p229mobagenetics under the directory
 data/durable/MoBaGenetics-V1.5. As stated above, until this version is
 ready, only raw data are available and only for data not part for MoBa
-Genetics 1.0. These data are found under the sub-directory Datasets
-and are described on  [projects that have contributed to MoBa
-Genetics](Projects-that-have-contributed-to-MoBa-Genetics)
-
+Genetics 1.0. 
 
 ## Documentation valid for all data-sets
 Every data-set will be found on its own sub-directory under Datasets.
-They are organized by the project that scanned them and named as
-described on [projects that have contributed to MoBa
-Genetics](Projects-that-have-contributed-to-MoBa-Genetics)
+
+They are named snp001, snp002 etc where early numbers often mean early
+genotyped data-set.  The data-sets will correspond to a common
+clustering - in rare cases batch effects have caused clustering to be
+slightly off. In such cases, the raw data will be split in different
+data-sets. Details on the individual sets are found on [Individual
+datasets](#individual-datasets)
+
+
 
 ### raw-data
 These data are almost as delivered by the lab that processed the
 underlying biological material. We might have done some minor renaming
 in order to protect/standardize IDs. 
+
+We will later try to harmonize the names of files/directories, but as
+of Januar 2021 we use the raw structure delivered by the lab.
 
 If you want to do your own QC or verify what has been done, here is
 the place to look. The MoBa Genetics team will not be able to help you
@@ -99,23 +105,26 @@ for plink)
 Contains idat files (directory structure can vary) as well as a
 samplesheet, typically called sampleSheet\_snp_nnn_.csv .
 
-We are aiming to have sample-files that contain the same information
-as found on the [Illumina sample sheet
+We are aiming to have sample-files that contain at least the same
+information as found on the [Illumina sample sheet
 format](https://sapac.support.illumina.com/content/dam/illumina-support/documents/documentation/software_documentation/genomestudio/genomestudio-2011-1/genomestudio-gx-module-v1-0-user-guide-11319121-a.pdf) -
-see appendix A.
+see appendix A. The 6 first columns will always be Sample\_Name,
+Sample\_Well, Sample\_Plate, Sample\_Group,
+Sentrix\_ID,SentrixPosition
 
 Sample names will be named independent on whatever project scanned
-them, typically as they will be named in the bedsets (see below) -
-using sentrix ID. 
+them, typically as they will be named in the bedsets and idat-files -
+using sentrix ID.
 
 The field Sample_group (optional in the Illumina format described
 above) contains information on the chip and MoBaGenetics set where it
 is found.
 
 We try to include optional but relevant fields as sample plate/well,
-as well. In addiotn  extra information the scanning lab gave us will
+as well. In addiotn extra information the scanning lab gave us will
 usually be left untouched. We can however not give you any support on
-these fields.
+these fields. If we get information about these, we will include it
+below, under [Individual datasets](#individual-datasets)
 
 
 If we have them, cluster files (often .egt) and manifest (often
@@ -139,7 +148,7 @@ often be present, showing when the set was generated.
 ## Individual datasets
 As if January 2021, these are only snpArray (GWAS) datasets. 
 
-### snp016
+### snp017
 * NIPH reference of the project: PDB1437
 * NIPH Biobankretrieval ids 1066 1077 1108 1109 1135 1146
 * Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
@@ -150,5 +159,7 @@ As if January 2021, these are only snpArray (GWAS) datasets.
 
 Since DeCODE delivered idat-files and bedsets in 6 directories
 corresponding to the biobank-retrievals, that's also the way you will
-find them. Files and bedset-files have names containing the biobank retrieval ids, see above.
+find them. Files and bedset-files have names containing the biobank
+retrieval ids, see above. The directory structure might be changed
+later (see [Important warning](#important-warning))
 
