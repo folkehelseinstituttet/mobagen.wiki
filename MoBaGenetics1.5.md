@@ -10,7 +10,7 @@
             - [idat files](#idat-files)
             - [bedset files](#bedset-files)
     - [Individual datasets](#individual-datasets)
-        - [snp016](#snp016)
+        - [snp017](#snp017)
 
 <!-- markdown-toc end -->
 
@@ -112,11 +112,11 @@ see appendix A. The 6 first columns will always be Sample\_Name,
 Sample\_Well, Sample\_Plate, Sample\_Group,
 Sentrix\_ID,SentrixPosition
 
-Sample names will be named independent on whatever project scanned
+Sample\_name will be named independent on whatever project scanned
 them, typically as they will be named in the bedsets and idat-files -
 using sentrix ID.
 
-The field Sample_group (optional in the Illumina format described
+The field Sample\_group (optional in the Illumina format described
 above) contains information on the chip and MoBaGenetics set where it
 is found.
 
@@ -162,4 +162,7 @@ corresponding to the biobank-retrievals, that's also the way you will
 find them. Files and bedset-files have names containing the biobank
 retrieval ids, see above. The directory structure might be changed
 later (see [Important warning](#important-warning))
+
+As of 18.1.2021, the samplesheet_snp017.csv also contains 32 samples
+that were not analyzed due to too low DNA concentration.
 
