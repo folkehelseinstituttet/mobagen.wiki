@@ -55,8 +55,10 @@ While we work on MoBa Genetics 1.5 the data-structure and naming
 conventions might change slightly, and data-errors might be corrected.
 
 You will have access to the same raw-data as we have. The only thing
-we will do is to standardize the naming of samples and the structure
-in which they are presented.
+we will do is to standardize the naming of samples and (at some point)
+the structure in which they are presented. As of January 2021 the
+naming structure is not final, and raw data file structure will match
+the structure we got from the lab that genotyped the data.
 
 For a starter, only data _not_ present in the Interim (1.0) version
 will be available under the sub-directory MoBa Genetics1.5 and only
