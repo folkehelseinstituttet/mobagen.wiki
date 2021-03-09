@@ -3,7 +3,7 @@
 
 - [What is ...](#what-is-)
     - [TSD](#tsd)
-- [What data do you have](#what-data-do-you-have)
+- [What data are you interested in](#what-data-are-you-interested-in)
     - [GWAS data](#gwas-data)
     - [Telomere and methylation data](#telomere-and-methylation-data)
 - [Individuals and Samples](#individuals-and-samples)
@@ -21,10 +21,10 @@
 ## TSD
 See https://www.uio.no/english/services/it/research/sensitive-data/, it is, for now, the only platform that will let you access the data.
 
-# What data do you have
+# What data are you interested in
 ## GWAS data
-As of September 2020, only snpArray/GWAS data are published, see [Version
-1.0](MoBaGenetics1.0) and the unfished [Version 1.5](MoBaGenetics1.5)
+As of March 2021, only snpArray/GWAS data are published, see [Version
+1.0](MoBaGenetics1.0) and the unfinished [Version 1.5](MoBaGenetics1.5)
 
 ## Telomere and methylation data
 These are not yet part of MoBa Genetics - and maybe the name MoBa
@@ -63,8 +63,8 @@ for more information about how to join/connect.
 For now, according to your contract, the answer is no. 
 
 # How to return analyzed data to MobaGenetics
-First of all, this is only relevant for you if you got biological
+This is only relevant for you if you got biological
 material from MoBa and, as pr. contract, is to return analyzed data to
-NIPH. We get a lot of quetions about why and how: See answers on
+NIPH. We get a lot of questions about why and how: See answers on
 [Returning data to NIPH](Returning-data-to-NIPH)
 
