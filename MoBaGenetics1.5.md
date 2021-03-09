@@ -158,7 +158,7 @@ often be present, showing when the set was generated.
 As if January 2021, these are only snpArray (GWAS) datasets. 
 
 ### snp017
-* NIPH reference of the project: PDB1437
+* NIPH reference of the project: PDB1479
 * NIPH Biobankretrieval ids 1066 1077 1108 1109 1135 1146
 * Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
 * Processed by lab: DeCODE genetics, Island
