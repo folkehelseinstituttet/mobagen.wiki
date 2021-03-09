@@ -74,6 +74,13 @@ data/durable/MoBaGenetics-V1.5. As stated above, until this version is
 ready, only raw data are available and only for data not part for MoBa
 Genetics 1.0. 
 
+## The yet non-existing Merge data-set
+As for [Version 1.0](MoBaGenetics1.0), a merged data-set will be made
+available. The aim of this set is to make it easy to access the
+complete data about the MoBa cohort, without having to worry about
+different chips and batch effects - These data has been genotyped over
+several years and with a multitude of chips-sets/batches.
+
 ## Documentation valid for all data-sets
 Every data-set will be found on its own sub-directory under Datasets.
 
