@@ -80,6 +80,7 @@ The triads in the project were selected randomly, however samples matching any o
  5. missing anthropometric measurements at birth in Medical Birth Registry
  6. pregnancies where the mother did not answer the first questionnaire (Q1) (as a proxy for higher fallout rate)
  7. missing parental DNA samples.
+ 
 
 ## ROTTERDAM1 (PDB 315) - 315/Njølstad/ROTTERDAM1
 Pål R. Njølstad/UiB extended genotyping in the project Novel Tools for

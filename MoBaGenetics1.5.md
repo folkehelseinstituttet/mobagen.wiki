@@ -70,9 +70,13 @@ but 1.5 will be a more complete and better data-set.
 
 # MoBa Genetics 1.5
 Data is found on TSD, on project p229mobagenetics under the directory
-data/durable/MoBaGenetics-V1.5/snpArray. As stated above, until this version is
-ready, only raw data are available and only for data not part for MoBa
-Genetics 1.0. Version 1.0 and 1.5 contain for now only snpArray/GWAS data.
+data/durable/MoBaGenetics-V1.5/snpArray. As stated above, until this
+version is ready, only raw data are available and only for data not
+part for MoBa Genetics 1.0. Version 1.0 and 1.5 contain for now only
+snpArray/GWAS data. (Actually the name MoBa Genetics might forever
+refer to GWAS data due to legal details in the contract. But be assured
+that the MoBa team would like other omics data to be available -
+whenever possible )
 
 ## The yet non-existing Merge data-set
 As for [Version 1.0](MoBaGenetics1.0), a merged data-set will be made

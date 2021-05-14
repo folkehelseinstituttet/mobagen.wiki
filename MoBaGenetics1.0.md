@@ -7,6 +7,7 @@
     - [Individual data-sets](#individual-data-sets)
         - [raw-data](#raw-data)
         - [imputed](#imputed)
+        - [docs](#docs)
 - [Quality control (QC)](#quality-control-qc)
     - [Pre-phasing and imputation](#pre-phasing-and-imputation)
     - [Minor changes](#minor-changes)
@@ -85,10 +86,14 @@ the sets.
 If there were multiple chips used, there will be one sub-directory for
 each chip.
 
-All sets contain a directory structure (under the data/ sub-directory)
-that roughly contains the directories described below.
+All sets contain a directory structure that roughly contains the
+directories described below.
 
-### raw-data
+
+### docs
+The directory contains various documentation, such as QC-reports.
+
+### data/raw-data
 These data are close to what was delivered by the lab that processed
 the underlying biological material. Check out details on the [Minor
 changes](#minor-changes) below related to renaming of SNPs and
@@ -101,10 +106,10 @@ channel to discuss this with other members of the community.
 
 There are be two types of files here:
 * Bedset suitable for analysis with programs like `plink` (directory plink)
-* idat files
+* idat files - the idat directory contains raw data (.idat)  files as well as samplesheets
 
 
-### imputed
+### data/imputed
 Imputed based on the corresponding bedset (plink)-files found under
 raw-data.
 
@@ -117,7 +122,6 @@ Sanger). In batches without triads pre-phasing and imputation were
 both performed at Sanger. Of special note, the X-chromosome was always
 pre-phased without pedigree information due to limitations in the
 software.
-
 
 
 # Quality control (QC)
