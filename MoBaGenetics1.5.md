@@ -5,12 +5,14 @@
     - [Status of MoBa Genetics 1.5 vs. 1.0](#status-of-moba-genetics-15-vs-10)
     - [Important warning](#important-warning)
 - [MoBa Genetics 1.5](#moba-genetics-15)
+    - [The yet non-existing Merge data-set](#the-yet-non-existing-merge-data-set)
     - [Documentation valid for all data-sets](#documentation-valid-for-all-data-sets)
         - [raw-data](#raw-data)
             - [idat files](#idat-files)
             - [bedset files](#bedset-files)
     - [Individual datasets](#individual-datasets)
         - [snp017](#snp017)
+        - [snp018](#snp018)
 
 <!-- markdown-toc end -->
 
@@ -166,8 +168,8 @@ As if January 2021, these are only snpArray (GWAS) datasets.
 * NIPH Biobankretrieval ids 1066 1077 1108 1109 1135 1146
 * Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
 * Processed by lab: DeCODE genetics, Island
-* Chip used: DeCodeGenetics v3 
-* Date scanned: December 2020
+* Chip used: DeCodeGenetics v3 1_v2
+* Date scanned: 3.12.2020
 * Number of samples 49972
 
 Since DeCODE delivered idat-files and bedsets in 6 directories
@@ -176,6 +178,24 @@ find them. Files and bedset-files have names containing the biobank
 retrieval ids, see above. The directory structure might be changed
 later (see [Important warning](#important-warning))
 
-As of 18.1.2021, the samplesheet_snp017.csv also contains 32 samples
-that were not analyzed due to too low DNA concentration.
+The samplesheet_snp017.csv also contains 32 samples that were not
+analyzed due to too low DNA concentration.
+
+### snp018
+* NIPH reference of the project: PDB1479
+* NIPH Biobankretrieval ids 1273 1409 1413 1531 1532
+* Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
+* Processed by lab: DeCODE genetics, Island
+* Chip used: DeCodeGenetics v3 1_v2
+* Date scanned: 20.11.2020 - 10.2.2021
+* Number of samples 15975
+
+idat-files are found in sub-directories of idats/ corresponding to the
+biobank-retrievals.  bedset are found in the same bedset/ directory,
+with names sporting the biobank retrieval-id. There is a concetanated
+.fam file made from all the other fam-files.  The directory structure
+might be changed later (see [Important warning](#important-warning))
+
+The samplesheet_snp017.csv also contains 10 samples that were not
+analyzed due to too low DNA concentration.
 
