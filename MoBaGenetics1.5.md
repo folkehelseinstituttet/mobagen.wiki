@@ -11,6 +11,9 @@
             - [idat files](#idat-files)
             - [bedset files](#bedset-files)
     - [Individual datasets](#individual-datasets)
+        - [snp015](#snp015)
+            - [snp015b](#snp015b)
+        - [snp016](#snp016)
         - [snp017](#snp017)
         - [snp018](#snp018)
 
@@ -161,7 +164,55 @@ You will always find .bed, .bim and .fam files. In addition a .log file will
 often be present, showing when the set was generated.
 
 ## Individual datasets
-As if January 2021, these are only snpArray (GWAS) datasets. 
+
+### snp015
+Because the set, all with data from the Biobank Retrieval id 954 has
+been processed by two different chips, the set has been split in
+two. There were multiple problems during data-return to NIPH
+and the precise scan dates might have been lost.
+
+Common for both sets:
+* NIPH reference of the project: PDB1479
+* NIPH Biobankretrieval id 954
+* Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
+* Processed by lab: DeCODE genetics, Island
+* Date scanned: 12.09.2019 (snp015a?) - 04.12.2019 (snp015b?)
+
+#### snp015b
+* Chip used: DeCodeGenetics v3 1_v2
+* Number of samples 
+
+idat-files are found in sub-directories of idats/ corresponding to the
+biobank-retrieval ids.  bedset are found in the same bedset/ directory,
+with names sporting the biobank retrieval-id. 
+
+The directory structure might be changed later (see [Important
+warning](#important-warning))
+
+The samplesheet_snp016.csv also contains 29 samples that were not
+analyzed due to too low DNA concentration.
+
+
+### snp016
+* NIPH reference of the project: PDB1479
+* NIPH Biobankretrieval ids 966 1029
+* Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
+* Processed by lab: DeCODE genetics, Island
+* Chip used: DeCodeGenetics v3 1_v2
+* Date scanned: 20.11.2020 - 10.2.2021
+* Number of samples 49979
+
+idat-files are found in sub-directories of idats/ corresponding to the
+biobank-retrieval ids.  bedset are found in the same bedset/ directory,
+with names sporting the biobank retrieval-id. 
+
+The directory structure might be changed later (see [Important
+warning](#important-warning))
+
+The samplesheet_snp016.csv also contains 29 samples that were not
+analyzed due to too low DNA concentration.
+
+
 
 ### snp017
 * NIPH reference of the project: PDB1479
