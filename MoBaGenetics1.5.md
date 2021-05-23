@@ -178,9 +178,19 @@ Common for both sets:
 * Processed by lab: DeCODE genetics, Island
 * Date scanned: 12.09.2019 (snp015a?) - 04.12.2019 (snp015b?)
 
+#### snp015a
+* Chip used: DeCodeGenetics v3 1_v2
+* Number of samples 13505
+
+idat-files are found in sub-directories of idats/ corresponding to the
+sentrix-ids.  bedset are found in the  bedset/ directory.
+
+The directory structure might be changed later (see [Important
+warning](#important-warning))
+
 #### snp015b
 * Chip used: DeCodeGenetics v3 1_v2
-* Number of samples 
+* Number of samples 4432 (4418 in raw plink file due to low dna/duplicates)
 
 idat-files are found in sub-directories of idats/ corresponding to the
 biobank-retrieval ids.  bedset are found in the same bedset/ directory,
