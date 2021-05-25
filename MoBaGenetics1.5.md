@@ -12,6 +12,7 @@
             - [bedset files](#bedset-files)
     - [Individual datasets](#individual-datasets)
         - [snp015](#snp015)
+            - [snp015a](#snp015a)
             - [snp015b](#snp015b)
         - [snp016](#snp016)
         - [snp017](#snp017)
