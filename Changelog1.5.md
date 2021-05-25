@@ -28,10 +28,13 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 # What to expect
 
 ## Removal of old-style naming
-The directories xxxx were named to match the way MoBaGenetics dataset
-were named. They will be renamed to snp001, snp002 etc: Each set
-consists of datasets run on the same chip more or less at them same
-time (could still be different batches though)
+On TSD, the directory Norment2 was named to match the way MoBaGenetics
+1.0 datasets were named. They have been republished and documented on
+[individual datasets for 1.5](MobaGenetics1.5#individual-datasets) as
+snp015-snp108.
+
+The Norment2 directory will be removed, probably early June 2021.
+
 
 ## raw-files moving
 See [MoBaGenetics
