@@ -53,7 +53,9 @@ plan to do is:
 * Merge all the individual sets to a large/final 250.000+ set
 
 Since this has proved more time-consuming than expected, the raw-data
-will be published before the QC data and the merged data-set.
+will be published before the QC data and the merged data-set. A
+separate [changelog](Changelog1.5) will help you keep track of what
+happens here.
 
 ## Important warning
 While we work on MoBa Genetics 1.5 the data-structure and naming

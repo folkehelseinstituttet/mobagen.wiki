@@ -22,9 +22,16 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 # Changelog
 ## May 2021 Raw data from norment
 
-25.5.21 snp015a, snp015b, snp016, snp018 published. snp017 has it's idat-directories (not files) renamed.
+25.5.21 snp015a, snp015b, snp016, snp018 published on TSD. snp017 has it's idat-directories (not files) renamed.
+
 
 # What to expect
+
+## Removal of old-style naming
+The directories xxxx were named to match the way MoBaGenetics dataset
+were named. They will be renamed to snp001, snp002 etc: Each set
+consists of datasets run on the same chip more or less at them same
+time (could still be different batches though)
 
 ## raw-files moving
 See [MoBaGenetics
