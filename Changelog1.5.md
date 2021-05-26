@@ -6,8 +6,11 @@ This page contains a history and to a certain degree a road map on
 
 - [Status](#status)
 - [Changelog](#changelog)
-    - [May 2021 Raw data from norment](#may-2021-raw-data-from-norment)
+    - [May 2021](#may-2021)
+        - [snp019 -  data from University of Kiel](#snp019----data-from-university-of-kiel)
+        - [Norment2 data](#norment2-data)
 - [What to expect](#what-to-expect)
+    - [Removal of old-style naming](#removal-of-old-style-naming)
     - [raw-files moving](#raw-files-moving)
     - [1.0 raw-files published in 1.5 format](#10-raw-files-published-in-15-format)
     - [Merged dataset/QC published](#merged-datasetqc-published)
@@ -20,9 +23,22 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 [individual datasets](MobaGenetics1.5#individual-datasets) for more details.
 
 # Changelog
-## May 2021 Raw data from norment
 
-25.5.21 snp015a, snp015b, snp016, snp018 published on TSD. snp017 has it's idat-directories (not files) renamed.
+## May 2021
+
+### snp019 -  data from University of Kiel
+26.5.21 A small dataset [snp019](MobaGenetics1.5#snp019)  (1164 samples) has been published on tsd.
+
+### Norment2 data
+
+25.5.21 snp015a, snp015b, snp016, snp018 published on TSD. snp017 has
+it's idat-directories (not files) renamed. This is data from the
+Norment project that was genotyped after the the preliminary
+MoBaGentics 1.0 was published. 
+
+26.5 The same data, but with the old namestyle/samplesheets (called
+Norment2 on TSD) has been protected. Will later be removed.
+
 
 
 # What to expect
