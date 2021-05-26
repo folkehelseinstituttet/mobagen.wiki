@@ -23,15 +23,6 @@ about the data-files it contains. A corresponding page describes [nitty-gritty d
             - [Group C (Mothers of ADHD children)](#group-c-mothers-of-adhd-children)
             - [Group D (Fathers of ADHD children)](#group-d-fathers-of-adhd-children)
 - [Version 1.5 data-sets](#version-15-data-sets)
-    - [Norment2](#norment2)
-        - [Jan20](#jan20)
-            - [Jan20a](#jan20a)
-            - [Jan20b](#jan20b)
-            - [Raw files](#raw-files)
-        - [Sep20](#sep20)
-            - [Raw files](#raw-files-1)
-                - [Idat files](#idat-files)
-                - [Bedsets](#bedsets)
 
 <!-- markdown-toc end -->
 
@@ -175,57 +166,4 @@ Fulfilling criteria 1-4, parents of Group A, ADHD list provided by project and a
    8. DNA available from father (might also come from other pregnancy, and not depending on available DNA from mother)
 
 # Version 1.5 data-sets 
-## Norment2
-
-Ole Andreassen at [NORMENT](https://www.med.uio.no/norment/english/)
-(Norwegian Centre for Mental Disorders Research) has performed
-genotyping in several sub-projects between 2019 and 2020, all at
-deCODE genetics, Reykjavik, Iceland.
-
-Due to the volume of the data (around 120.000 individuals), these have
-been produced over several months, as well as different chips.
-
-The names of the subsets (like Jan20) denote roughly when data was
-returned to the NIPH.
-
-### Jan20
-Two different chips were used for these 17923
-samples. Sub-directories are therefore named Jan20a and Jan20b. 
-
-#### Jan20a
-Contains 13505 samples, scanned with DeCodeGenetics_V1 (information to
-be updated)
-
-
-#### Jan20b
-Contains 4418 samples, scanned with DeCodeGenetics_V3, (information to
-be updated)
-
-#### Raw files
-Bedsets were produced by deCODE and contains sex as estimated by them.
-
-idat-files are accompanied by sampleSheetV1.csv and
-sampleSheetV3.csv. These contain info on sex as estimated by deCODE,
-as well as information on whether the sample is represented in the
-corresponding bedset (indicated by column "plink"). There is also some
-estimation on whether the sample was 'impure'.
-
-### Sep20
-Contains 49979 samples total, scanned with DeCodeGenetics_V3. In order
-to tamper a minimum with the raw-data, and due to the fact that the
-plink-files were split in two, the names of files and directory
-reflect the retrieval ID from the NIPH biobank (996 and 1029). You
-will recognize those number if poking in raw files/directories.
-
-#### Raw files
-
-##### Idat files
-These are found on multiple sub-directories. The retrieval IDs
-mentioned above will show up here, and can be of interest if you want
-to make new bedsets. 
-
-##### Bedsets 
-deCODE genetics produced these, and they are named by the biobank
-retrieval ID the samples belonged to (R996 and R1029).
-
-
+See [V1.5 individual datasets](MobaGenetics1.5#individual-datasets)
