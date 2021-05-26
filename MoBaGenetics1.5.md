@@ -17,6 +17,7 @@
         - [snp016](#snp016)
         - [snp017](#snp017)
         - [snp018](#snp018)
+        - [snp019](#snp019)
 
 <!-- markdown-toc end -->
 
@@ -236,6 +237,7 @@ analyzed due to too low DNA concentration.
 * Date scanned: 3.12.2020
 * Number of samples 49972
 
+
 Since DeCODE delivered idat-files and bedsets in 6 directories
 corresponding to the biobank-retrievals, that's also the way you will
 find them. Files and bedset-files have names containing the biobank
@@ -262,4 +264,22 @@ might be changed later (see [Important warning](#important-warning))
 
 The samplesheet_snp017.csv also contains 10 samples that were not
 analyzed due to too low DNA concentration.
+
+### snp019
+* NIPH reference of the project: PDB2217
+* NIPH Biobankretrieval ids 913 914 915
+* Project lead: Morten Vatn
+* Processed by lab: Laboratorium Universitätsklinik Schlesvig Holstein, Kiel, Germany
+* Chip used: GSAMD-24v2-0_20024620_B1
+* Date scanned: 26.7.2019 - 5.2.2020
+* Number of samples 1164
+
+This is a smaller set that is probably re-genotyped in another larger
+set. The snp-number is slightly confusing as it is genotyped earlier
+than the number suggests.
+
+No bedset/plinkfiles were returned by the lab.
+
+Note the two .egt files and the README file concerning the custom part of the chip.
+
 
