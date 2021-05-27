@@ -31,10 +31,10 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 
 ### Norment2 data
 
-25.5.21 snp015a, snp015b, snp016, snp018 published on TSD. snp017 has
-it's idat-directories (not files) renamed. This is data from the
-Norment project that was genotyped after the the preliminary
-MoBaGentics 1.0 was published. 
+25.5.21 [snp015](MobaGenetics1.5#snp015a), snp015b, snp016, snp018
+published on TSD. snp017 has it's idat-directories (not files)
+renamed. This is data from the Norment project that was genotyped
+after the the preliminary MoBaGentics 1.0 was published.
 
 26.5 The same data, but with the old namestyle/samplesheets (called
 Norment2 on TSD) has been protected. Will later be removed.
@@ -49,7 +49,8 @@ On TSD, the directory Norment2 was named to match the way MoBaGenetics
 [individual datasets for 1.5](MobaGenetics1.5#individual-datasets) as
 snp015-snp108.
 
-The Norment2 directory will be removed, probably early June 2021.
+The Norment2 is for now read protected to make sure nobody is using
+it, and will be removed completely , probably early June 2021.
 
 
 ## raw-files moving
