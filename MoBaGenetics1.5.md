@@ -94,6 +94,10 @@ complete data about the MoBa cohort, without having to worry about
 different chips and batch effects - These data has been genotyped over
 several years and with a multitude of chips-sets/batches.
 
+We most probably will sort out duplicates, so if individuals have been
+genotyped in several sets, only one sample will end up in the merged
+set.
+
 ## Documentation valid for all data-sets
 Every data-set will be found on its own sub-directory under Datasets.
 
@@ -168,6 +172,8 @@ You will always find .bed, .bim and .fam files. In addition a .log file will
 often be present, showing when the set was generated.
 
 ## Individual datasets
+The individual sets might together contain more sample than the merged
+set (see above) due to duplicates.
 
 ### snp015
 Because the set, all with data from the Biobank Retrieval id 954 has
@@ -274,9 +280,13 @@ analyzed due to too low DNA concentration.
 * Date scanned: 26.7.2019 - 5.2.2020
 * Number of samples 1164
 
-This is a smaller set that is probably re-genotyped in another larger
-set. The snp-number is slightly confusing as it is genotyped earlier
-than the number suggests.
+This is a smaller set that is almost certainly re-genotyped in one of
+the set genotyped by the Norment project (search above) set . It might
+very well be that for general convenience that the set never will be
+part of the Merged set.
+
+(The snp-number is slightly confusing as it is genotyped earlier than
+the number suggests)
 
 No bedset/plinkfiles were returned by the lab.
 
