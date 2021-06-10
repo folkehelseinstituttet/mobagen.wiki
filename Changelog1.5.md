@@ -6,6 +6,8 @@ This page contains a history and to a certain degree a road map on
 
 - [Status](#status)
 - [Changelog](#changelog)
+    - [June 2021](#june-2021)
+        - [snp015a/b](#snp015ab)
     - [May 2021](#may-2021)
         - [snp019 -  data from University of Kiel](#snp019----data-from-university-of-kiel)
         - [Norment2 data](#norment2-data)
@@ -23,6 +25,12 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 [individual datasets](MobaGenetics1.5#individual-datasets) for more details.
 
 # Changelog
+
+## June 2021
+### snp015a/b
+10.6.21 We had previously not received sample tray/well
+positions for [snp015](MobaGenetics1.5#snp015a). Samplesheet files are now updated, and also contain more
+information, including scan dates. The documentation of the set is also slightly updated.
 
 ## May 2021
 

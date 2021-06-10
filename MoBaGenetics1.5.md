@@ -186,11 +186,12 @@ Common for both sets:
 * NIPH Biobankretrieval id 954
 * Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
 * Processed by lab: DeCODE genetics, Island
-* Date scanned: 12.09.2019 (snp015a?) - 04.12.2019 (snp015b?)
+
 
 #### snp015a
 * Chip used: DeCodeGenetics v3 1_v2
 * Number of samples 13505
+* Date scanned: 26.08.2019 - 28.8.2019 
 
 idat-files are found in sub-directories of idats/ corresponding to the
 sentrix-ids.  bedset are found in the  bedset/ directory.
@@ -201,16 +202,14 @@ warning](#important-warning))
 #### snp015b
 * Chip used: DeCodeGenetics v3 1_v2
 * Number of samples 4432 (4418 in raw plink file due to low dna/duplicates)
+* Date scanned: 28.8.2019 
 
 idat-files are found in sub-directories of idats/ corresponding to the
-biobank-retrieval ids.  bedset are found in the same bedset/ directory,
-with names sporting the biobank retrieval-id. 
+sentrix-ids.  bedset are found in the  bedset/ directory.
+
 
 The directory structure might be changed later (see [Important
 warning](#important-warning))
-
-The samplesheet_snp016.csv also contains 29 samples that were not
-analyzed due to too low DNA concentration.
 
 
 ### snp016
