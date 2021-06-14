@@ -207,6 +207,27 @@ warning](#important-warning))
 idat-files are found in sub-directories of idats/ corresponding to the
 sentrix-ids.  bedset are found in the  bedset/ directory.
 
+Note that we, as of 14.6.21, lack 14 idat-files and we are waiting to
+get them from deCODE/Norment. These are duplicates of samples we
+already have. On TSD/Moba Genetics 1.5 you will find these but with slightly confusing
+directory names. Until this is fixed, the same idatfiles are found on
+two directories. Here is a list over directory names
+
+* 203980220142_r09c02 and 203981570122_r03c01
+* 203980240151_r12c02 and 203981570098_r01c01
+* 203981010030_r03c01 and 204163150028_r01c01
+* 203983990046_r12c02 and 203981570122_r01c01
+* 203983990114_r04c02 and 204163150019_r01c01
+* 203983970153_r04c01 and 203981580019_r02c01
+* 203983970033_r02c01 and 203981580019_r04c01
+* 203983970103_r09c01 and 203981580019_r08c01
+* 203983970103_r12c01 and 203981580019_r10c01
+* 203983970156_r05c01 and 203981580019_r03c01
+* 203983970156_r07c02 and 203981580019_r05c01
+* 203983970156_r12c02 and 203981580019_r07c01
+* 203981020061_r12c01 and 204167220054_r01c01
+* 203980210174_r08c02 and 204163160026_r01c01
+
 
 The directory structure might be changed later (see [Important
 warning](#important-warning))
