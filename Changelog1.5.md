@@ -28,14 +28,18 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 
 ## June 2021
 ### snp015a/b
-10.6.21 We had previously not received sample tray/well
+14.06.21 Even more updating of [snp015b](MobaGenetics1.5#snp015b)
+documentation. This time it is about documentation of missing
+idat-files due to duplicate tests on the same sample.
+
+10.06.21 We had previously not received sample tray/well
 positions for [snp015](MobaGenetics1.5#snp015a). Samplesheet files are now updated, and also contain more
 information, including scan dates. The documentation of the set is also slightly updated.
 
 ## May 2021
 
 ### snp019 -  data from University of Kiel
-26.5.21 A small dataset [snp019](MobaGenetics1.5#snp019)  (1164 samples) has been published on tsd.
+26.05.21 A small dataset [snp019](MobaGenetics1.5#snp019)  (1164 samples) has been published on tsd.
 
 ### Norment2 data
 
