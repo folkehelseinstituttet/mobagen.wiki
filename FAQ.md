@@ -14,6 +14,7 @@
 - [How to access data](#how-to-access-data)
     - [Can I use other platforms to analyze data than TSD?](#can-i-use-other-platforms-to-analyze-data-than-tsd)
 - [How to return analyzed data to MobaGenetics](#how-to-return-analyzed-data-to-mobagenetics)
+- [Can I share data/results (such as QC) with other projects](#can-i-share-dataresults-such-as-qc-with-other-projects)
 
 <!-- markdown-toc end -->
 
@@ -27,10 +28,10 @@ As of March 2021, only snpArray/GWAS data are published, see [Version
 1.0](MoBaGenetics1.0) and the unfinished [Version 1.5](MoBaGenetics1.5)
 
 ## Telomere and methylation data
-These are not yet part of MoBa Genetics - and maybe the name MoBa
-Genetics will be reserved for GWAS data.
+These are not yet part of MoBa Genetics - (actually the name MoBa
+Genetics will be reserved for GWAS data). 
 
-But we work on publishing these (raw) data as well, but the current
+We work on publishing these (raw) data as well, but the current
 TSD infrastructure and contracts forces us to wait. Furthermore, our
 main effort has been put in GWAS data. We expect at least Methylation
 raw data to be published before end of 2021, check out the
@@ -67,4 +68,9 @@ This is only relevant for you if you got biological
 material from MoBa and, as pr. contract, is to return analyzed data to
 NIPH. We get a lot of questions about why and how: See answers on
 [Returning data to NIPH](Returning-data-to-NIPH)
+
+# Can I share data/results (such as QC) with other projects
+16.6.21: We are working on some details here, but the answer will
+probably be that you can share QC under certain conditions. For the time being you are bound by the current contract that says that you cannot share or export data from  TSD. 
+
 
