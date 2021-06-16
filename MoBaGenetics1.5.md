@@ -42,12 +42,10 @@ consists of more than 250.000 samples/individuals (90.000 mothers
 70.000 fathers) and the aim of MoBa Genetics 1.5 is to publish all
 these.
 
-As of September 2020, all samples have not been genotyped yet. What we
-plan to do is:
+As of June 2021, all samples have been genotyped, but the merged QC is
+not done. The raw data is now available on TSD. 
+What we plan to do is:
 
-* Getting all genotyped samples in-house
-* Doing a rough check and naming harmonizing of the raw data
-* Make these raw data available as fast as we can
 * Develop a robust QC pipeline
 * Fix/mark pedigree errors due to misplaced samples or unexpected father
 * Run all the samples (including the ones part of MoBa Genetics 1.0) through
@@ -55,9 +53,72 @@ plan to do is:
 * Merge all the individual sets to a large/final 250.000+ set
 
 Since this has proved more time-consuming than expected, the raw-data
-will be published before the QC data and the merged data-set. A
+was published before the QC data and the merged data-set. A
 separate [changelog](Changelog1.5) will help you keep track of what
 happens here.
+
+## Important warning
+While we work on MoBa Genetics 1.5 the data-structure and naming
+conventions might change slightly, and data-errors might be corrected.
+
+You will have access to the same raw-data as we have. The only thing
+we will do is to standardize the naming of samples and (at some point)
+the structure in which they are presented. As of June 2021 the
+naming structure is not final, and raw data file structure will match
+the structure we got from the lab that genotyped the data.
+
+# MoBa Genetics 1.5
+Data is found on TSD, on project p229mobagenetics under the directory
+data/durable/MoBaGenetics-V1.5/snpArray. As of June 2021 all raw data
+gathered after version 1.0 was completed is present under
+1.5. Gradually, the 1.5 will contain all the datasets where we have
+good/complete raw data (idat-files and preferably bedsets).
+
+When version 1.5 is ready, it will replace version 1.0.
+
+## The yet non-existing Merge data-set
+As for [Version 1.0](MoBaGenetics1.0), a merged data-set will be made
+available. The aim of this set is to make it easy to access the
+complete data about the MoBa cohort, without having to worry about
+different chips and batch effects - These data has been genotyped over
+several years and with a multitude of chips-sets/batches.
+
+We most probably will sort out duplicates, so if individuals have been
+genotyped in several sets, only one sample will end up in the merged
+set.
+
+Because there is overlap between sets certain documented under 
+        - [snp015](#snp015)
+            - [snp015a](#snp015a)
+            - [snp015b](#snp015b)
+        - [snp016](#snp016)
+        - [snp017](#snp017)
+        - [snp018](#snp018)
+        - [snp019](#snp019)
+
+<!-- markdown-toc end -->
+
+# Background
+MoBa Genetics has a long history, and projects have historically used
+genotyped data-sets based on the Mother, Father and Child Cohort Study
+([MoBa](https://www.fhi.no/en/studies/moba/)) samples before [MoBa
+Genetics](https://www.fhi.no/en/studies/moba/for-forskere-artikler/genetic-data-from-the-norwegian-mother-and-child-cohort-study-mobagenetics/)
+even exited.
+
+This page is documenting what will later become the official published
+version of MoBa Genetics (MoBa Genetics 1.5). Keep in mind that as for
+[Version 1.0](MoBaGenetics1.0).  *Publish* in this context means
+accessible to projects that have been allowed to use MoBa Genetics.
+
+## Status of MoBa Genetics 1.5 vs. 1.0
+[Version 1.0](MoBaGenetics1.0) of MoBa Genetics, also called the
+September 2019 interim version, contains around 100.000 samples from
+the Mother, Father and Child Cohort Study
+([MoBa](https://www.fhi.no/en/studies/moba/)). The total cohort
+consists of more than 250.000 samples/individuals (90.000 mothers
+70.000 fathers) and the aim of MoBa Genetics 1.5 is to publish all
+these.
+
 
 ## Important warning
 While we work on MoBa Genetics 1.5 the data-structure and naming
@@ -79,13 +140,7 @@ but 1.5 will be a more complete and better data-set.
 
 # MoBa Genetics 1.5
 Data is found on TSD, on project p229mobagenetics under the directory
-data/durable/MoBaGenetics-V1.5/snpArray. As stated above, until this
-version is ready, only raw data are available and only for data not
-part for MoBa Genetics 1.0. Version 1.0 and 1.5 contain for now only
-snpArray/GWAS data. (Actually the name MoBa Genetics might forever
-refer to GWAS data due to legal details in the contract. But be assured
-that the MoBa team would like other omics data to be available -
-whenever possible )
+data/durable/MoBaGenetics-V1.5/snpArray. 
 
 ## The yet non-existing Merge data-set
 As for [Version 1.0](MoBaGenetics1.0), a merged data-set will be made
@@ -97,6 +152,11 @@ several years and with a multitude of chips-sets/batches.
 We most probably will sort out duplicates, so if individuals have been
 genotyped in several sets, only one sample will end up in the merged
 set.
+
+Because there is overlap between sets certain documented under
+[Individual datasets](#individual-datasets) might not be
+included. This will documented later when the merged and QC'ed data
+has been processed.
 
 ## Documentation valid for all data-sets
 Every data-set will be found on its own sub-directory under Datasets.
