@@ -92,9 +92,10 @@ that sharing of such data between the projects is allowed.
 MoBa will only approve applications with the following conditions:
 
 - Only quality-controlled versions of the genotype data can be
- shared. The quality-controlled files are only a product of the
- genotype data that both projects already have access to through MoBa
- Genetics. No project-specific data can be shared.
+ shared. 
+- The quality-controlled files are only a product of the genotype data
+ that both projects already have access to through MoBa Genetics. No
+ project-specific data can be shared.
 - The sharing of data is made in accordance with established data
  processing plans and within the framework of TSD.
  - The data never leaves TSD. The project administrator in the project
