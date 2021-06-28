@@ -15,7 +15,6 @@
     - [Can I use other platforms to analyze data than TSD?](#can-i-use-other-platforms-to-analyze-data-than-tsd)
 - [How to return analyzed data to MobaGenetics](#how-to-return-analyzed-data-to-mobagenetics)
 - [Can I share data/results (such as QC) with other projects](#can-i-share-dataresults-such-as-qc-with-other-projects)
-    - [MoBaGenetics/GWAS](#mobageneticsgwas)
 
 <!-- markdown-toc end -->
 
@@ -73,36 +72,37 @@ NIPH. We get a lot of questions about why and how: See answers on
 
 # Can I share data/results (such as QC) with other projects
 
-## MoBaGenetics/GWAS
-
-Projects in MoBa that already have access to MoBa genotype data (GWAS)
+Projects in MoBa that already have access to MoBa genetic
 may share quality-controlled versions (QC) of these data, however an
-application must be sent to the MoBa administration (mobaadm at
+application must be sent to the MoBa administration (mobaadm atsign
 fhi.no) prior to any sharing of such data.
 
 Requirements that must be met before MoBa can
 approve an application: 
 
-- Both project A (the project sharing data) and project B (the project
-receiving data) must have access to and approval from REK and MoBa for
-the use of the same genotype data.
-- Both project A and project B must have approval from REK stating
-that sharing of such data between the projects is allowed.
+- Both FROM (the project sharing data) and TO (the project receiving
+ data) must have access to and approval from the Regional Committees
+ for Medical and Health Reseach Ethics
+ ([REK](https://rekportalen.no/#/omrek)) and from MoBa for the use of
+ the same genetic data.
+- Both FROM and TO must have approval from REK stating that sharing of
+ such data between the projects is allowed.
 
 MoBa will only approve applications with the following conditions:
 
-- Only quality-controlled versions of the genotype data can be
+- Only quality-controlled versions of the genetic data can be
  shared. 
-- The quality-controlled files are only a product of the genotype data
- that both projects already have access to through MoBa Genetics. No
- project-specific data can be shared.
+- The quality-controlled files are only a product of the genetic data
+ that both projects already have access to. No project-specific data
+ can be shared.
 - The sharing of data is made in accordance with established data
- processing plans and within the framework of TSD.
- - The data never leaves TSD. The project administrator in the project
- that is to share data sends a request to TSD to create a folder that
- allows read-only sharing with and only with the project that is to
- receive and encloses an approved REK change notification of the
- sharing.
+ processing plans and within the framework of Services for sensitive
+ data
+ ([TSD](https://www.uio.no/english/services/it/research/sensitive-data/)).
+ - The data never leaves TSD. The project administrator of FROM sends
+ a request to TSD to create a folder that allows read-only sharing
+ with and only with TO. The request to TSD must include the
+ REK-approval for sharing of QC-data.
  - Any costs associated with such sharing will be charged to the
  projects involved, and not MoBa.
  - The projects themselves must agree upon how to credit the
