@@ -72,7 +72,7 @@ NIPH. We get a lot of questions about why and how: See answers on
 
 # Can I share data/results (such as QC) with other projects
 
-Projects in MoBa that already have access to MoBa genetic
+Projects in MoBa that already have access to MoBa-based genetic data
 may share quality-controlled versions (QC) of these data, however an
 application must be sent to the MoBa administration (mobaadm atsign
 fhi.no) prior to any sharing of such data.
@@ -84,17 +84,17 @@ approve an application:
  data) must have access to and approval from the Regional Committees
  for Medical and Health Reseach Ethics
  ([REK](https://rekportalen.no/#/omrek)) and from MoBa for the use of
- the same genetic data.
+ the same genetic data
 - Both FROM and TO must have approval from REK stating that sharing of
- such data between the projects is allowed.
+ such data between the projects is allowed
 
 MoBa will only approve applications with the following conditions:
 
 - Only quality-controlled versions of the genetic data can be
- shared. 
+ shared
 - The quality-controlled files are only a product of the genetic data
  that both projects already have access to. No project-specific data
- can be shared.
+ can be shared
 - The sharing of data is made in accordance with established data
  processing plans and within the framework of Services for sensitive
  data
@@ -102,9 +102,9 @@ MoBa will only approve applications with the following conditions:
  - The data never leaves TSD. The project administrator of FROM sends
  a request to TSD to create a folder that allows read-only sharing
  with and only with TO. The request to TSD must include the
- REK-approval for sharing of QC-data.
+ REK-approval for sharing of QC-data
  - Any costs associated with such sharing will be charged to the
- projects involved, and not MoBa.
+ projects involved, and not MoBa
  - The projects themselves must agree upon how to credit the
  researchers who performed the quality control work.
 
