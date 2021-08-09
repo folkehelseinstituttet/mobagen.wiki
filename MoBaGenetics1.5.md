@@ -231,6 +231,10 @@ Additional fields,  like sex and pedigree will be as the lab/project returned th
 You will always find .bed, .bim and .fam files. In addition a .log file will
 often be present, showing when the set was generated.
 
+The bedsets will normally be called snp_nnn_.bed/bin/fam/log. The
+logfile will contain traces of what the files were called at the
+creation time.
+
 ## Individual datasets
 The individual sets might together contain more sample than the merged
 set (see above) due to duplicates.
