@@ -6,11 +6,17 @@
     - [Important warning](#important-warning)
 - [MoBa Genetics 1.5](#moba-genetics-15)
     - [The yet non-existing Merge data-set](#the-yet-non-existing-merge-data-set)
+- [Background](#background-1)
+    - [Status of MoBa Genetics 1.5 vs. 1.0](#status-of-moba-genetics-15-vs-10-1)
+    - [Important warning](#important-warning-1)
+- [MoBa Genetics 1.5](#moba-genetics-15-1)
+    - [The yet non-existing Merge data-set](#the-yet-non-existing-merge-data-set-1)
     - [Documentation valid for all data-sets](#documentation-valid-for-all-data-sets)
         - [raw-data](#raw-data)
             - [idat files](#idat-files)
             - [bedset files](#bedset-files)
     - [Individual datasets](#individual-datasets)
+        - [snp013](#snp013)
         - [snp015](#snp015)
             - [snp015a](#snp015a)
             - [snp015b](#snp015b)
@@ -238,6 +244,37 @@ creation time.
 ## Individual datasets
 The individual sets might together contain more sample than the merged
 set (see above) due to duplicates.
+
+### snp013
+* NIPH reference of the project: PDB1382
+* NIPH Biobankretrieval ids 875 876
+* Project lead: Ted Reichborn-Kjennerud
+* Processed by lab: DeCODE genetics, Island
+* Chip used: DeCodeGenetics v1 v2
+* Date scanned: 18.01.2018 - 19.01.2018
+* Number of samples: 2426
+
+There was a lot of logistic problems while receiving these data, and
+certain valuable information like well-positions of the idat-files
+seem to be list.
+
+idat-files are found in sub-directories of idats/ matching the
+sentrix-id.  However, for some reason, the sentrix positions were
+delivered in lower case letters (such as r01c01). In the sample
+sheet-file (sampleSheet_snp013.csv) this is visible by the
+sample\_name being in uppercase (202034770033\_R01C01), while the
+sentrix position (r01c01) matches the actual directory/file name.
+
+The samplesheet_snp013.csv also contains 76 samples that were not
+analyzed due to too low DNA concentration.
+
+bedset are found in the same bedset/ directory. The sample/family IDs
+are just as other sets: Upper case sentrix IDs.
+
+The directory structure might be changed later (see [Important
+warning](#important-warning))
+
+
 
 ### snp015
 Because the set, all with data from the Biobank Retrieval id 954 has
