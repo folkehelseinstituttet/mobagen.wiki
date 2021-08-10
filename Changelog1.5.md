@@ -6,6 +6,7 @@ This page contains a history and to a certain degree a road map on
 
 - [Status](#status)
 - [Changelog](#changelog)
+    - [August 2021](#august-2021)
     - [June 2021](#june-2021)
         - [snp015a/b](#snp015ab)
     - [May 2021](#may-2021)
@@ -25,6 +26,13 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 [individual datasets](MobaGenetics1.5#individual-datasets) for more details.
 
 # Changelog
+
+## August 2021
+10.08.21 [snp013](MobaGenetics1.5#snp013) is uploaded. This is a
+rather small set (2426 samples) from 2018. There has been a bunch of
+problems getting this in place, and we have given up getting details
+like sample-well positions.
+
 
 ## June 2021
 ### snp015a/b
