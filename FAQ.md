@@ -1,11 +1,13 @@
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Table of Contents**
 
+- [How to I get access to genetic data from MoBa?](#how-to-i-get-access-to-genetic-data-from-moba)
 - [What is ...](#what-is-)
     - [TSD](#tsd)
 - [What data are you interested in](#what-data-are-you-interested-in)
     - [GWAS data](#gwas-data)
-    - [Telomere and methylation data](#telomere-and-methylation-data)
+    - [Methylation data](#methylation-data)
+    - [Telomere](#telomere)
 - [Individuals and Samples](#individuals-and-samples)
     - [Can individuals have samples in different sets](#can-individuals-have-samples-in-different-sets)
 - [Where can I get more help and info?](#where-can-i-get-more-help-and-info)
@@ -17,6 +19,9 @@
 - [Can I share data/results (such as QC) with other projects](#can-i-share-dataresults-such-as-qc-with-other-projects)
 
 <!-- markdown-toc end -->
+
+# How to I get access to genetic data from MoBa?
+You will find details on the [NIPH site](https://www.fhi.no/en/studies/moba/for-forskere-artikler/genetic-data-from-the-norwegian-mother-and-child-cohort-study-mobagenetics/). 
 
 # What is ...
 ## TSD
