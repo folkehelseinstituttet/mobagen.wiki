@@ -384,13 +384,14 @@ analyzed due to too low DNA concentration.
 * Number of samples 15975
 
 idat-files are found in sub-directories of idats/ corresponding to the
-biobank-retrievals.  bedset are found in the same bedset/ directory,
-with names sporting the biobank retrieval-id. There is a concetanated
-.fam file made from all the other fam-files.  The directory structure
-might be changed later (see [Important warning](#important-warning))
+biobank-retrievals.
 
-The samplesheet_snp017.csv also contains 10 samples that were not
-analyzed due to too low DNA concentration.
+bedset are found in the same bedset/ directory, with names sporting
+the biobank retrieval-id. This is an exception to the
+naming-convention and will probably be changed later.
+There is a concetanated .fam file made from all the
+other fam-files.  The directory structure might be changed later (see
+[Important warning](#important-warning))
 
 ### snp019
 * NIPH reference of the project: PDB2217
