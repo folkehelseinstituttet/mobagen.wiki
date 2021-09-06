@@ -256,7 +256,7 @@ set (see above) due to duplicates.
 
 There was a lot of logistic problems while receiving these data, and
 certain valuable information like well-positions of the idat-files
-seem to be list.
+seem to be lost.
 
 idat-files are found in sub-directories of idats/ matching the
 sentrix-id.  However, for some reason, the sentrix positions were
