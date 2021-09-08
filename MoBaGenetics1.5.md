@@ -195,7 +195,7 @@ for plink)
 
 #### idat files
 Contains idat files (directory structure can vary) as well as a
-samplesheet, typically called sampleSheet\_snp_nnn_.csv .
+samplesheet, typically called sampleSheet\_snp*nnn*.csv .
 
 We are aiming to have sample-files that contain at least the same
 information as found on the [Illumina sample sheet
