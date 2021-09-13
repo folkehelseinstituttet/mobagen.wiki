@@ -290,7 +290,7 @@ Common for both sets:
 
 
 #### snp015a
-* Chip used: DeCodeGenetics v3 1_v2
+* Chip used: DeCodeGenetics V1_v2
 * Number of samples 13505
 * Date scanned: 26.08.2019 - 28.8.2019 
 
