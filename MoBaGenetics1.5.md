@@ -136,7 +136,7 @@ the structure in which they are presented. As of January 2021 the
 naming structure is not final, and raw data file structure will match
 the structure we got from the lab that genotyped the data.
 
-For a starter, only data _not_ present in the Interim (1.0) version
+For a starter, only data *not* present in the Interim (1.0) version
 will be available under the sub-directory MoBa Genetics1.5 and only
 raw-data. This is to avoid duplicate content and create ambiguity in
 the data.
@@ -237,7 +237,7 @@ Additional fields,  like sex and pedigree will be as the lab/project returned th
 You will always find .bed, .bim and .fam files. In addition a .log file will
 often be present, showing when the set was generated.
 
-The bedsets will normally be called snp_nnn_.bed/bin/fam/log. The
+The bedsets will normally be called snp*nnn*.bed/bin/fam/log. The
 logfile will contain traces of what the files were called at the
 creation time.
 
