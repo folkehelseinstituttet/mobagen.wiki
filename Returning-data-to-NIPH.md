@@ -27,11 +27,16 @@
 ## Contacts and more information
 This page is made as an extension to the official [Returning data to
 MoBa
-page](https://www.fhi.no/en/studies/moba/for-forskere-artikler/tilbakeforing-av-resultater-og-data-til-MoBa/).
-Contact persons etc. is the same regardless of what kind of data is to
-be returned, but for genetic data there is a lot of scanner-specific
+page](https://www.fhi.no/en/studies/moba/for-forskere-artikler/tilbakeforing-av-resultater-og-data-til-MoBa/). The
+link is mainly concerned about returning results from the research
+itself, while this page is about the genetics-related scans that very
+few MoBa projects perform at all.
+
+Contact persons etc. are the same regardless of what kind of data is to
+be returned.  However, for genetic data there is a lot of scanner-specific
 nitty-gritty details that we try to address here. For these details,
-the official NIPH page refers to this one.
+the official NIPH page actually refers to this one.
+
 
 ## Some historical details
 The Norwegian Institute of Public Health
