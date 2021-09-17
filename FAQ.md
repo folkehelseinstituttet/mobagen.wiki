@@ -3,6 +3,7 @@
 
 - [How to I get access to genetic data from MoBa?](#how-to-i-get-access-to-genetic-data-from-moba)
 - [What is ...](#what-is-)
+    - [MoBa](#moba)
     - [TSD](#tsd)
 - [What data are you interested in](#what-data-are-you-interested-in)
     - [GWAS data](#gwas-data)
@@ -24,8 +25,13 @@
 You will find details on the [NIPH site](https://www.fhi.no/en/studies/moba/for-forskere-artikler/genetic-data-from-the-norwegian-mother-and-child-cohort-study-mobagenetics/). 
 
 # What is ...
+## MoBa
+See https://www.fhi.no/en/studies/moba/ . For projects that already
+have - or are applying for data see (in norwegian)
+https://www.fhi.no/studier/moba/forskere/moba-prosjekter/ .
 ## TSD
-See https://www.uio.no/english/services/it/research/sensitive-data/, it is, for now, the only platform that will let you access the data.
+See https://www.uio.no/english/services/it/research/sensitive-data/,
+it is, for now, the only platform that will let you access the data.
 
 # What data are you interested in
 ## GWAS data
