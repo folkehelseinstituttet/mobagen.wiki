@@ -120,6 +120,7 @@ been done)
 Any data sharing between two projects have to go through NIPH. Direct
 sharing between two projects is forbidden. All projects with the
 required approvals will obtain data directly from NIPH.
+There is a small exception concerning [sharing of QC-data](FAQ#can-i-share-dataresults-such-as-qc-with-other-projects).
 
 # What we need from you
 First, please make sure we do _not_ receive
