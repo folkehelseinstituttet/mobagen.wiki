@@ -2,6 +2,8 @@
 **Table of Contents**
 
 - [How to I get access to genetic data from MoBa?](#how-to-i-get-access-to-genetic-data-from-moba)
+    - [How to obtain access](#how-to-obtain-access)
+    - [How to acknowledge the use of the data](#how-to-acknowledge-the-use-of-the-data)
 - [What is ...](#what-is-)
     - [MoBa](#moba)
     - [TSD](#tsd)
@@ -23,6 +25,30 @@
 
 # How to I get access to genetic data from MoBa?
 You will find details on the [NIPH site](https://www.fhi.no/en/studies/moba/for-forskere-artikler/genetic-data-from-the-norwegian-mother-and-child-cohort-study-mobagenetics/). 
+
+## How to obtain access
+If your project does not yet have access please review the information
+and apply as described at the NIPH MoBa Genetics website:
+[https://www.fhi.no/en/op/data-access-from-health-registries-health-studies-and-biobanks/data-from-moba/genetic-data-from-the-norwegian-mother-and-child-cohort-study-mobagenetics/](https://www.fhi.no/en/op/data-access-from-health-registries-health-studies-and-biobanks/data-from-moba/genetic-data-from-the-norwegian-mother-and-child-cohort-study-mobagenetics/)
+
+The datasets will be, if you get access, available on
+[TSD](https://www.uio.no/english/services/it/research/sensitive-data/)
+in the shared folder between project p229 and the respective
+subprojects. If you have access to the shared folder the data should
+be available to you.
+
+## How to acknowledge the use of the data
+The Norwegian Mother, Father and Child Cohort Study is today one of
+the world's largest genotyped triad cohorts. A lot of resources at the
+Norwegian Institute of Public Health, and in the research groups that
+funded genotyping and spent a lot of time preparing the data, has been
+crucial for now allowing general access to this resource for all
+researchers. Please acknowledge their efforts by following the
+guidelines at the [NIPH](https://www.fhi.no/en/) webpage [checklist
+for
+papers](https://www.fhi.no/en/studies/moba/for-forskere-artikler/checklist-for-papers/)
+
+
 
 # What is ...
 ## MoBa
@@ -74,10 +100,8 @@ Yes. There can be overlap in both samples and individuals. There are two kind of
 https://www.fhi.no/en/studies/moba/
 ## Slack
 Slack is an instant messaging app widely used. The NIPH has created a
-channel so that researchers working with MoBa can help each other
-out/collaborate. See [the README
-file](https://github.com/folkehelseinstituttet/mobagen/blob/master/README.md)
-for more information about how to join/connect.
+workspace so that researchers working with MoBa can help each other
+out/collaborate. See our [slack](slack) page for more info. 
 
 # How to access data
 ## Can I use other platforms to analyze data than TSD?
