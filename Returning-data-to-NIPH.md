@@ -43,8 +43,8 @@ The Norwegian Institute of Public Health
 (NIPH)(https://www.fhi.no/en/) controls of several cohorts with
 available biological samples for research. These biological samples
 have been used in various research projects over the last decades, for
-instance in projects performing genetic sequencing, telomere length
-analyses, methylation analyses, and genotyping. In the written
+instance in projects performing genetic sequencing (currently only GWAS), telomere length
+analyses and methylation analyses. In the written
 agreements between NIPH and the research projects there has always
 been a clause stating that NIPH can obtain a copy of the analysis
 results. However, due to a legal limitation NIPH was not allowed to
