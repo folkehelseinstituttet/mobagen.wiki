@@ -39,19 +39,21 @@ the official NIPH page actually refers to this one.
 
 ## Some historical details
 The Norwegian Institute of Public Health
-(NIPH)(https://www.fhi.no/en/) manages one of the largest birth cohort
+[NIPH](https://www.fhi.no/en/) manages one of the largest birth cohort
 studies in the world: The Norwegian Mother, Father and Child Cohort
-Study [MoBa](https://www.fhi.no/en/studies/moba/). The biological
-material from MoBa has been used in various research projects over the
-last decades, for instance in projects performing genetic sequencing
-(currently only GWAS (snpArray)), telomere length analyses and
-methylation analyses. In the written agreements between NIPH and the
-research projects there has always been a clause stating that NIPH can
-obtain a copy of the analysis results. However, due to a legal
-limitation NIPH was not allowed to receive such data before a
-legislative change opened for this possibility in 2019. This has
-created a backlog of genetic data that is being returned and hence
-this page.
+Study, [MoBa](https://www.fhi.no/en/studies/moba/). 
+
+The biological material from MoBa has been used in various research
+projects over the last decades, for instance in projects performing
+genetic sequencing (currently only GWAS (snpArray)), telomere length
+analyses and methylation analyses. 
+
+In the written agreements between NIPH and the research projects there
+has always been a clause stating that NIPH can obtain a copy of the
+analysis results. However, due to a legal limitation NIPH was not
+allowed to receive such data before a legislative change opened for
+this possibility in 2019. This has created a backlog of genetic data
+that is being returned and hence this page.
 
 
 ## Definitions
