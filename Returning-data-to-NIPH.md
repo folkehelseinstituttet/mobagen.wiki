@@ -4,7 +4,6 @@
 - [Background](#background)
     - [Contacts and more information](#contacts-and-more-information)
     - [Some historical details](#some-historical-details)
-        - [Consequences](#consequences)
     - [Definitions](#definitions)
     - [Why we need the analysis results](#why-we-need-the-analysis-results)
     - [Will my data be available to everybody?](#will-my-data-be-available-to-everybody)
