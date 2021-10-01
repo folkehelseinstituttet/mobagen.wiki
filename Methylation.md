@@ -2,6 +2,9 @@
 **Table of Contents**
 
 - [Introduction](#introduction)
+- [About the QC](#about-the-qc)
+    - [Software](#software)
+    - [The merged set](#the-merged-set)
 - [Documentation valid for all data-sets](#documentation-valid-for-all-data-sets)
     - [raw-data](#raw-data)
         - [idat files](#idat-files)
@@ -15,6 +18,34 @@ This page is about methylation data found on p229methylation/data/durable/Datase
 As of September 2020 the data is neither complete nor in it's final
 form, the same disclaimers exists as for [MoBa Genetics
 1.5](MoBaGenetics1.5)
+
+# About the QC
+(QC of data is not yet performed, this section is a teaser of what is to come)
+
+## Software
+We hope to make source code code available on Github, so anyone with
+access to the [raw-data](#raw-data) can rerun/tweek the QC. We are
+most gratefull for any errors you might find that we can correct.
+
+The QC will probably be run on the [Individual
+datasets](#individual-datasets) independently of each others. Each set
+is defined as a chunk with no batch-effects in it, suitable for the QC-package.
+
+It is not yet decided what workflow-engine that will wrap the
+individual steps together. It could be simply a shell-script, or we
+will use [snakemake](https://snakemake.readthedocs.io/en/stable/)
+
+If participant in the MoBa cohort opt to withdraw, their idat-files
+will be deleted and the QC-rerun. This will be done in suitable intervals. 
+
+## The merged set
+This file contain a matrix of all the individuals vs
+[CpGs](https://en.wikipedia.org/wiki/CpG_site).
+
+In addition the raw-data (such as idat-files etc) will be available in
+separate directories. See [Documentation valid for all
+data-sets](#documentation-valid-for-all-data-sets) below.
+
 
 # Documentation valid for all data-sets
 Every data-set will be found on its own sub-directory under Datasets.
