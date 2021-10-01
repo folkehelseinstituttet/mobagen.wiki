@@ -90,7 +90,7 @@ well.
 ## met003 (not ready)
 * NIPH reference of the project: PDB1299/Biobankretrieval 716/717
 * Project lead: Robert Lyle
-* Processed by lab: Norwegian Radium Hospital
+* Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
 * Chip used: Illumina 450k
 * Date scanned: 2015
 * Number of samples: 384
@@ -98,11 +98,10 @@ well.
 ## met004 (not ready)
 * NIPH reference of the project: PDB1299/Biobankretrieval 943
 * Project lead: Robert Lyle
-* Processed by lab: Norwegian Radium Hospital
-* Chip used: EPIC
-* Date scanned: 384_samples.zip.old
+* Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
+* Chip used: Infinium MethylationEPIC 
+* Date scanned: April-May 2019
 * Number of samples: 261
-
 
 ## met005 (not ready)
 
