@@ -9,7 +9,9 @@
     - [raw-data](#raw-data)
         - [idat files](#idat-files)
 - [Individual datasets](#individual-datasets)
-    - [met005](#met005)
+    - [met003 (not ready)](#met003-not-ready)
+    - [met004 (not ready)](#met004-not-ready)
+    - [met005 (not ready)](#met005-not-ready)
 
 <!-- markdown-toc end -->
 
@@ -84,14 +86,32 @@ If we have them, manifest (often .bpm) files will be placed here as
 well.
 
 # Individual datasets
-## met005
+
+## met003 (not ready)
+* NIPH reference of the project: PDB1299/Biobankretrieval 716/717
+* Project lead: Robert Lyle
+* Processed by lab: Norwegian Radium Hospital
+* Chip used: Illumina 450k
+* Date scanned: 2015
+* Number of samples: 384
+
+## met004 (not ready)
+* NIPH reference of the project: PDB1299/Biobankretrieval 943
+* Project lead: Robert Lyle
+* Processed by lab: Norwegian Radium Hospital
+* Chip used: EPIC
+* Date scanned: 384_samples.zip.old
+* Number of samples: 261
+
+
+## met005 (not ready)
 
 * NIPH reference of the project: PDB2327/Biobankretrieval 1003
 * Project lead: Per Magnus
 * Processed by lab: Erasmus (Rotterdam)
 * Chip used: Illumina infinium  methylEPIC v1 manifest B5
 * Date scanned: 2020.06.24
-* Number of samples 1000
+* Number of samples: 1000
 
 
 
