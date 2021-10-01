@@ -20,7 +20,9 @@ form, the same disclaimers exists as for [MoBa Genetics
 1.5](MoBaGenetics1.5)
 
 # About the QC
-(QC of data is not yet performed, this section is a teaser of what is to come)
+(QC of data is not yet performed, this section is a teaser of what is
+to come. Don't trust anything here for now ... anything can change as
+while we are setting this up and checking legal issues).
 
 ## Software
 We hope to make source code code available on Github, so anyone with
@@ -49,7 +51,13 @@ data-sets](#documentation-valid-for-all-data-sets) below.
 
 # Documentation valid for all data-sets
 Every data-set will be found on its own sub-directory under Datasets.
-They are organized by batches named met_nnn_. On this very page, you will find further information about the batches. 
+They are organized by batches named met_nnn_. On this very page, you
+will find further information about the batches.
+
+This makes it possible for you to run your own QC, or reuse those make
+of others, such as [this one]
+(https://github.com/bhklab/illuminaEPICmethylation). NIPH/MoBa cannot
+not give you any support here of course.
 
 ## raw-data
 These data are almost as delivered by the lab that processed the
