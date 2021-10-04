@@ -13,8 +13,9 @@
     - [met002 (not ready)](#met002-not-ready)
     - [met003 (not ready)](#met003-not-ready)
     - [met004 (not ready)](#met004-not-ready)
-    - [met005 (not ready)](#met005-not-ready)
-    - [met006 (only idat files)](#met006-only-idat-files)
+    - [met005 (only idat files)](#met005-only-idat-files)
+    - [met006 (not ready)](#met006-not-ready)
+    - [met007 (not ready)](#met007-not-ready)
 
 <!-- markdown-toc end -->
 
