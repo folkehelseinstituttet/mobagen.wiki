@@ -127,7 +127,7 @@ well.
 * Processed by lab: IARC (Lyon, France)
 * Chip used: Illumina 450k
 * Date scanned: 
-* Number of samples: Betwwen 250 and 350
+* Number of samples: 265
 * Also referred to as MoBa-3
 
 
@@ -157,4 +157,15 @@ well.
 * Date scanned: 2020.06.24
 * Number of samples: 1000
 * (Was referred to as met005 for a short while - this comment will be removed)
+
+## met007 (not ready)
+* NIPH reference of the project: PDB2374/Biobankretrieval ???
+* Project lead: Per Magnus
+* Processed by lab: Erasmus (Rotterdam)
+* Chip used: 
+* Date scanned: 
+* Number of samples: 6046
+
+
+
 
