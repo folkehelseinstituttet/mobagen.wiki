@@ -14,7 +14,7 @@
     - [met003 (not ready)](#met003-not-ready)
     - [met004 (not ready)](#met004-not-ready)
     - [met005 (not ready)](#met005-not-ready)
-    - [met006 (not ready)](#met006-not-ready)
+    - [met006 (only idat files)](#met006-only-idat-files)
 
 <!-- markdown-toc end -->
 
@@ -148,7 +148,7 @@ well.
 * Date scanned: April-May 2019
 * Number of samples: 261
 
-## met006 (not ready)
+## met006 (only idat files)
 
 * NIPH reference of the project: PDB2327/Biobankretrieval 1003
 * Project lead: Per Magnus
@@ -157,6 +157,4 @@ well.
 * Date scanned: 2020.06.24
 * Number of samples: 1000
 * (Was referred to as met005 for a short while - this comment will be removed)
-
-
 
