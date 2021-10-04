@@ -130,25 +130,15 @@ well.
 * Number of samples: 265
 * Also referred to as MoBa-3
 
-
 ## met004 (not ready)
-* NIPH reference of the project: PDB1299/Biobankretrieval 716/717
-* Project lead: Robert Lyle
-* Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
-* Chip used: Illumina 450k
-* Date scanned: 2015
-* Number of samples: 384
-* Also referred to as MoBa-4 
+* NIPH reference of the project: PDB2374/Biobankretrieval ???
+* Project lead: Siri Håberg
+* Processed by lab: Erasmus (Rotterdam)
+* Chip used: 
+* Date scanned: 
+* Number of samples: 6046
 
-## met005 (not ready)
-* NIPH reference of the project: PDB1299/Biobankretrieval 943
-* Project lead: Robert Lyle
-* Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
-* Chip used: Infinium MethylationEPIC 
-* Date scanned: April-May 2019
-* Number of samples: 261
-
-## met006 (only idat files)
+## met005 (only idat files)
 
 * NIPH reference of the project: PDB2327/Biobankretrieval 1003
 * Project lead: Per Magnus
@@ -158,13 +148,24 @@ well.
 * Number of samples: 1000
 * (Was referred to as met005 for a short while - this comment will be removed)
 
+## met006 (not ready)
+* NIPH reference of the project: PDB1299/Biobankretrieval 716/717
+* Project lead: Robert Lyle
+* Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
+* Chip used: Illumina 450k
+* Date scanned: 2015
+* Number of samples: 384
+* Also referred to as MoBa-4 
+
 ## met007 (not ready)
-* NIPH reference of the project: PDB2374/Biobankretrieval ???
-* Project lead: Per Magnus
-* Processed by lab: Erasmus (Rotterdam)
-* Chip used: 
-* Date scanned: 
-* Number of samples: 6046
+* NIPH reference of the project: PDB1299/Biobankretrieval 943
+* Project lead: Robert Lyle
+* Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
+* Chip used: Infinium MethylationEPIC 
+* Date scanned: April-May 2019
+* Number of samples: 261
+
+
 
 
 
