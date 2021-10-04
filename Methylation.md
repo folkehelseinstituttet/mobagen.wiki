@@ -2,24 +2,41 @@
 **Table of Contents**
 
 - [Introduction](#introduction)
+    - [Naming conventions and historical comments](#naming-conventions-and-historical-comments)
 - [About the QC](#about-the-qc)
     - [Software](#software)
-    - [The merged set](#the-merged-set)
 - [Documentation valid for all data-sets](#documentation-valid-for-all-data-sets)
     - [raw-data](#raw-data)
         - [idat files](#idat-files)
 - [Individual datasets](#individual-datasets)
+    - [met001 (not ready)](#met001-not-ready)
+    - [met002 (not ready)](#met002-not-ready)
     - [met003 (not ready)](#met003-not-ready)
     - [met004 (not ready)](#met004-not-ready)
     - [met005 (not ready)](#met005-not-ready)
+    - [met006 (not ready)](#met006-not-ready)
 
 <!-- markdown-toc end -->
 
 # Introduction
 This page is about methylation data found on p229methylation/data/durable/Datasets on TSD.
 As of September 2020 the data is neither complete nor in it's final
-form, the same disclaimers exists as for [MoBa Genetics
+form, the same disclaimers exists as for the corresponding GWAS data in [MoBa Genetics
 1.5](MoBaGenetics1.5)
+
+## Naming conventions and historical comments
+
+Various
+[PACE](https://www.niehs.nih.gov/research/atniehs/labs/epi/pi/genetics/pace/projects/index.cfm)
+publications/projects have historically denoted methylation sets from
+MoBa by MoBa-1, MoBa-2 etc. This may later create confusions with
+other non-methylation such as GWAS, so we introduce met001, met002 as naming
+convention for methylation data. In the same line of thoughts, GWAS
+(snpArray) data will be called snp001, snp002.
+
+To keep the naming confusion to a minimum, met001 will correspond to
+MoBa-1 and so on.
+
 
 # About the QC
 (QC of data is not yet performed, this section is a teaser of what is
@@ -40,21 +57,18 @@ individual steps together. It could be simply a shell-script, or we
 will use [snakemake](https://snakemake.readthedocs.io/en/stable/)
 
 If participant in the MoBa cohort opt to withdraw, their idat-files
-will be deleted and the QC-rerun. This will be done in suitable intervals. 
-
-## The merged set
-This file contain a matrix of all the individuals vs
-[CpGs](https://en.wikipedia.org/wiki/CpG_site).
-
-In addition the raw-data (such as idat-files etc) will be available in
-separate directories. See [Documentation valid for all
-data-sets](#documentation-valid-for-all-data-sets) below.
+will be deleted and the QC-rerun. This will be done in suitable
+intervals.
 
 
 # Documentation valid for all data-sets
 Every data-set will be found on its own sub-directory under Datasets.
-They are organized by batches named met_nnn_. On this very page, you
+They are organized by batches named Met*nnn*. On this very page, you
 will find further information about the batches.
+
+A file (name not decided nor placement) will  contain a matrix of all the individuals vs
+[CpGs](https://en.wikipedia.org/wiki/CpG_site).
+
 
 This makes it possible for you to run your own QC, or reuse those make
 of others, such as [this one]
@@ -65,7 +79,6 @@ not give you any support here of course.
 These data are almost as delivered by the lab that processed the
 underlying biological material. We might have done some minor renaming
 in order to protect/standardize IDs. 
-
 
 ### idat files
 Contains idat files (directory structure can vary) as well as a
@@ -87,15 +100,47 @@ well.
 
 # Individual datasets
 
+## met001 (not ready)
+* NIPH reference of the project: PDB594/Biobankretrieval ???
+* Project lead: Wenche Nystad
+* Selection criteria: Asthma?
+* Processed by lab:
+* Chip used: 
+* Date scanned: 
+* Number of samples: 
+* Also referred to as MoBa-1
+
+## met002 (not ready)
+* NIPH reference of the project: PDB594/Biobankretrieval ???
+* Project lead: Wenche Nystad
+* Selection criteria: Asthma?
+* Processed by lab:
+* Chip used: 
+* Date scanned: 
+* Number of samples: 
+* Also referred to as MoBa-2
+
 ## met003 (not ready)
+* NIPH reference of the project: PDB1152/Biobankretrieval ???
+* Project lead: Monica Munthe-Kaas
+* Selection criteria: Cancer
+* Processed by lab: IARC (Lyon, France)
+* Chip used: Illumina 450k
+* Date scanned: 
+* Number of samples: Betwwen 250 and 350
+* Also referred to as MoBa-3
+
+
+## met004 (not ready)
 * NIPH reference of the project: PDB1299/Biobankretrieval 716/717
 * Project lead: Robert Lyle
 * Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
 * Chip used: Illumina 450k
 * Date scanned: 2015
 * Number of samples: 384
+* Also referred to as MoBa-4 
 
-## met004 (not ready)
+## met005 (not ready)
 * NIPH reference of the project: PDB1299/Biobankretrieval 943
 * Project lead: Robert Lyle
 * Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
@@ -103,7 +148,7 @@ well.
 * Date scanned: April-May 2019
 * Number of samples: 261
 
-## met005 (not ready)
+## met006 (not ready)
 
 * NIPH reference of the project: PDB2327/Biobankretrieval 1003
 * Project lead: Per Magnus
@@ -111,6 +156,7 @@ well.
 * Chip used: Illumina infinium  methylEPIC v1 manifest B5
 * Date scanned: 2020.06.24
 * Number of samples: 1000
+* (Was referred to as met005 for a short while - this comment will be removed)
 
 
 
