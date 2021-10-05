@@ -2,6 +2,7 @@
 **Table of Contents**
 
 - [Introduction](#introduction)
+    - [Changelog](#changelog)
     - [Naming conventions and historical comments](#naming-conventions-and-historical-comments)
 - [About the QC](#about-the-qc)
     - [Software](#software)
@@ -25,13 +26,25 @@ As of September 2020 the data is neither complete nor in it's final
 form, the same disclaimers exists as for the corresponding GWAS data in [MoBa Genetics
 1.5](MoBaGenetics1.5)
 
+We currently (October 2021) work on publishing raw data for the sets
+described below, and hope to have published QC versions of these sets within the year.
+
+Data will be available on 
+TSD infrastructure and contracts forces us to wait. Furthermore, our
+main effort has been put in GWAS data. We expect at least Methylation
+raw data to be published before end of 2021, check out the
+[methylation page](Methylation) for more info.
+
+## Changelog
+We are maintaining a [changelog for methylation data](ChangelogMethylation)
+
 ## Naming conventions and historical comments
 
 Various
 [PACE](https://www.niehs.nih.gov/research/atniehs/labs/epi/pi/genetics/pace/projects/index.cfm)
 publications/projects have historically denoted methylation sets from
 MoBa by MoBa-1, MoBa-2 etc. This may later create confusions with
-other non-methylation such as GWAS, so we introduce met001, met002 as naming
+other non-methylation such as GWAS, so we have introduced met001, met002 as naming
 convention for methylation data. In the same line of thoughts, GWAS
 (snpArray) data will be called snp001, snp002.
 
