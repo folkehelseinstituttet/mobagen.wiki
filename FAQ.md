@@ -28,14 +28,14 @@ You will find details on the [NIPH site](https://www.fhi.no/en/studies/moba/for-
 
 ## How to obtain access
 If your project does not yet have access please review the information
-and apply as described at the NIPH MoBa Genetics website:
-[https://www.fhi.no/en/op/data-access-from-health-registries-health-studies-and-biobanks/data-from-moba/genetic-data-from-the-norwegian-mother-and-child-cohort-study-mobagenetics/](https://www.fhi.no/en/op/data-access-from-health-registries-health-studies-and-biobanks/data-from-moba/genetic-data-from-the-norwegian-mother-and-child-cohort-study-mobagenetics/)
+and apply as described at the [NIPH MoBa
+website](https://www.fhi.no/en/op/data-access-from-health-registries-health-studies-and-biobanks/data-from-moba/genetic-data-from-the-norwegian-mother-and-child-cohort-study-mobagenetics/)
 
 The datasets will be, if you get access, available on
 [TSD](https://www.uio.no/english/services/it/research/sensitive-data/)
-in the shared folder between project p229 and the respective
-subprojects. If you have access to the shared folder the data should
-be available to you.
+in shared folders between your project and p229mobagenetics (GWAS
+data)/[229methylation](Methylation). If you have access to the shared folder the data
+should be available to you.
 
 ## How to acknowledge the use of the data
 The Norwegian Mother, Father and Child Cohort Study is today one of
@@ -56,8 +56,8 @@ See https://www.fhi.no/en/studies/moba/ . For projects that already
 have - or are applying for data see (in norwegian)
 https://www.fhi.no/studier/moba/forskere/moba-prosjekter/ .
 ## TSD
-See https://www.uio.no/english/services/it/research/sensitive-data/,
-it is, for now, the only platform that will let you access the data.
+See https://www.uio.no/english/services/it/research/sensitive-data/.
+It is, for now, the only platform that will let you access the data.
 
 # What data are you interested in
 ## GWAS data
@@ -70,18 +70,15 @@ These are not yet part of MoBa Genetics - (actually the name MoBa
 Genetics will be reserved for GWAS data).
 
 We have slowly started the way towards publishing these - currently no one has access yet.
-See more on [Methylation](Methylation)
+See more on [Methylation](Methylation). 
+
+Since there are few methylation data available, there is currently no
+extra charge for using methylation data if you already have access to GWAS (snpArray) data.
 
 
 ## Telomere 
 These are not yet part of MoBa Genetics - (actually the name MoBa
 Genetics will be reserved for GWAS data).
-
-We work on publishing these (raw) data as well, but the current
-TSD infrastructure and contracts forces us to wait. Furthermore, our
-main effort has been put in GWAS data. We expect at least Methylation
-raw data to be published before end of 2021, check out the
-[methylation page](Methylation) for more info.
 
 
 # Individuals and Samples
