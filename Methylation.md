@@ -147,7 +147,7 @@ well.
 ## met004 (not ready)
 * NIPH reference of the project: PDB2374/Biobankretrieval ???
 * Project lead: Siri Håberg
-* Processed by lab: Erasmus (Rotterdam)
+* Processed by lab: (Bohn?)
 * Chip used: 
 * Date scanned: 
 * Number of samples: 6046
