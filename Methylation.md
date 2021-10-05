@@ -92,11 +92,13 @@ not give you any support here of course.
 ## raw-data
 These data are almost as delivered by the lab that processed the
 underlying biological material. We might have done some minor renaming
-in order to protect/standardize IDs. 
+in order to protect/standardize IDs. as well as flatten out the
+directory structure.  We will also remove participants who has
+withdrawn from the cohort.
 
 ### idat files
-Contains idat files (directory structure can vary) as well as a
-samplesheet, typically called sampleSheet\_met_nnn_.csv. 
+Red/Green files are found under the idats directory. So is the
+corresponding samplesheet, typically called sampleSheet\_met*nnn*.csv.
 
 We are aiming to have sample-files that contain the same information
 as found on the [Illumina sample sheet
