@@ -118,11 +118,11 @@ well.
 # Individual datasets
 
 ## met001 (not ready)
-* NIPH reference of the project: PDB594/Biobankretrieval ???
+* NIPH reference of the project: PDB594/Biobankretrieval 414
 * Project lead: Wenche Nystad
 * Selection criteria: Asthma?
 * Processed by lab:
-* Chip used: 
+* Chip used: Illumina Infinium 450k
 * Date scanned: 
 * Number of samples: 
 * Also referred to as MoBa-1
@@ -132,7 +132,7 @@ well.
 * Project lead: Wenche Nystad
 * Selection criteria: Asthma?
 * Processed by lab:
-* Chip used: 
+* Chip used: Illumina Infinium 450k
 * Date scanned: 
 * Number of samples: 
 * Also referred to as MoBa-2
@@ -171,7 +171,7 @@ well.
   the risk of neurodevelopmental disorders (ADHD) in childhood
 * Project lead: Robert Lyle
 * Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
-* Chip used: Illumina 450k
+* Chip used: Illumina Infinium 450k
 * Date scanned: 2015
 * Number of samples: 384
 * Selection criteria: 
@@ -182,7 +182,7 @@ well.
   the risk of neurodevelopmental disorders (ADHD) in childhood
 * Project lead: Robert Lyle
 * Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
-* Chip used: Infinium MethylationEPIC 850K
+* Chip used: Illumina Infinium MethylationEPIC 850K
 * Date scanned: April-May 2019
 * Number of samples: 261
 * Selection criteria: 
