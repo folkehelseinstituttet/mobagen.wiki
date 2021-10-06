@@ -6,6 +6,8 @@ This page contains a history and to a certain degree a road map on
 
 - [Status](#status)
 - [Changelog](#changelog)
+    - [October 2021](#october-2021)
+        - [met006 and 007](#met006-and-007)
 - [What to expect](#what-to-expect)
     - [Raw data sets](#raw-data-sets)
     - [QC](#qc)
@@ -16,11 +18,17 @@ This page contains a history and to a certain degree a road map on
 On TSD p229/methylation only contains raw data-set, and for few of the
 6 sets of MoBa data that have been metylated.
 # Changelog
+## October 2021
+### met006 and 007
+idat-files for these sets have been published. See
+[Methylation](Methylation#individual-datasets) for details.
 
 # What to expect
 
 ## Raw data sets
-We hope to publish [these](Methylation#individual-datasets) during Octorber 2020.
+We hope to publish [these](Methylation#individual-datasets) during October 2020.
+
+met005 is going to have its directory-structure changed. 
 
 ## QC
 Every raw data set will have a QC'ed version of it, see [QC](Metylation#About-the-QC)

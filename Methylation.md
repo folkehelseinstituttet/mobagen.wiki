@@ -165,22 +165,27 @@ well.
 * Number of samples: 1000
 
 
-## met006 (not ready)
+## met006 (only idat files)
 * NIPH reference of the project: PDB1299/Biobankretrieval 716/717
+* Project title: Epigenetic effects of parcetamol during pregnancy and
+  the risk of neurodevelopmental disorders (ADHD) in childhood
 * Project lead: Robert Lyle
 * Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
 * Chip used: Illumina 450k
 * Date scanned: 2015
 * Number of samples: 384
-* Also referred to as MoBa-4 
+* Selection criteria: 
 
-## met007 (not ready)
+## met007 (only idat files)
 * NIPH reference of the project: PDB1299/Biobankretrieval 943
+* Project title: Epigenetic effects of parcetamol during pregnancy and
+  the risk of neurodevelopmental disorders (ADHD) in childhood
 * Project lead: Robert Lyle
 * Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
-* Chip used: Infinium MethylationEPIC 
+* Chip used: Infinium MethylationEPIC 850K
 * Date scanned: April-May 2019
 * Number of samples: 261
+* Selection criteria: 
 
 ## met008 (not received)
 
