@@ -66,14 +66,16 @@ As of March 2021, only snpArray/GWAS data are published, see [Version
 1.5](MoBaGenetics1.5). You might want to check out the entry on [sharing of QC](#can-i-share-dataresults-such-as-qc-with-other-projects) below. 
 
 ## Methylation data
-These are not yet part of MoBa Genetics - (actually the name MoBa
-Genetics will be reserved for GWAS data).
+These are not part of MoBa Genetics - the  name MoBa
+Genetics is reserved for GWAS data).
 
-We have slowly started the way towards publishing these - currently no one has access yet.
-See more on [Methylation](Methylation). 
+We have slowly started the way towards publishing these - as of
+October 2021 only a subset of our data are published, and for now only
+raw idat files.  See more on [Methylation](Methylation).
 
-Since there are few methylation data available, there is currently no
-extra charge for using methylation data if you already have access to GWAS (snpArray) data.
+Since there are so few methylation data available, there is currently no
+extra charge for using methylation data if you already have access to
+GWAS (snpArray) data.
 
 
 ## Telomere 
