@@ -162,7 +162,7 @@ well.
 * Chip used: Illumina infinium  methylEPIC v1 manifest B5
 * Date scanned: 2020.06.24
 * Number of samples: 1000
-* (Was referred to as met005 for a short while - this comment will be removed)
+
 
 ## met006 (not ready)
 * NIPH reference of the project: PDB1299/Biobankretrieval 716/717
@@ -180,6 +180,16 @@ well.
 * Chip used: Infinium MethylationEPIC 
 * Date scanned: April-May 2019
 * Number of samples: 261
+
+## met008 (not received)
+
+* NIPH reference of the project: PDB2327/Biobankretrieval ???
+* Project lead: Per Magnus
+* Processed by lab: Erasmus (Rotterdam)
+* Chip used: Illumina infinium  methylEPIC v1 manifest B5 (???)
+* Date scanned: 2021.??.??
+* Number of samples: 3900?
+
 
 
 
