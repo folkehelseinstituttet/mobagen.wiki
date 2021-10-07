@@ -7,7 +7,8 @@ This page contains a history and to a certain degree a road map on
 - [Status](#status)
 - [Changelog](#changelog)
     - [October 2021](#october-2021)
-        - [met006 and 007](#met006-and-007)
+        - [met001](#met001)
+        - [met006 and met007](#met006-and-met007)
 - [What to expect](#what-to-expect)
     - [Raw data sets](#raw-data-sets)
     - [QC](#qc)
@@ -20,7 +21,7 @@ On TSD p229/methylation only contains raw data-set, and for few of the
 # Changelog
 ## October 2021
 ### met001
-2021.10.08
+2021.10.08 Raw data/idats for [met001](Methylation#met001) is now published.
 ### met006 and met007
 2021.10.06 idat-files for these sets have been published. See
 [Methylation](Methylation#individual-datasets) for details. met006 might be corrupted.
