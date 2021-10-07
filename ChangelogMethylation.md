@@ -19,9 +19,11 @@ On TSD p229/methylation only contains raw data-set, and for few of the
 6 sets of MoBa data that have been metylated.
 # Changelog
 ## October 2021
+### met001
+2021.10.08
 ### met006 and met007
-idat-files for these sets have been published. See
-[Methylation](Methylation#individual-datasets) for details.
+2021.10.06 idat-files for these sets have been published. See
+[Methylation](Methylation#individual-datasets) for details. met006 might be corrupted.
 
 # What to expect
 

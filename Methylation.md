@@ -10,13 +10,13 @@
     - [raw-data](#raw-data)
         - [idat files](#idat-files)
 - [Individual datasets](#individual-datasets)
-    - [met001 (not ready)](#met001-not-ready)
+    - [met001](#met001)
     - [met002 (not ready)](#met002-not-ready)
     - [met003 (not ready)](#met003-not-ready)
     - [met004 (not ready)](#met004-not-ready)
     - [met005 (only idat files)](#met005-only-idat-files)
-    - [met006 (not ready)](#met006-not-ready)
-    - [met007 (not ready)](#met007-not-ready)
+    - [met006 (only idat files)](#met006-only-idat-files)
+    - [met007 (only idat files)](#met007-only-idat-files)
     - [met008 (not received)](#met008-not-received)
 
 <!-- markdown-toc end -->
@@ -117,25 +117,29 @@ well.
 
 # Individual datasets
 
-## met001 (not ready)
+## met001
 * NIPH reference of the project: PDB594/Biobankretrieval 414
 * Project lead: Wenche Nystad
-* Selection criteria: Asthma?
+* Selection criteria: Asthma
 * Processed by lab:
 * Chip used: Illumina Infinium 450k
-* Date scanned: 
-* Number of samples: 
-* Also referred to as MoBa-1
+* Date scanned: 2011?
+* Number of samples: 1204 (including controls and failed/low
+  concentration)
+* Also referred in literature/other places as MoBa-1
+
+The set contains control-samples as well as samples with errors. The
+the samplesheet for details (under the comment section)
 
 ## met002 (not ready)
-* NIPH reference of the project: PDB594/Biobankretrieval ???
+* NIPH reference of the project: PDB594/Biobankretrieval 574
 * Project lead: Wenche Nystad
 * Selection criteria: Asthma?
 * Processed by lab:
 * Chip used: Illumina Infinium 450k
-* Date scanned: 
+* Date scanned: 2013.1.14 - 24.2.2013
 * Number of samples: 
-* Also referred to as MoBa-2
+* Also referred in literature/other places as MoBa-2
 
 ## met003 (not ready)
 * NIPH reference of the project: PDB1152/Biobankretrieval ???
@@ -166,6 +170,11 @@ well.
 
 
 ## met006 (only idat files)
+
+**WARNING**: We will investigate these idat-files as they might be
+corrupt (they compress to 'well'). You have been warned - let us know
+if you check them and find obvious errors.
+
 * NIPH reference of the project: PDB1299/Biobankretrieval 716/717
 * Project title: Epigenetic effects of parcetamol during pregnancy and
   the risk of neurodevelopmental disorders (ADHD) in childhood
