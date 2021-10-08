@@ -11,7 +11,7 @@
         - [idat files](#idat-files)
 - [Individual datasets](#individual-datasets)
     - [met001 (only idat files)](#met001-only-idat-files)
-    - [met002 (not ready)](#met002-not-ready)
+    - [met002 (only idat files)](#met002-only-idat-files)
     - [met003 (not ready)](#met003-not-ready)
     - [met004 (not ready)](#met004-not-ready)
     - [met005 (only idat files)](#met005-only-idat-files)
