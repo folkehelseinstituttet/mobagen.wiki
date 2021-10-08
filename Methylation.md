@@ -139,7 +139,7 @@ the samplesheet for details (under the comment section).
 We might clean up the set later.
 
 ## met002 (only idat files)
-* NIPH reference of the project: PDB594/Biobankretrieval 574
+* NIPH reference of the project: PDB1423/Biobankretrieval 574
 * Project lead: Wenche Nystad
 * Selection criteria: Asthma?
 * Processed by lab:
