@@ -33,8 +33,13 @@ described below, and hope to have published QC versions of these sets within the
 Data will be available on 
 TSD infrastructure and contracts forces us to wait. Furthermore, our
 main effort has been put in GWAS data. We expect at least Methylation
-raw data to be published before end of 2021, check out the
-[methylation page](Methylation) for more info.
+raw data to be published before end of 2021.
+
+## DISCLAIMERS
+We have not completely decided what the final 'product' is - this
+includes details about duplicate samples and how they will be
+handled. It has no practical implications for now - but be warned as
+an idat-file can disappear or a samplesheet might change a little ...
 
 ## Changelog
 We are maintaining a [changelog for methylation data](ChangelogMethylation)
