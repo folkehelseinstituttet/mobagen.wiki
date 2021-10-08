@@ -16,12 +16,13 @@ This page contains a history and to a certain degree a road map on
 <!-- markdown-toc end -->
 
 # Status
-On TSD p229/methylation only contains raw data-set, and for few of the
-6 sets of MoBa data that have been metylated.
+TSD p229methylation only contains raw data-set, and only for some of the sets.
 # Changelog
 ## October 2021
+### met002
+2021.10.08 Raw data/idats for [met002](Methylation#met002-only-idat-files) are published.
 ### met001
-2021.10.08 Raw data/idats for [met001](Methylation#met001) is now published.
+2021.10.07 Raw data/idats for [met001](Methylation#met001-only-idat-files) are published.
 ### met006 and met007
 2021.10.06 idat-files for these sets have been published. See
 [Methylation](Methylation#individual-datasets) for details. met006 might be corrupted.
