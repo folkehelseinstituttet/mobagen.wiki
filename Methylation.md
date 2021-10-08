@@ -2,6 +2,7 @@
 **Table of Contents**
 
 - [Introduction](#introduction)
+    - [DISCLAIMERS](#disclaimers)
     - [Changelog](#changelog)
     - [Naming conventions and historical comments](#naming-conventions-and-historical-comments)
 - [About the QC](#about-the-qc)
