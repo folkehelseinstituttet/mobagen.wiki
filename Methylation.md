@@ -10,7 +10,7 @@
     - [raw-data](#raw-data)
         - [idat files](#idat-files)
 - [Individual datasets](#individual-datasets)
-    - [met001](#met001)
+    - [met001 (only idat files)](#met001-only-idat-files)
     - [met002 (not ready)](#met002-not-ready)
     - [met003 (not ready)](#met003-not-ready)
     - [met004 (not ready)](#met004-not-ready)
@@ -117,7 +117,7 @@ well.
 
 # Individual datasets
 
-## met001
+## met001 (only idat files)
 * NIPH reference of the project: PDB594/Biobankretrieval 414
 * Project lead: Wenche Nystad
 * Selection criteria: Asthma
@@ -129,17 +129,23 @@ well.
 * Also referred in literature/other places as MoBa-1
 
 The set contains control-samples as well as samples with errors. The
-the samplesheet for details (under the comment section)
+the samplesheet for details (under the comment section). 
+We might clean up the set later.
 
-## met002 (not ready)
+## met002 (only idat files)
 * NIPH reference of the project: PDB594/Biobankretrieval 574
 * Project lead: Wenche Nystad
 * Selection criteria: Asthma?
 * Processed by lab:
 * Chip used: Illumina Infinium 450k
 * Date scanned: 2013.1.14 - 24.2.2013
-* Number of samples: 
+* Number of samples: 864 (including controls, failed/low 
+  concentration and probably duplicates)
 * Also referred in literature/other places as MoBa-2
+
+The samplesheet contains (for now) a column called Best_run. This
+might be the result of a previous QC effort. 
+We might clean up the set later.
 
 ## met003 (not ready)
 * NIPH reference of the project: PDB1152/Biobankretrieval ???
