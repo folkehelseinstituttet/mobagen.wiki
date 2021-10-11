@@ -7,6 +7,8 @@ This page contains a history and to a certain degree a road map on
 - [Status](#status)
 - [Changelog](#changelog)
     - [October 2021](#october-2021)
+        - [met003](#met003)
+        - [met002](#met002)
         - [met001](#met001)
         - [met006 and met007](#met006-and-met007)
 - [What to expect](#what-to-expect)
@@ -19,6 +21,8 @@ This page contains a history and to a certain degree a road map on
 TSD p229methylation only contains raw data-set, and only for some of the sets.
 # Changelog
 ## October 2021
+### met003
+2021.10.11 Raw data/idats for [met003](Methylation#met003-only-idat-files) are published.
 ### met002
 2021.10.08 Raw data/idats for [met002](Methylation#met002-only-idat-files) are published.
 ### met001

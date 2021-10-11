@@ -13,7 +13,7 @@
 - [Individual datasets](#individual-datasets)
     - [met001 (only idat files)](#met001-only-idat-files)
     - [met002 (only idat files)](#met002-only-idat-files)
-    - [met003 (not ready)](#met003-not-ready)
+    - [met003 (only idat files)](#met003-only-idat-files)
     - [met004 (not ready)](#met004-not-ready)
     - [met005 (only idat files)](#met005-only-idat-files)
     - [met006 (only idat files)](#met006-only-idat-files)
@@ -153,15 +153,20 @@ The samplesheet contains (for now) a column called Best_run. This
 might be the result of a previous QC effort. 
 We might clean up the set later.
 
-## met003 (not ready)
+## met003 (only idat files)
 * NIPH reference of the project: PDB1152/Biobankretrieval ???
 * Project lead: Monica Munthe-Kaas
 * Selection criteria: Cancer
 * Processed by lab: IARC (Lyon, France)
 * Chip used: Illumina 450k
 * Date scanned: 
-* Number of samples: 265
+* Number of samples: 264
 * Also referred to as MoBa-3
+
+Note the we currently do not have sample_plate/well info in the
+samplesheet. However a plate variable call MoBa1, MoBa2 and MoBa3
+indicates that there were 3 runs. These name are not to be confused by
+the earlier naming of the sets themselves.
 
 ## met004 (not ready)
 * NIPH reference of the project: PDB2374/Biobankretrieval ???
