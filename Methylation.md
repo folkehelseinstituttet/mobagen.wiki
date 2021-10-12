@@ -168,12 +168,12 @@ samplesheet. However a plate variable call MoBa1, MoBa2 and MoBa3
 indicates that there were 3 runs. These name are not to be confused by
 the earlier naming of the sets themselves.
 
-## met004 (not ready)
-* NIPH reference of the project: PDB2374/Biobankretrieval ???
+## met004 (only idat files)
+* NIPH reference of the project: PDB2374/Biobankretrieval 972
 * Project lead: Siri Håberg
 * Processed by lab: Life and Brain Laboratory, Bonn, Germany
-* Chip used: 
-* Date scanned: 
+* Chip used: Illumina infinium  MethylationEPIC V1 manifest B3
+* Date scanned: 3.6.2019 - 4.7.2019
 * Number of samples: 6046
 
 ## met005 (only idat files)
@@ -184,7 +184,6 @@ the earlier naming of the sets themselves.
 * Chip used: Illumina infinium  methylEPIC v1 manifest B5
 * Date scanned: 2020.06.24
 * Number of samples: 1000
-
 
 ## met006 (only idat files)
 
