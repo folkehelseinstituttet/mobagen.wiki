@@ -138,6 +138,8 @@ The set contains control-samples as well as samples with errors. The
 the samplesheet for details (under the comment section). 
 We might clean up the set later.
 
+Sample info: Singleton childs only, umbilical cord blood
+
 ## met002 (only idat files)
 * NIPH reference of the project: PDB1423/Biobankretrieval 574
 * Project lead: Wenche Nystad
@@ -152,6 +154,8 @@ We might clean up the set later.
 The samplesheet contains (for now) a column called Best_run. This
 might be the result of a previous QC effort. 
 We might clean up the set later.
+
+Sample info: Singleton childs only, umbilical cord blood
 
 ## met003 (only idat files)
 * NIPH reference of the project: PDB1152/Biobankretrieval ???
@@ -168,6 +172,8 @@ samplesheet. However a plate variable call MoBa1, MoBa2 and MoBa3
 indicates that there were 3 runs. These name are not to be confused by
 the earlier naming of the sets themselves.
 
+Sample info: Childs only, umbilical cord blood
+
 ## met004 (only idat files)
 * NIPH reference of the project: PDB2374/Biobankretrieval 972
 * Project lead: Siri Håberg
@@ -175,6 +181,8 @@ the earlier naming of the sets themselves.
 * Chip used: Illumina infinium  MethylationEPIC V1 manifest B3
 * Date scanned: 2019.6.3 - 2019.7.4
 * Number of samples: 6046
+
+Sample info: Triads with (k1/k2) blood for parents, umbilical cord blood for childs
 
 ## met005 (only idat files)
 
@@ -184,6 +192,8 @@ the earlier naming of the sets themselves.
 * Chip used: Illumina infinium methylEPIC v1 manifest B5
 * Date scanned: 2020.06.24
 * Number of samples: 1000
+
+Consists only of mothers
 
 ## met006 (only idat files)
 
@@ -201,6 +211,8 @@ if you check them and find obvious errors.
 * Number of samples: 384
 * Selection criteria: 
 
+Sample info: Childs only, umbilical cord blood
+
 ## met007 (only idat files)
 * NIPH reference of the project: PDB1299/Biobankretrieval 943
 * Project title: Epigenetic effects of parcetamol during pregnancy and
@@ -212,6 +224,8 @@ if you check them and find obvious errors.
 * Number of samples: 261
 * Selection criteria: 
 
+Sample info: Childs only, umbilical cord blood
+
 ## met008 (not received)
 
 * NIPH reference of the project: PDB2327/Biobankretrieval ???
@@ -221,7 +235,7 @@ if you check them and find obvious errors.
 * Date scanned: 2021.??.??
 * Number of samples: 3900?
 
-
+Sample Info: Same as/see met004
 
 
 
