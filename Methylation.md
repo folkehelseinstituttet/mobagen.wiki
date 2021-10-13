@@ -173,15 +173,15 @@ the earlier naming of the sets themselves.
 * Project lead: Siri Håberg
 * Processed by lab: Life and Brain Laboratory, Bonn, Germany
 * Chip used: Illumina infinium  MethylationEPIC V1 manifest B3
-* Date scanned: 3.6.2019 - 4.7.2019
+* Date scanned: 2019.6.3 - 2019.7.4
 * Number of samples: 6046
 
 ## met005 (only idat files)
 
 * NIPH reference of the project: PDB2327/Biobankretrieval 1003
 * Project lead: Per Magnus
-* Processed by lab: Erasmus (Rotterdam)
-* Chip used: Illumina infinium  methylEPIC v1 manifest B5
+* Processed by lab: Erasmus (Rotterdam, the Netherlands)
+* Chip used: Illumina infinium methylEPIC v1 manifest B5
 * Date scanned: 2020.06.24
 * Number of samples: 1000
 
