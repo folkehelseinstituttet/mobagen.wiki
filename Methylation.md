@@ -229,7 +229,7 @@ Sample info: Childs only, umbilical cord blood
 ## met008 (soon to be released)
 
 * NIPH reference of the project: PDB315/Biobankretrieval 1994
-* Project lead: Per Magnus
+* Project lead: Pål Njølstad
 * Processed by lab: Erasmus (Rotterdam)
 * Chip used: Illumina infinium  methylEPIC v1 manifest B5 (???)
 * Date scanned: 2021.07.13
