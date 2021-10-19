@@ -14,11 +14,11 @@
     - [met001 (only idat files)](#met001-only-idat-files)
     - [met002 (only idat files)](#met002-only-idat-files)
     - [met003 (only idat files)](#met003-only-idat-files)
-    - [met004 (not ready)](#met004-not-ready)
+    - [met004 (only idat files)](#met004-only-idat-files)
     - [met005 (only idat files)](#met005-only-idat-files)
     - [met006 (only idat files)](#met006-only-idat-files)
     - [met007 (only idat files)](#met007-only-idat-files)
-    - [met008 (not received)](#met008-not-received)
+    - [met008 (only idat files)](#met008-only-idat-files)
 
 <!-- markdown-toc end -->
 
@@ -226,8 +226,7 @@ Sample info: Childs only, umbilical cord blood
 
 Sample info: Childs only, umbilical cord blood
 
-## met008 (soon to be released)
-
+## met008 (only idat files)
 * NIPH reference of the project: PDB315/Biobankretrieval 1994
 * Project lead: Pål Njølstad
 * Processed by lab: Erasmus (Rotterdam)
