@@ -235,8 +235,3 @@ Sample info: Childs only, umbilical cord blood
 * Number of samples: 3741 (?) to be checked
 
 Sample Info: Same as/see met004
-
-
-
-
-

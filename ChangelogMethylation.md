@@ -7,6 +7,7 @@ This page contains a history and to a certain degree a road map on
 - [Status](#status)
 - [Changelog](#changelog)
     - [October 2021](#october-2021)
+        - [met008](#met008)
         - [met004 and met005](#met004-and-met005)
         - [met003](#met003)
         - [met002](#met002)
@@ -22,6 +23,9 @@ This page contains a history and to a certain degree a road map on
 TSD p229methylation only contains raw data-set, and only for some of the sets.
 # Changelog
 ## October 2021
+### met008
+2021.10.19 2021.10.13 Raw data/idats for [met005](Methylation#met005-only-idat-files) are published.
+
 ### met004 and met005
 2021.10.13 Raw data/idats for [met004](Methylation#met004-only-idat-files) are published. 
 
@@ -31,8 +35,6 @@ organized just as the other sets:
 - The samplesheet sport the chip-name.
 - The idats are now directly under the idats directory - they used to be in subdirectories
 - For a very limited time, the dataset is found on met005.old. Will be deleted without warning.
-
-
 ### met003
 2021.10.11 Raw data/idats for [met003](Methylation#met003-only-idat-files) are published.
 ### met002
