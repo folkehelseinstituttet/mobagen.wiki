@@ -17,8 +17,9 @@
 - [How to send us data](#how-to-send-us-data)
     - [Password/pass-phrase](#passwordpass-phrase)
     - [File transfer](#file-transfer)
-        - [TSD](#tsd)
         - [Upload voucher](#upload-voucher)
+        - [Download voucher](#download-voucher)
+        - [TSD](#tsd)
 
 <!-- markdown-toc end -->
 
@@ -230,31 +231,32 @@ the SMS/Signal connection (and create the password)
 
 ## File transfer
 
+Our prefered solution is that we send you a link so you can deliver
+data directly to our secure server.
+### Upload voucher
+We can provide you with a voucher/link that lets you upload data. 
+
+### Download voucher
 If you have access to a service that lets us download data, we are
 happy to do that. Just make sure to give us necessary
-credentials/links.  If this is not possible, here are some
-alternatives for transferring data.
+credentials/links.
 
 ### TSD 
-
-If you don’t know what
+If you allready have your data on
 [TSD](https://www.uio.no/english/services/it/research/sensitive-data/)
-is, just skip this section and go to the Upload voucher section below.
-
-If you are allready have the data safely in TSD, you have at least
-3 choices: 
+you have at least 3 choices:
 
 1. Contact TSD and make them transfer files to p229. Note that doing
-so will not by itself give other projects access to the data.  p229
-and p229mobagenetics are two different projects - p229 is a pure
-administrative project.
-1. Include one of us (usually Gutorm Høgåsen) as (temporary)
+   so will not by itself give other projects access to the data.  p229
+   and p229mobagenetics are two different projects - p229 is a pure
+   administrative project.
+1. Include Gutorm Høgåsen as (temporary)
    'associated member' of the project. You can then use the
    [publication
    portal](https://www.uio.no/english/services/it/research/sensitive-data/use-tsd/publication/index.md)
    to share data with us, passing us a link. Note that if you use the
    publication portal for anything else, make sure that the password
-   is extra strong and that the data are removed as soon as we
+   is extra strong and that the data is removed as soon as we
    acknowledge the data.
 1. Use the [TSD project
    sharing](https://www.uio.no/english/services/it/research/sensitive-data/use-tsd/directories-files/project-subproject/index.html)
@@ -262,8 +264,4 @@ administrative project.
    transfer, and you might get charged for disk-space.
 
 
-### Upload voucher
-We can provide you with a voucher/link that lets you upload data. We
-will delete the data-file as soon as we have transferred it to a high
-security area.
 
