@@ -24,7 +24,7 @@ TSD p229methylation only contains raw data-set, and only for some of the sets.
 # Changelog
 ## October 2021
 ### met008
-2021.10.19 2021.10.13 Raw data/idats for [met005](Methylation#met005-only-idat-files) are published.
+2021.10.19 2021.10.13 Raw data/idats for [met008](Methylation#met008-only-idat-files) are published.
 
 ### met004 and met005
 2021.10.13 Raw data/idats for [met004](Methylation#met004-only-idat-files) are published. 
