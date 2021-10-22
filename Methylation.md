@@ -158,7 +158,7 @@ We might clean up the set later.
 Sample info: Singleton childs only, umbilical cord blood
 
 ## met003 (only idat files)
-* NIPH reference of the project: PDB1152/Biobankretrieval ???
+* NIPH reference of the project: PDB1152/Biobankretrieval 555/556
 * Project lead: Monica Munthe-Kaas
 * Selection criteria: Cancer
 * Processed by lab: IARC (Lyon, France)
