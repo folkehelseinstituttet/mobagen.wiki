@@ -163,7 +163,7 @@ Sample info: Singleton childs only, umbilical cord blood
 * Selection criteria: Cancer
 * Processed by lab: IARC (Lyon, France)
 * Chip used: Illumina 450k
-* Date scanned: 
+* Date scanned: Between August and December 2013
 * Number of samples: 264
 * Also referred to as MoBa-3
 
