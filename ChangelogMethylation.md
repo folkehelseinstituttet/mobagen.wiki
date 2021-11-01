@@ -6,6 +6,8 @@ This page contains a history and to a certain degree a road map on
 
 - [Status](#status)
 - [Changelog](#changelog)
+    - [November 2021](#november-2021)
+        - [Updated sample-sheets](#updated-sample-sheets)
     - [October 2021](#october-2021)
         - [met008](#met008)
         - [met004 and met005](#met004-and-met005)
@@ -22,6 +24,18 @@ This page contains a history and to a certain degree a road map on
 # Status
 TSD p229methylation only contains raw data-set, and only for some of the sets.
 # Changelog
+## November 2021
+### Updated sample-sheets (met003, met004, met008)
+The sets met003, [met004](Methylation#met004-only-idat-files) and
+met008 have had their sample-sheets updated. They now contain
+information on the underlying sample-type, coded as described on
+[sampleTypes](sampleTypes). They also contains gender information for the individual.
+
+The whole setup is experimental and might be changed later. The sample
+sheets are the same as before, but new columns have been added at the
+end.
+
+
 ## October 2021
 ### met008
 2021.10.19 2021.10.13 Raw data/idats for [met008](Methylation#met008-only-idat-files) are published.
