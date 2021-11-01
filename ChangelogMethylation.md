@@ -7,7 +7,7 @@ This page contains a history and to a certain degree a road map on
 - [Status](#status)
 - [Changelog](#changelog)
     - [November 2021](#november-2021)
-        - [Updated sample-sheets](#updated-sample-sheets)
+        - [Updated sample-sheets (met003, met004, met008)](#updated-sample-sheets-met003-met004-met008)
     - [October 2021](#october-2021)
         - [met008](#met008)
         - [met004 and met005](#met004-and-met005)
