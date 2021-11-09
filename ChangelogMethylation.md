@@ -7,6 +7,7 @@ This page contains a history and to a certain degree a road map on
 - [Status](#status)
 - [Changelog](#changelog)
     - [November 2021](#november-2021)
+        - [Updated sample-sheets (met003-met008)](#updated-sample-sheets-met003-met008)
         - [Updated sample-sheets (met003, met004, met008)](#updated-sample-sheets-met003-met004-met008)
     - [October 2021](#october-2021)
         - [met008](#met008)
@@ -25,6 +26,20 @@ This page contains a history and to a certain degree a road map on
 TSD p229methylation only contains raw data-set, and only for some of the sets.
 # Changelog
 ## November 2021
+### Updated sample-sheets (met003-met008)
+2021.11.10 
+- The sets met005, met006 and met007 have had their sample-sheets
+  updated. These now contain sample-type information on the underlying
+  sample-types, coded as described on [sampleTypes](sampleTypes). They
+  also contains sex information for the individual - as recorded in
+  the NIPH biobank.
+- Due to an unfortunate typo in Illumina-documentation, the column
+  Sentrix_Postion used to be named SentrixPosition. This is fixed for
+  all most sample-sheets. The exception are the sets met001 and met002
+  that still need some work because they can be used anyway.
+- The sample-sheets that contained a column for sex, had the column
+  wrongly named 'gender'. This has been fixed.
+
 ### Updated sample-sheets (met003, met004, met008)
 The sets met003, [met004](Methylation#met004-only-idat-files) and
 met008 have had their sample-sheets updated. They now contain
@@ -34,7 +49,6 @@ information on the underlying sample-type, coded as described on
 The whole setup is experimental and might be changed later. The sample
 sheets are the same as before, but new columns have been added at the
 end.
-
 
 ## October 2021
 ### met008
