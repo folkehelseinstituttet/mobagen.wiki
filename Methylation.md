@@ -10,6 +10,7 @@
 - [Documentation valid for all data-sets](#documentation-valid-for-all-data-sets)
     - [raw-data](#raw-data)
         - [idat files](#idat-files)
+        - [Sample-sheets](#sample-sheets)
 - [Individual datasets](#individual-datasets)
     - [met001 (only idat files)](#met001-only-idat-files)
     - [met002 (only idat files)](#met002-only-idat-files)
@@ -99,7 +100,7 @@ not give you any support here of course.
 ## raw-data
 These data are almost as delivered by the lab that processed the
 underlying biological material. We might have done some minor renaming
-in order to protect/standardize IDs. as well as flatten out the
+in order to protect/standardize IDs, as well as flatten out the
 directory structure.  We will also remove participants who has
 withdrawn from the cohort.
 
@@ -117,9 +118,10 @@ plate/well, and extra information that the scanning lab gave us will
 usually be left untouched. We can however not give you any support on
 these fields.
 
-
-If we have them, manifest (often .bpm) files will be placed here as
-well.
+### Sample-sheets
+Sample-sheets might be augmented with extra information such as sex and
+[sampleTypes](sampleTypes) describing where the DNA was extracted
+from. This information comes from the NIPH biobank.
 
 # Individual datasets
 
