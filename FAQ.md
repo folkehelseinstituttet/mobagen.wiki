@@ -1,7 +1,7 @@
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Table of Contents**
 
-- [How to I get access to genetic data from MoBa?](#how-to-i-get-access-to-genetic-data-from-moba)
+- [How do I get access to genetic data from MoBa?](#how-do-i-get-access-to-genetic-data-from-moba)
     - [How to obtain access](#how-to-obtain-access)
     - [How to acknowledge the use of the data](#how-to-acknowledge-the-use-of-the-data)
 - [What is ...](#what-is-)
@@ -23,7 +23,7 @@
 
 <!-- markdown-toc end -->
 
-# How to I get access to genetic data from MoBa?
+# How do I get access to genetic data from MoBa?
 You will find details on the [NIPH site](https://www.fhi.no/en/studies/moba/for-forskere-artikler/genetic-data-from-the-norwegian-mother-and-child-cohort-study-mobagenetics/). 
 
 ## How to obtain access
@@ -33,9 +33,9 @@ website](https://www.fhi.no/en/op/data-access-from-health-registries-health-stud
 
 The datasets will be, if you get access, available on
 [TSD](https://www.uio.no/english/services/it/research/sensitive-data/)
-in shared folders between your project and p229mobagenetics (GWAS
-data)/[229methylation](Methylation). If you have access to the shared folder the data
-should be available to you.
+in shared folders between your project and p229mobagenetics
+(snpArray/GWAS data)/[229methylation](Methylation). If you have access
+to the shared folder the data should be available to you.
 
 ## How to acknowledge the use of the data
 The Norwegian Mother, Father and Child Cohort Study is today one of
