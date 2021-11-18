@@ -52,7 +52,11 @@ Genetics](Projects-that-have-contributed-to-MoBa-Genetics) for name
 and information.
 
 ## MERGEd data-set
-In MoBaGenetics 1.0 QC pipelines have been run for each individual datasets, see details on [Quality control (QC)](#quality-control-qc) . The MERGEd dataset is simply a merge of these, see details below.
+In MoBaGenetics 1.0 QC pipelines have been run for each individual
+datasets, see details on [Quality control (QC)](#quality-control-qc)
+. The MERGEd dataset is simply a merge of these, see details below.
+
+All SNP reference locations are from GRCh37.
 
 Sub-directories are
 
