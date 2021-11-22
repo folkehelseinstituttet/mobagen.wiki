@@ -12,7 +12,7 @@
     - [Project information](#project-information)
     - [Info to order/get from the lab](#info-to-orderget-from-the-lab)
         - [Common info](#common-info)
-        - [GWAS details](#gwas-details)
+        - [snpArray/GWAS details](#snparraygwas-details)
         - [Methylation (EWAS) details](#methylation-ewas-details)
 - [How to send us data](#how-to-send-us-data)
     - [Password/pass-phrase](#passwordpass-phrase)
@@ -46,8 +46,7 @@ Study, [MoBa](https://www.fhi.no/en/studies/moba/).
 
 The biological material from MoBa has been used in various research
 projects over the last decades, for instance in projects performing
-genetic sequencing (currently only GWAS (snpArray)), telomere length
-analyses and methylation analyses. 
+genetic sequencing.
 
 In the written agreements between NIPH and the research projects there
 has always been a clause stating that NIPH can obtain a copy of the
@@ -181,8 +180,10 @@ a description of which samples could not be analyzed and why.
 
 The sections typical data needed for different analysis types.
 
-### GWAS details
-In case of using different chips, don't mix the data.
+### snpArray/GWAS details
+In case of using different chips, don't mix the data. Note that the
+term GWAS is used loosely below - since these are really raw-data
+suitable for GWAS analysis rather then the GWAS itself.
 
 * Raw data files (.idat-files) that themselves can be identified by
   the chip-positions. These will normally have some companion files
