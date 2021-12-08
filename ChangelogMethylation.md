@@ -32,7 +32,7 @@ TSD p229methylation only contains raw data-set, and only for some of the sets.
 2021.12.08
 The samplesheets of met001 and met002 have been edited. 
 - SentrixPostion is renamed to Sentrix_Position.
-- A columns Sex has been added. IT IS CURRENTLY ALWAYS 1. This page will be edited later and this will be fixed. 
+- A columns Sex has been added
 
 ## November 2021
 ### Updated sample-sheets (met003-met008)
