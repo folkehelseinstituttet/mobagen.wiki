@@ -25,6 +25,12 @@ This page contains a history and to a certain degree a road map on
 # Status
 TSD p229methylation only contains raw data-set, and only for some of the sets.
 # Changelog
+## December 2021
+2021.12.08 Updated sample-sheets (met001-met002)
+The samplesheets of met001 and met002 have been edited. 
+- SentrixPostion is renamed to Sentrix_Position.
+- A columns Sex has been added. IT IS CURRENTLY ALWAYS 1. This page will be edited later and this will be fixed. 
+
 ## November 2021
 ### Updated sample-sheets (met003-met008)
 2021.11.10 
