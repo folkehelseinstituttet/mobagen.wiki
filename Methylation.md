@@ -118,6 +118,9 @@ plate/well, and extra information that the scanning lab gave us will
 usually be left untouched. We can however not give you any support on
 these fields.
 
+Whenever Sex is included (it will normally be for methylation data), M
+means Male and F Female. Unknown might be both U or missing. 
+
 ### Sample-sheets
 Sample-sheets might be augmented with extra information such as sex and
 [sampleTypes](sampleTypes) describing where the DNA was extracted
@@ -136,13 +139,11 @@ from. This information comes from the NIPH biobank.
   concentration)
 * Also referred in literature/other places as MoBa-1
 
-The set contains control-samples as well as samples with errors. The
-the samplesheet for details (under the comment section). 
-We might clean up the set later.
+The set contains control-samples as well as samples with errors. Check
+ samplesheet comment field for details.  We might clean up the set
+ later.
 
 Sample info: Singleton childs only, umbilical cord blood
-
-WARNING: The Sex column in the samplesheet cannot be trusted (always 1)
 
 ## met002 (only idat files)
 * NIPH reference of the project: PDB1423/Biobankretrieval 574
