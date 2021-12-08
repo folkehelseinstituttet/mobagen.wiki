@@ -6,6 +6,7 @@ This page contains a history and to a certain degree a road map on
 
 - [Status](#status)
 - [Changelog](#changelog)
+    - [December 2021](#december-2021)
     - [November 2021](#november-2021)
         - [Updated sample-sheets (met003-met008)](#updated-sample-sheets-met003-met008)
         - [Updated sample-sheets (met003, met004, met008)](#updated-sample-sheets-met003-met004-met008)
