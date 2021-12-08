@@ -142,6 +142,8 @@ We might clean up the set later.
 
 Sample info: Singleton childs only, umbilical cord blood
 
+WARNING: The Sex column in the samplesheet cannot be trusted (always 1)
+
 ## met002 (only idat files)
 * NIPH reference of the project: PDB1423/Biobankretrieval 574
 * Project lead: Wenche Nystad
@@ -176,6 +178,8 @@ the earlier naming of the sets themselves.
 
 Sample info: Childs only, umbilical cord blood
 
+WARNING: The Sex column in the samplesheet cannot be trusted (always 1)
+
 ## met004 (only idat files)
 * NIPH reference of the project: PDB2374/Biobankretrieval 972
 * Project lead: Siri Håberg
@@ -199,9 +203,8 @@ Consists only of mothers
 
 ## met006 (only idat files)
 
-**WARNING**: We will investigate these idat-files as they might be
-corrupt (they compress to 'well'). You have been warned - let us know
-if you check them and find obvious errors.
+**WARNING**: These idats files are corrupt and we are trying to get
+new ones from the project (initiated 2021.12.8) 
 
 * NIPH reference of the project: PDB1299/Biobankretrieval 716/717
 * Project title: Epigenetic effects of parcetamol during pregnancy and
