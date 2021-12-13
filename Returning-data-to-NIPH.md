@@ -249,8 +249,8 @@ you have at least 3 choices:
 
 1. Contact TSD and make them transfer files to p229. Note that doing
    so will not by itself give other projects access to the data.  p229
-   and p229mobagenetics are two different projects - p229 is a pure
-   administrative project.
+   and p229mobagenetics/p229methylation are  different directories - p229 is a pure
+   administrative area where nobody has access. 
 1. Include Gutorm Høgåsen as (temporary)
    'associated member' of the project. You can then use the
    [publication
