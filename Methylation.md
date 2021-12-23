@@ -139,11 +139,11 @@ The yaml-files found here document various parameters used during the QC like, Q
 methylation-chip used.
 
 The globalConfig.yaml (might be moved)
-should be identical for all sets.  The met_xxx_*.yaml files are
+should be identical for all sets.  The met*xxx*\*.yaml files are
 specific for the set. Some sets are split into child and parents, this
 being reflected in the yaml-files.
 
-Files named *\_manual\_remove\_samples\_bad\_density.txt are actually
+Files named \*\_manual\_remove\_samples\_bad\_density.txt are actually
 result of the QC, documenting what samples were removed due to poor
 quality/density. These samples still exist in the [raw-data](#raw-data). 
 
