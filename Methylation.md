@@ -11,6 +11,8 @@
     - [raw-data](#raw-data)
         - [idat files](#idat-files)
         - [Sample-sheets](#sample-sheets)
+    - [QC](#qc)
+        - [input](#input)
 - [Individual datasets](#individual-datasets)
     - [met001 (only idat files)](#met001-only-idat-files)
     - [met002 (only idat files)](#met002-only-idat-files)
@@ -85,17 +87,8 @@ intervals.
 
 # Documentation valid for all data-sets
 Every data-set will be found on its own sub-directory under Datasets.
-They are organized by batches named Met*nnn*. On this very page, you
-will find further information about the batches.
+They are organized by batches named Met*nnn*. This section is about info valid on for all sets.
 
-A file (name not decided nor placement) will  contain a matrix of all the individuals vs
-[CpGs](https://en.wikipedia.org/wiki/CpG_site).
-
-
-This makes it possible for you to run your own QC, or reuse those make
-of others, such as [this one]
-(https://github.com/bhklab/illuminaEPICmethylation). NIPH/MoBa cannot
-not give you any support here of course.
 
 ## raw-data
 These data are almost as delivered by the lab that processed the
@@ -103,6 +96,12 @@ underlying biological material. We might have done some minor renaming
 in order to protect/standardize IDs, as well as flatten out the
 directory structure.  We will also remove participants who has
 withdrawn from the cohort.
+
+This makes it possible for you to run your own QC, or reuse those make
+of others, such as [this one]
+(https://github.com/bhklab/illuminaEPICmethylation). NIPH/MoBa cannot
+not give you any support here of course.
+
 
 ### idat files
 Red/Green files are found under the idats directory. So is the
@@ -125,6 +124,30 @@ means Male and F Female. Unknown might be both U or missing.
 Sample-sheets might be augmented with extra information such as sex and
 [sampleTypes](sampleTypes) describing where the DNA was extracted
 from. This information comes from the NIPH biobank.
+
+## QC 
+(Warning! This section is still being discussed - it is published here in order
+to facilitate discussion. Think of it as a (very light) RFC.)
+
+The directory contains input to and results from the QC.
+
+(To be decided) A file (name not decided nor placement) will  contain a matrix of all the individuals vs
+[CpGs](https://en.wikipedia.org/wiki/CpG_site). 
+
+### input
+The yaml-files found here document various parameters used during the QC like, QC thresholds and
+methylation-chip used.
+
+The globalConfig.yaml (might be moved)
+should be identical for all sets.  The met_xxx_*.yaml files are
+specific for the set. Some sets are split into child and parents, this
+being reflected in the yaml-files.
+
+Files named *\_manual\_remove\_samples\_bad\_density.txt are actually
+result of the QC, documenting what samples were removed due to poor
+quality/density. These samples still exist in the [raw-data](#raw-data). 
+
+<Pointers to the QC documentation will be added here>
 
 # Individual datasets
 
