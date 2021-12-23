@@ -7,6 +7,7 @@ This page contains a history and to a certain degree a road map on
 - [Status](#status)
 - [Changelog](#changelog)
     - [December 2021](#december-2021)
+        - [Tentative QC-directory set up](#tentative-qc-directory-set-up)
         - [Updated sample-sheets (met001-met002)](#updated-sample-sheets-met001-met002)
     - [November 2021](#november-2021)
         - [Updated sample-sheets (met003-met008)](#updated-sample-sheets-met003-met008)
@@ -28,6 +29,13 @@ This page contains a history and to a certain degree a road map on
 TSD p229methylation only contains raw data-set, and only for some of the sets.
 # Changelog
 ## December 2021
+
+### Tentative QC-directory set up
+Finalizing of QC is getting closer. The QC needs certain parameters, to run.
+These have been tentatively described on [QC](Methylation#QC). The
+files described are available on TSD as well.
+
+
 ### Updated sample-sheets (met001-met002)
 2021.12.08
 The samplesheets of met001 and met002 have been edited. 
