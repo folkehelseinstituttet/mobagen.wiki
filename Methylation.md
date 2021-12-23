@@ -156,7 +156,7 @@ quality/density. These samples still exist in the [raw-data](#raw-data).
 * Project lead: Wenche Nystad
 * Selection criteria: Asthma
 * Processed by lab:
-* Chip used: Illumina Infinium 450k
+* Chip used: Illumina Infinium 450k BeadChip
 * Date scanned: 2011?
 * Number of samples: 1204 (including controls and failed/low
   concentration)
@@ -173,7 +173,7 @@ Sample info: Singleton childs only, umbilical cord blood
 * Project lead: Wenche Nystad
 * Selection criteria: Asthma?
 * Processed by lab:
-* Chip used: Illumina Infinium 450k
+* Chip used: Illumina Infinium 450k BeadChip
 * Date scanned: 2013.1.14 - 24.2.2013
 * Number of samples: 864 (including controls, failed/low 
   concentration and probably duplicates)
@@ -190,7 +190,7 @@ Sample info: Singleton childs only, umbilical cord blood
 * Project lead: Monica Munthe-Kaas
 * Selection criteria: Cancer
 * Processed by lab: IARC (Lyon, France)
-* Chip used: Illumina 450k
+* Chip used: Illumina Infinium 450k BeadChip
 * Date scanned: Between August and December 2013
 * Number of samples: 264
 * Also referred to as MoBa-3
@@ -208,7 +208,7 @@ WARNING: The Sex column in the samplesheet cannot be trusted (always 1)
 * NIPH reference of the project: PDB2374/Biobankretrieval 972
 * Project lead: Siri Håberg
 * Processed by lab: Life and Brain Laboratory, Bonn, Germany
-* Chip used: Illumina infinium  MethylationEPIC V1 manifest B3
+* Chip used: Illumina Infinium  Human MethylationEPIC BeadChip V1 manifest B3
 * Date scanned: 2019.6.3 - 2019.7.4
 * Number of samples: 6046
 
@@ -219,7 +219,7 @@ Sample info: Triads with (k1/k2) blood for parents, umbilical cord blood for chi
 * NIPH reference of the project: PDB2327/Biobankretrieval 1003
 * Project lead: Per Magnus
 * Processed by lab: Erasmus (Rotterdam, the Netherlands)
-* Chip used: Illumina infinium methylEPIC v1 manifest B5
+* Chip used: Illumina Infinium Human MethylationEPIC BeadChip V1 manifest B5
 * Date scanned: 2020.06.24
 * Number of samples: 1000
 
@@ -235,7 +235,7 @@ new ones from the project (initiated 2021.12.8)
   the risk of neurodevelopmental disorders (ADHD) in childhood
 * Project lead: Robert Lyle
 * Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
-* Chip used: Illumina Infinium 450k
+* Chip used: Illumina Infinium 450k BeadChip
 * Date scanned: 2015
 * Number of samples: 384
 * Selection criteria: 
@@ -248,7 +248,7 @@ Sample info: Childs only, umbilical cord blood
   the risk of neurodevelopmental disorders (ADHD) in childhood
 * Project lead: Robert Lyle
 * Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
-* Chip used: Illumina Infinium MethylationEPIC 850K
+* Chip used: Illumina Infinium Human MethylationEPIC BeadChip
 * Date scanned: April-May 2019
 * Number of samples: 261
 * Selection criteria: 
@@ -259,7 +259,7 @@ Sample info: Childs only, umbilical cord blood
 * NIPH reference of the project: PDB315/Biobankretrieval 1994
 * Project lead: Pål Njølstad
 * Processed by lab: Erasmus (Rotterdam)
-* Chip used: Illumina infinium  methylEPIC v1 manifest B5 (???)
+* Chip used: Illumina Infinium  Human MethylationEPIC BeadChip manifest B5 (???)
 * Date scanned: 2021.07.13
 * Number of samples: 3741 (?) to be checked
 
