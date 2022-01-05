@@ -13,10 +13,12 @@
         - [Sample-sheets](#sample-sheets)
     - [QC](#qc)
         - [input](#input)
+        - [results](#results)
+        - [input](#input-1)
 - [Individual datasets](#individual-datasets)
     - [met001 (only idat files)](#met001-only-idat-files)
     - [met002 (only idat files)](#met002-only-idat-files)
-    - [met003 (only idat files)](#met003-only-idat-files)
+    - [met003 (result prototype)](#met003-result-prototype)
     - [met004 (only idat files)](#met004-only-idat-files)
     - [met005 (only idat files)](#met005-only-idat-files)
     - [met006 (only idat files)](#met006-only-idat-files)
@@ -136,10 +138,14 @@ from. This information comes from the NIPH biobank.
 (Warning! This section is still being discussed - it is published here in order
 to facilitate discussion. Think of it as a (very light) RFC.)
 
-The directory contains input to and results from the QC.
+### input
+Parameters used during the QC, relevant for this data-set. More documentation to come
+### results
+Results of the QC. More documentation to come
 
-(To be decided) A file (name not decided nor placement) will  contain a matrix of all the individuals vs
-[CpGs](https://en.wikipedia.org/wiki/CpG_site). 
+(To be decided) A file (possibly named
+metxxx\_4\_detection\_pvalues.csv ) contains a matrix of all the
+individuals (columns) vs [CpGs](https://en.wikipedia.org/wiki/CpG_site) probabilities (rows).
 
 ### input
 The yaml-files found here document various parameters used during the QC like, QC thresholds and
@@ -192,7 +198,7 @@ We might clean up the set later.
 
 Sample info: Singleton childs only, umbilical cord blood
 
-## met003 (only idat files)
+## met003 (result prototype)
 * NIPH reference of the project: PDB1152/Biobankretrieval 555/556
 * Project lead: Monica Munthe-Kaas
 * Selection criteria: Cancer

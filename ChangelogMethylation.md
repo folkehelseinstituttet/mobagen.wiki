@@ -7,6 +7,7 @@ This page contains a history and to a certain degree a road map on
 - [Status](#status)
 - [Changelog](#changelog)
     - [January 2022](#january-2022)
+        - [met003 qc-results for discussion](#met003-qc-results-for-discussion)
         - [met004 split in child and parent](#met004-split-in-child-and-parent)
     - [December 2021](#december-2021)
         - [Tentative QC-directory set up](#tentative-qc-directory-set-up)
@@ -31,6 +32,12 @@ This page contains a history and to a certain degree a road map on
 TSD p229methylation only contains raw data-set, and only for some of the sets.
 # Changelog
 ## January 2022
+
+### met003 qc-results for discussion
+2022.01.05 On TSD, under
+[datasets/met003/QC/results](Methylation#met003-result-prototype) you will find a
+very rough example of QC results. To be discussed on slack ...
+
 ### met004 split in child and parent
 2022.01.05 For various reasons, it is an advantage to have child and
 parent split within a set. This is now documented under [the
