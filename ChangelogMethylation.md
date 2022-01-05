@@ -6,6 +6,8 @@ This page contains a history and to a certain degree a road map on
 
 - [Status](#status)
 - [Changelog](#changelog)
+    - [January 2022](#january-2022)
+        - [met004 split in child and parent](#met004-split-in-child-and-parent)
     - [December 2021](#december-2021)
         - [Tentative QC-directory set up](#tentative-qc-directory-set-up)
         - [Updated sample-sheets (met001-met002)](#updated-sample-sheets-met001-met002)
@@ -28,6 +30,17 @@ This page contains a history and to a certain degree a road map on
 # Status
 TSD p229methylation only contains raw data-set, and only for some of the sets.
 # Changelog
+## January 2022
+### met004 split in child and parent
+2022.01.05 For various reasons, it is an advantage to have child and
+parent split within a set. This is now documented under [the
+methylation page](Methylation#idat-files). Note the use of soft-links ...
+
+You can see this for the met004 and met008 datasets. (Vigilant users
+might have observed this in December 2021, but it is only documented
+now).
+
+
 ## December 2021
 
 ### Tentative QC-directory set up

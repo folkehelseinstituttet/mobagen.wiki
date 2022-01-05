@@ -120,6 +120,13 @@ these fields.
 Whenever Sex is included (it will normally be for methylation data), M
 means Male and F Female. Unknown might be both U or missing. 
 
+For sets that contain both children and parents, you might see 3 directories:
+- idats (all the individuals)
+- idats_child (only childs, files are softlinks to the ../idats directory)
+- idats_parents (left as an exercise for the reader)
+
+The subsets also contain the corresponding sampleSheets.
+
 ### Sample-sheets
 Sample-sheets might be augmented with extra information such as sex and
 [sampleTypes](sampleTypes) describing where the DNA was extracted
