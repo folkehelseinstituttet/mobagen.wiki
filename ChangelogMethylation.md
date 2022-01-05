@@ -38,12 +38,15 @@ TSD p229methylation only contains raw data-set, and only for some of the sets.
 [datasets/met003/QC/results](Methylation#met003-result-prototype) you will find a
 very rough example of QC results. To be discussed on slack ...
 
+Also the general section on [QC results](Methylation#qc) as been
+updated with current status/prototype info.
+
 ### met004 split in child and parent
 2022.01.05 For various reasons, it is an advantage to have child and
 parent split within a set. This is now documented under [the
 methylation page](Methylation#idat-files). Note the use of soft-links ...
 
-You can see this for the met004 and met008 datasets. (Vigilant users
+You can see this for the met004 and met008 data-sets. (Vigilant users
 might have observed this in December 2021, but it is only documented
 now).
 
