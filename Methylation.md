@@ -13,7 +13,6 @@
             - [Sample-sheets](#sample-sheets)
     - [QC](#qc)
         - [input](#input)
-        - [input](#input-1)
         - [results](#results)
 - [Individual datasets](#individual-datasets)
     - [met001 (only idat files)](#met001-only-idat-files)
@@ -141,7 +140,6 @@ under the idats directory described above.
 (Warning! This section is still being discussed - it is published here in order
 to facilitate discussion. Think of it as a (very light) RFC.)
 
-### input
 ### input
 The yaml-files found here document various parameters used during the QC like, QC thresholds and
 methylation-chip used.
