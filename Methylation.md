@@ -299,8 +299,7 @@ Consists only of mothers
 ## met006 (only idat files)
 
 **WARNING**: These idats files were corrupt. On 6.1.2022 we got some
-new ones that have not been checked properly yet. Some idats files
-seem to be missing.
+new ones that have not been checked properly yet. 
 
 * NIPH reference of the project: PDB1299/Biobankretrieval 716/717
 * Project title: Epigenetic effects of parcetamol during pregnancy and
