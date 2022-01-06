@@ -158,14 +158,14 @@ quality/density. These samples still exist in the [raw-data](#raw-data).
 <Pointers to the QC documentation will be added here>
 
 ### results
-Results of the QC. More documentation to come - 
+Results of the QC. More documentation to come - [CpGs](https://en.wikipedia.org/wiki/CpG_site) 
 
 All files are prefixed by the setname and an underscore.
 
-The exact same matrices will probably also stored as .rds files. These
-are easier to work with for R users, as they are much faster to load
-into R and already in the correct format in terms of colnames and
-rownames.
+The exact same matrices will probably also be available as .rds
+files. These are easier to work with for R users, as they are much
+faster to load into R and already in the correct format in terms of
+colnames and rownames.
 
 Example that might be removed: 
 The .csv
@@ -173,12 +173,17 @@ files can be loaded into R with the following command: data =
 read.table("{analysis_name}_12_Noob_beta_matrix_sex_chr.csv", sep =
 ",", header = TRUE, row.names = 1, check.names = FALSE)
 
+- 11\_added\_sex\_prediction\_to\_pheno.csv
 
-- 12\_Noob\_beta\_matrix\_sex\_chr.csv  beta values from CpGs at sex chromosomes; rows - CpGs, columns - samples
+- 12\_pvalueMat\_sex\_chr.csv
 
-- 13\_beta\_values.csv beta values from autosomal CpGs before BMIQ; rows - CpGs, columns - samples
+- 12\_pvalueMat\_autosomal.csv
 
-- 13\_bmiqed\_beta\_values.csv beta values from autosomal CpGs after BMIQ; rows - CpGs, columns - samples)
+- 12\_Noob\_beta\_matrix\_sex\_chr.csv  Beta values from CpGs at sex chromosomes; rows - CpGs, columns - samples
+
+- 13\_beta\_values.csv Beta values from autosomal CpGs before BMIQ; rows - CpGs, columns - samples
+
+- 13\_bmiqed\_beta\_values.csv Beta values from autosomal CpGs after BMIQ; rows - CpGs, columns - samples)
 
 - 2\_probes\_removed.csv 2 column matrix of CpG-ids removed and why:
   "cross_hybridizing", "polymorphic" (SNP influenced),
@@ -214,9 +219,7 @@ chromosome probes, and median intenisty across X chromosome probes
 
 
 
-(To be decided) A file (possibly named
-metxxx\_4\_detection\_pvalues.csv ) contains a matrix of all the
-individuals (columns) vs [CpGs](https://en.wikipedia.org/wiki/CpG_site) probabilities (rows).
+
 
 
 # Individual datasets
