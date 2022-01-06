@@ -10,11 +10,11 @@
 - [Documentation valid for all data-sets](#documentation-valid-for-all-data-sets)
     - [raw-data](#raw-data)
         - [idat files](#idat-files)
-        - [Sample-sheets](#sample-sheets)
+            - [Sample-sheets](#sample-sheets)
     - [QC](#qc)
         - [input](#input)
-        - [results](#results)
         - [input](#input-1)
+        - [results](#results)
 - [Individual datasets](#individual-datasets)
     - [met001 (only idat files)](#met001-only-idat-files)
     - [met002 (only idat files)](#met002-only-idat-files)
@@ -89,7 +89,9 @@ intervals.
 
 # Documentation valid for all data-sets
 Every data-set will be found on its own sub-directory under Datasets.
-They are organized by batches named Met*nnn*. This section is about info valid on for all sets.
+They are organized by batches named met*nnn*. This section is about info valid on for all sets.
+
+You will also find a directory MetCommon with some data common for all sets. 
 
 
 ## raw-data
@@ -129,24 +131,17 @@ For sets that contain both children and parents, you might see 3 directories:
 
 The subsets also contain the corresponding sampleSheets.
 
-### Sample-sheets
-Sample-sheets might be augmented with extra information such as sex and
-[sampleTypes](sampleTypes) describing where the DNA was extracted
-from. This information comes from the NIPH biobank.
+#### Sample-sheets
+Sample-sheets might be augmented with extra information such as sex
+and [sampleTypes](sampleTypes) describing where the DNA was extracted
+from. This information comes from the NIPH biobank. The are found
+under the idats directory described above.
 
 ## QC 
 (Warning! This section is still being discussed - it is published here in order
 to facilitate discussion. Think of it as a (very light) RFC.)
 
 ### input
-Parameters used during the QC, relevant for this data-set. More documentation to come
-### results
-Results of the QC. More documentation to come
-
-(To be decided) A file (possibly named
-metxxx\_4\_detection\_pvalues.csv ) contains a matrix of all the
-individuals (columns) vs [CpGs](https://en.wikipedia.org/wiki/CpG_site) probabilities (rows).
-
 ### input
 The yaml-files found here document various parameters used during the QC like, QC thresholds and
 methylation-chip used.
@@ -161,6 +156,68 @@ result of the QC, documenting what samples were removed due to poor
 quality/density. These samples still exist in the [raw-data](#raw-data). 
 
 <Pointers to the QC documentation will be added here>
+
+### results
+Results of the QC. More documentation to come - 
+
+All files are prefixed by the setname and an underscore.
+
+The exact same matrices will probably also stored as .rds files. These
+are easier to work with for R users, as they are much faster to load
+into R and already in the correct format in terms of colnames and
+rownames.
+
+Example that might be removed: 
+The .csv
+files can be loaded into R with the following command: data =
+read.table("{analysis_name}_12_Noob_beta_matrix_sex_chr.csv", sep =
+",", header = TRUE, row.names = 1, check.names = FALSE)
+
+
+- 12\_Noob\_beta\_matrix\_sex\_chr.csv  beta values from CpGs at sex chromosomes; rows - CpGs, columns - samples
+
+- 13\_beta\_values.csv beta values from autosomal CpGs before BMIQ; rows - CpGs, columns - samples
+
+- 13\_bmiqed\_beta\_values.csv beta values from autosomal CpGs after BMIQ; rows - CpGs, columns - samples)
+
+- 2\_probes\_removed.csv 2 column matrix of CpG-ids removed and why:
+  "cross_hybridizing", "polymorphic" (SNP influenced),
+  "high\_detection\_p"
+
+- 4\_bisulphite\_conversions.csv The calculated bisulphite conversion
+  rate for each sample
+
+- 4\_num\_probes\_with\_proportion\_failed\_samples\_p0.01.csv For
+  each sample, the fraction of failed probes and the total of failed
+  probes, compared to the detection p value cut off (0.01)
+
+- 4\_probes\_failed\_per\_sample\_p0.01.csv For 5 different
+proportions (0.5, 0.1, 0.05, 0.01, 0.0033), how many CpGs have a bad
+detection p value for more than the give proportion of samples
+
+- 8\_filtered\_samples.csv 2 column matrix of sample ids removed and
+  why: "NA\_control\_probes" (too many NA/INF values), "bisulphite"
+  (low bisulphite conversion),
+  "low\_median\_meth\_or\_unmeth\_channel" (less than 10.5 mean median
+  meth and unmeth log2-intensity), "manual\_removed\_bad\_density"
+  (removed due to having outlying values in either the
+  control\_probe\_boxplot or genome-wide density), "pvalue" (removed
+  samples with less than 90% detected probes based on detection pvalue
+  cutoff)
+
+- 9\_estimated\_cell\_proportions.csv Matrix with samples as rows and
+cell type proportions estimated as columns)
+11\_added\_sex\_prediction\_to\_pheno.csv (Sample sheet data with
+additional columns for predicted sex, median intensity across Y
+chromosome probes, and median intenisty across X chromosome probes
+
+
+
+
+(To be decided) A file (possibly named
+metxxx\_4\_detection\_pvalues.csv ) contains a matrix of all the
+individuals (columns) vs [CpGs](https://en.wikipedia.org/wiki/CpG_site) probabilities (rows).
+
 
 # Individual datasets
 
@@ -240,8 +297,9 @@ Consists only of mothers
 
 ## met006 (only idat files)
 
-**WARNING**: These idats files are corrupt and we are trying to get
-new ones from the project (initiated 2021.12.8) 
+**WARNING**: These idats files were corrupt. On 6.1.2022 we got some
+new ones that have not been checked properly yet. Some idats files
+seem to be missing.
 
 * NIPH reference of the project: PDB1299/Biobankretrieval 716/717
 * Project title: Epigenetic effects of parcetamol during pregnancy and
