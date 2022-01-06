@@ -33,7 +33,11 @@ TSD p229methylation only contains raw data-set, and only for some of the sets.
 # Changelog
 ## January 2022
 
+### met006 - updated raw-data
+The set turned out to be corrupt, and we now have published a better candidate
+
 ### met003 qc-results for discussion
+
 2022.01.05 On TSD, under
 [datasets/met003/QC/results](Methylation#met003-result-prototype) you will find a
 very rough example of QC results. To be discussed on slack ...
