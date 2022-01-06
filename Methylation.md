@@ -90,7 +90,7 @@ intervals.
 Every data-set will be found on its own sub-directory under Datasets.
 They are organized by batches named met*nnn*. This section is about info valid on for all sets.
 
-You will also find a directory MetCommon with some data common for all sets. 
+You will also find a directory MetCommon  with some data common for all sets. 
 
 
 ## raw-data
@@ -144,14 +144,17 @@ to facilitate discussion. Think of it as a (very light) RFC.)
 The yaml-files found here document various parameters used during the QC like, QC thresholds and
 methylation-chip used.
 
-The globalConfig.yaml (might be moved)
-should be identical for all sets.  The met*xxx*\*.yaml files are
-specific for the set. Some sets are split into child and parents, this
-being reflected in the yaml-files.
+Please note that a global config files exists on a set denoted
+MetCommon. The file is called MetCommon/QC/input/globalConfig.yaml 
+and should be identical for all sets.
+
+The *.yaml files are specific for the set. Some sets are split into
+child and parents, this being reflected in the yaml-files.
 
 Files named \*\_manual\_remove\_samples\_bad\_density.txt are actually
-result of the QC, documenting what samples were removed due to poor
-quality/density. These samples still exist in the [raw-data](#raw-data). 
+result of previous runs of the QC, documenting what samples were
+removed due to poor quality/density. These samples still exist in the
+[raw-data](#raw-data).
 
 <Pointers to the QC documentation will be added here>
 
