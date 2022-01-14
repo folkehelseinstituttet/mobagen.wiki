@@ -13,6 +13,7 @@
             - [Sample-sheets](#sample-sheets)
     - [QC](#qc)
         - [input](#input)
+        - [plots](#plots)
         - [results](#results)
 - [Individual datasets](#individual-datasets)
     - [met001 (only idat files)](#met001-only-idat-files)
@@ -158,6 +159,18 @@ removed due to poor quality/density. These samples still exist in the
 
 <Pointers to the QC documentation will be added here>
 
+### plots
+The directory contains plots produced during the QC. These are (prefixed with the setname ...)
+
+- 3\_boxplot\_control\_probes.pdf
+- 3\_control\_probe\_PCA\_plot.pdf
+- 6\_rgSet\_vs\_Noob\_density\_plots.pdf
+- 8\_qc\_plot.pdf
+- 11\_sex\_plot.pdf
+- 14\_BMIQ\_density\_plots.pdf
+- 15\_histogram\_of\_differences.pdf
+
+
 ### results
 Results of the QC. More documentation to come - [CpGs](https://en.wikipedia.org/wiki/CpG_site) 
 
@@ -216,12 +229,6 @@ cell type proportions estimated as columns)
 11\_added\_sex\_prediction\_to\_pheno.csv (Sample sheet data with
 additional columns for predicted sex, median intensity across Y
 chromosome probes, and median intenisty across X chromosome probes
-
-
-
-
-
-
 
 # Individual datasets
 
@@ -300,9 +307,6 @@ Sample info: Triads with (k1/k2) blood for parents, umbilical cord blood for chi
 Consists only of mothers
 
 ## met006 (only idat files)
-
-**WARNING**: These idats files were corrupt. On 6.1.2022 we got some
-new ones that have not been checked properly yet. 
 
 * NIPH reference of the project: PDB1299/Biobankretrieval 716/717
 * Project title: Epigenetic effects of parcetamol during pregnancy and
