@@ -160,15 +160,41 @@ removed due to poor quality/density. These samples still exist in the
 <Pointers to the QC documentation will be added here>
 
 ### plots
-The directory contains plots produced during the QC. These are (prefixed with the setname ...)
+The directory contains plots produced during the QC. These are
+(prefixed with the setname ...). A [subset of these
+plots](https://github.com/folkehelseinstituttet/mobagen/tree/master/Methylation/Datasets)
+(those without sample-info) are currently (January 2022) piloted for
+browsing on a public github project. The rest are only available for
+those having been granted access to the data itself.
 
-- 3\_boxplot\_control\_probes.pdf
-- 3\_control\_probe\_PCA\_plot.pdf
-- 6\_rgSet\_vs\_Noob\_density\_plots.pdf
-- 8\_qc\_plot.pdf
-- 11\_sex\_plot.pdf
-- 14\_BMIQ\_density\_plots.pdf
-- 15\_histogram\_of\_differences.pdf
+- 3\_boxplot\_control\_probes.pdf boxplot of log2()-values from
+  intensity measures from control probes for each sample
+
+- 3\_control\_probe\_PCA\_plot.pdf PC2 against PC1 from PCA of
+  log2()-values from intensity measures from control probe
+
+- 6\_rgSet\_vs\_Noob\_density\_plots.pdf genomewide density from RAW
+  methylation values compared to after ssNoob is applied. Estimated
+  from a random (set.seed) selection of 50000 CpGs.
+
+- 8\_qc\_plot.pdf minfi qc plot - median intensity from methylated vs
+  unmethylated intensities. A mean of these being less than 10.5
+  indicates bad sample/low signal
+
+- 11\_sex\_plot.pdf The median intensity signal from chromosome Y
+  probes against X probes, indicating Male or Female
+
+- 14\_BMIQ\_density\_plots.pdf Similar to
+  6\_rgSet\_vs\_Noob_density\_plots.pdf, but with genomewide density
+  after BMIQ is applied as well
+
+- 15\_histogram\_of\_differences.pdf Comparison of RAW vs ssNoob
+  methylation values. The difference of the two matrices are
+  calculated, then the rowMeans (plot 1) and rowSds (plot 2) are
+  calculated and plotted as histograms. The same is done between
+  ssNoob methylation values and BMIQ methylation values. These plots
+  are for documenting the difference after each major normalization
+  method is applied.
 
 
 ### results
@@ -186,18 +212,6 @@ The .csv
 files can be loaded into R with the following command: data =
 read.table("{analysis_name}_12_Noob_beta_matrix_sex_chr.csv", sep =
 ",", header = TRUE, row.names = 1, check.names = FALSE)
-
-- 11\_added\_sex\_prediction\_to\_pheno.csv
-
-- 12\_pvalueMat\_sex\_chr.csv
-
-- 12\_pvalueMat\_autosomal.csv
-
-- 12\_Noob\_beta\_matrix\_sex\_chr.csv  Beta values from CpGs at sex chromosomes; rows - CpGs, columns - samples
-
-- 13\_beta\_values.csv Beta values from autosomal CpGs before BMIQ; rows - CpGs, columns - samples
-
-- 13\_bmiqed\_beta\_values.csv Beta values from autosomal CpGs after BMIQ; rows - CpGs, columns - samples)
 
 - 2\_probes\_removed.csv 2 column matrix of CpG-ids removed and why:
   "cross_hybridizing", "polymorphic" (SNP influenced),
@@ -229,6 +243,19 @@ cell type proportions estimated as columns)
 11\_added\_sex\_prediction\_to\_pheno.csv (Sample sheet data with
 additional columns for predicted sex, median intensity across Y
 chromosome probes, and median intenisty across X chromosome probes
+
+- 11\_added\_sex\_prediction\_to\_pheno.csv
+
+- 12\_pvalueMat\_sex\_chr.csv
+
+- 12\_pvalueMat\_autosomal.csv
+
+- 12\_Noob\_beta\_matrix\_sex\_chr.csv  Beta values from CpGs at sex chromosomes; rows - CpGs, columns - samples
+
+- 13\_beta\_values.csv Beta values from autosomal CpGs before BMIQ; rows - CpGs, columns - samples
+
+- 13\_bmiqed\_beta\_values.csv Beta values from autosomal CpGs after BMIQ; rows - CpGs, columns - samples)
+
 
 # Individual datasets
 
