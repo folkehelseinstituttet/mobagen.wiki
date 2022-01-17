@@ -7,6 +7,7 @@ This page contains a history and to a certain degree a road map on
 - [Status](#status)
 - [Changelog](#changelog)
     - [January 2022](#january-2022)
+        - [QC plots (pilot) updated with public plots](#qc-plots-pilot-updated-with-public-plots)
         - [QC-result pilot updated](#qc-result-pilot-updated)
         - [met006 - confirmed correct idat files](#met006---confirmed-correct-idat-files)
         - [met006 - updated raw-data](#met006---updated-raw-data)
@@ -35,6 +36,10 @@ This page contains a history and to a certain degree a road map on
 TSD p229methylation only contains raw data-set, and only for some of the sets.
 # Changelog
 ## January 2022
+
+### QC plots (pilot) updated with public plots
+2022.01.17
+See link under [plots](Methylation#plots)
 
 ### QC-result pilot updated
 2022.01.14 plots have been added. Documented on [QC results](Methylation#qc)
