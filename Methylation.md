@@ -201,7 +201,7 @@ The number of splits might be reduced in later versions of the QC.
 
 All names below are generic, but might have the set number
 (child/parent) in them. Using 3\_control\_probe\_PCA\_plot.pdf as an
-example *met004*\_**child***-02\_*3\_control\_probe\_PCA\_plot.pdf is for
+example *met004*\_**child**-*02*\_3\_control\_probe\_PCA\_plot.pdf is for
 the met004 set - a set split in child and parents. Furthermore it is
 the second batch of childs.
 
@@ -231,18 +231,12 @@ Results of the QC. More documentation to come - [CpGs](https://en.wikipedia.org/
 
 All files are prefixed by the setname and an underscore. In addition,
 they might be split in child/parent and sub-batches as previously
-described under [sensitive\_plots](#sensitive_plots)
+described under [sensitive\_plots](#sensitive_plots).
 
 Result-matrices are available as .csv and .rds
 files. .rds files are easier to work with for R users, as they are much
 faster to load into R and already in the correct format in terms of
 colnames and rownames.
-
-Example that might be removed: 
-The .csv
-files can be loaded into R with the following command: data =
-read.table("{analysis_name}_12_Noob_beta_matrix_sex_chr.csv", sep =
-",", header = TRUE, row.names = 1, check.names = FALSE)
 
 - 2\_probes\_removed.csv 2 column matrix of CpG-ids removed and why:
   "cross_hybridizing", "polymorphic" (SNP influenced),
