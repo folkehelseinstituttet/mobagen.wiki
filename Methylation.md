@@ -30,18 +30,24 @@
 <!-- markdown-toc end -->
 
 # Introduction
-This page is about methylation data found on p229methylation/data/durable/Datasets on TSD.
-As of September 2020 the data is neither complete nor in it's final
-form, the same disclaimers exists as for the corresponding GWAS data in [MoBa Genetics
-1.5](MoBaGenetics1.5)
+This page is about methylation data found on
+p229methylation/data/durable/Datasets on TSD.  The data is neither
+complete nor in it's final form, the same disclaimers exists as for
+the corresponding GWAS data in [MoBa Genetics 1.5](MoBaGenetics1.5).
 
-We currently (October 2021) work on publishing raw data for the sets
-described below, and hope to have published QC versions of these sets within the year.
+However, as of 2022.2.4 we have share all the methylation data we have
+returned as well as a QC'ed set.
 
-Data will be available on 
-TSD infrastructure and contracts forces us to wait. Furthermore, our
-main effort has been put in GWAS data. We expect at least Methylation
-raw data to be published before end of 2021.
+Data is available on TSD infrastructure. 
+
+## WARNING. PLEASE READ
+(... and excuse the caps-lock. But this is really important).
+
+The NIPH has an obligation to remove all data (including methylation
+data) from MoBa participants that have withdrawn their consent. This
+means that raw-data and QC'ed data from individuals might be removed
+from TSD with no or very short warning.
+
 
 ## DISCLAIMERS
 We have not completely decided what the final 'product' is - this
