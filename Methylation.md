@@ -140,9 +140,14 @@ from. This information comes from the NIPH biobank. The are found
 under the idats directory described above.
 
 ## QC 
-(Warning! This section is still being discussed - it is published here in order
-to facilitate discussion. Think of it as a (very light) RFC.)
 
+As mentioned below, some of the larger sets have been split into
+smaller sets. In a future version, we anticipate to merge results into
+larger files. However, having smaller files is not necessary bad: The
+result files are of such size that unless you have very much memory,
+you will not be able to handle them efficiently.
+
+Feel free to merge them yourself if you want.
 
 ### input
 The yaml-files found here document various parameters used during the QC like, QC thresholds and
