@@ -167,9 +167,8 @@ All plots are found the set/QC directory. As for the idat-files there
 might be an extra directory layers for sets that have both child and
 parent individuals.
 
-There are two kind of plots: sensitive and non-sensitive. 
-The directories contains plots produced during the QC. These are
-(prefixed with the setname ...). A [subset of these
+There are two kind of plots: sensitive and non-sensitive.  The
+directories contains plots produced during the QC. A [subset of these
 plots](https://github.com/folkehelseinstituttet/mobagen/tree/master/Methylation/Datasets)
 (those without sample-info) are currently (January 2022) piloted for
 browsing on a public github project. The rest are only available for
@@ -177,7 +176,9 @@ those having been granted access to the data itself.
 
 
 #### sensitive\_plots
-These are plots with one plot for each individual in the set (possibly split in child and parent as mentioned above). Subdirectories are 
+These are plots with one .jpeg plot for each individual in the set
+(possibly split in child and parent as mentioned
+above). Subdirectories are
 
 - 3\_boxplots boxplot of log2()-values from
   intensity measures from control probes for each sample
@@ -199,9 +200,10 @@ and this is reflected on both the results (see below) and the plots.
 The number of splits might be reduced in later versions of the QC.
 
 All names below are generic, but might have the set number
-(child/parent) in them. Using  3\_control\_probe\_PCA\_plot.pdf as an example
-**met004\_child-02\_**3\_control\_probe\_PCA\_plot.pdf is for the
-met004 set - a set split in child and parents. Furthermore it is the second batch of childs.
+(child/parent) in them. Using 3\_control\_probe\_PCA\_plot.pdf as an
+example *met004*\_**child***-02\_*3\_control\_probe\_PCA\_plot.pdf is for
+the met004 set - a set split in child and parents. Furthermore it is
+the second batch of childs.
 
 The plots found are
 
