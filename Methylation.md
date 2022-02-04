@@ -14,6 +14,8 @@
     - [QC](#qc)
         - [input](#input)
         - [plots](#plots)
+            - [sensitive\_plots](#sensitive_plots)
+            - [plots](#plots-1)
         - [results](#results)
 - [Individual datasets](#individual-datasets)
     - [met001 (only idat files)](#met001-only-idat-files)
@@ -141,6 +143,7 @@ under the idats directory described above.
 (Warning! This section is still being discussed - it is published here in order
 to facilitate discussion. Think of it as a (very light) RFC.)
 
+
 ### input
 The yaml-files found here document various parameters used during the QC like, QC thresholds and
 methylation-chip used.
@@ -160,22 +163,50 @@ removed due to poor quality/density. These samples still exist in the
 <Pointers to the QC documentation will be added here>
 
 ### plots
-The directory contains plots produced during the QC. These are
+All plots are found the set/QC directory. As for the idat-files there
+might be an extra directory layers for sets that have both child and
+parent individuals.
+
+There are two kind of plots: sensitive and non-sensitive. 
+The directories contains plots produced during the QC. These are
 (prefixed with the setname ...). A [subset of these
 plots](https://github.com/folkehelseinstituttet/mobagen/tree/master/Methylation/Datasets)
 (those without sample-info) are currently (January 2022) piloted for
 browsing on a public github project. The rest are only available for
 those having been granted access to the data itself.
 
-- 3\_boxplot\_control\_probes.pdf boxplot of log2()-values from
+
+#### sensitive\_plots
+These are plots with one plot for each individual in the set (possibly split in child and parent as mentioned above). Subdirectories are 
+
+- 3\_boxplots boxplot of log2()-values from
   intensity measures from control probes for each sample
+
+- 6\_density\_plots genomewide density from RAW
+  methylation values compared to after ssNoob is applied. Estimated
+  from a random (set.seed) selection of 50000 CpGs.
+
+- 14\_density\_plots Similar to
+  6\_density\_plots, but with genomewide density
+  after BMIQ is applied as well
+
+
+(more documentation to come)
+
+#### plots
+Due to current limitations, large sets have been split into smaller batches
+and this is reflected on both the results (see below) and the plots.
+The number of splits might be reduced in later versions of the QC.
+
+All names below are generic, but might have the set number
+(child/parent) in them. Using  3\_control\_probe\_PCA\_plot.pdf as an example
+**met004\_child-02\_**3\_control\_probe\_PCA\_plot.pdf is for the
+met004 set - a set split in child and parents. Furthermore it is the second batch of childs.
+
+The plots found are
 
 - 3\_control\_probe\_PCA\_plot.pdf PC2 against PC1 from PCA of
   log2()-values from intensity measures from control probe
-
-- 6\_rgSet\_vs\_Noob\_density\_plots.pdf genomewide density from RAW
-  methylation values compared to after ssNoob is applied. Estimated
-  from a random (set.seed) selection of 50000 CpGs.
 
 - 8\_qc\_plot.pdf minfi qc plot - median intensity from methylated vs
   unmethylated intensities. A mean of these being less than 10.5
@@ -183,10 +214,6 @@ those having been granted access to the data itself.
 
 - 11\_sex\_plot.pdf The median intensity signal from chromosome Y
   probes against X probes, indicating Male or Female
-
-- 14\_BMIQ\_density\_plots.pdf Similar to
-  6\_rgSet\_vs\_Noob_density\_plots.pdf, but with genomewide density
-  after BMIQ is applied as well
 
 - 15\_histogram\_of\_differences.pdf Comparison of RAW vs ssNoob
   methylation values. The difference of the two matrices are
@@ -200,10 +227,12 @@ those having been granted access to the data itself.
 ### results
 Results of the QC. More documentation to come - [CpGs](https://en.wikipedia.org/wiki/CpG_site) 
 
-All files are prefixed by the setname and an underscore.
+All files are prefixed by the setname and an underscore. In addition,
+they might be split in child/parent and sub-batches as previously
+described under [sensitive\_plots](#sensitive_plots)
 
-The exact same matrices will probably also be available as .rds
-files. These are easier to work with for R users, as they are much
+Result-matrices are available as .csv and .rds
+files. .rds files are easier to work with for R users, as they are much
 faster to load into R and already in the correct format in terms of
 colnames and rownames.
 
