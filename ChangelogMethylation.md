@@ -6,6 +6,8 @@ This page contains a history and to a certain degree a road map on
 
 - [Status](#status)
 - [Changelog](#changelog)
+    - [February 2022](#february-2022)
+        - [QC published (first pass?)](#qc-published-first-pass)
     - [January 2022](#january-2022)
         - [QC plots (pilot) updated with public plots](#qc-plots-pilot-updated-with-public-plots)
         - [QC-result pilot updated](#qc-result-pilot-updated)
@@ -35,6 +37,18 @@ This page contains a history and to a certain degree a road map on
 # Status
 TSD p229methylation only contains raw data-set, and only for some of the sets.
 # Changelog
+
+## February 2022
+### QC published (first pass?)
+5.2.2022 The totality of the QC was published to TSD, as well as some
+updates on the official [methylation](Methylation) documentation.
+
+There still can be changes to the data/structure - for example there
+are certain results files that only exist in .rds format. Also note
+the warning about the fact that soon some participants that have
+recently withdrawn from MoBa will have their methylation data remove
+from p22Methylation.
+
 ## January 2022
 
 ### QC plots (pilot) updated with public plots
