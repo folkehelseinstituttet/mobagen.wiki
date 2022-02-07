@@ -188,8 +188,16 @@ those having been granted access to the data itself.
 
 #### sensitive\_plots
 These are plots with one .jpeg plot for each individual in the set
-(possibly split in child and parent as mentioned
-above). Subdirectories are
+(possibly split in child and parent as mentioned above). The QC does
+remove certain samples as it moves forward (starting with elements
+removed manually in step 3 and documented on
+\*\_manual\_remove\_samples\_bad\_density.txt on the input directory (see above)).
+
+Removed samples are documented under *results* sub-directory (see
+below) - meaning that the number of plots found will gradually
+decrease.
+
+Subdirectories are
 
 - 3\_boxplots boxplot of log2()-values from
   intensity measures from control probes for each sample
@@ -202,8 +210,6 @@ above). Subdirectories are
   6\_density\_plots, but with genomewide density
   after BMIQ is applied as well
 
-
-(more documentation to come)
 
 #### plots
 Due to current limitations, large sets have been split into smaller batches
@@ -253,6 +259,11 @@ colnames and rownames.
   "cross_hybridizing", "polymorphic" (SNP influenced),
   "high\_detection\_p"
 
+- 2\_SNP\_Betas.rds Matrix of beta values for the 65 (450k) or 60 (EPIC)
+SNPs on the array. Rows - rs id, column - samples
+
+- 3\_control\_probe\_PCA.rds  The PCA object of PCA analysis from control probes
+
 - 4\_bisulphite\_conversions.csv The calculated bisulphite conversion
   rate for each sample
 
@@ -276,11 +287,10 @@ detection p value for more than the give proportion of samples
 
 - 9\_estimated\_cell\_proportions.csv Matrix with samples as rows and
 cell type proportions estimated as columns)
-11\_added\_sex\_prediction\_to\_pheno.csv (Sample sheet data with
+
+- 11\_added\_sex\_prediction\_to\_pheno.csv (Sample sheet data with
 additional columns for predicted sex, median intensity across Y
 chromosome probes, and median intenisty across X chromosome probes
-
-- 11\_added\_sex\_prediction\_to\_pheno.csv
 
 - 12\_pvalueMat\_sex\_chr.csv
 
