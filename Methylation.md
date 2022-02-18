@@ -2,6 +2,7 @@
 **Table of Contents**
 
 - [Introduction](#introduction)
+    - [WARNING. PLEASE READ](#warning-please-read)
     - [DISCLAIMERS](#disclaimers)
     - [Changelog](#changelog)
     - [Naming conventions and historical comments](#naming-conventions-and-historical-comments)
@@ -47,6 +48,8 @@ The NIPH has an obligation to remove all data (including methylation
 data) from MoBa participants that have withdrawn their consent. This
 means that raw-data and QC'ed data from individuals might be removed
 from TSD with no or very short warning.
+
+See more details on the [withdrawal](withdrawal) page. 
 
 
 ## DISCLAIMERS
