@@ -25,30 +25,36 @@ deleted?](#what-samples-have-beenwill-be-deleted)
 
 # Sample deletion
 ## Methylation
-### What do you delete
+### What do we delete
 
 When we delete samples we delete:
-- Idats files
+- Idat files
 - References to idat-files in samplesheets
+- All results using/containing the samples
 
-Furthermore, the QC is rerun. The effect of this is that the sample
-will not contribute to the [QC results](Methylation#qc). Therefore no
-data on or including the sample will found under the result directories.
+We rerun QC on the pruned dataset. The effect of this is that the
+samples deleted will not contribute to the [QC
+results](Methylation#qc). Therefore no data on or including the sample
+will found under the result directories.
 
 
 ### What samples have been/will be deleted?
 
-You will find one or more files on directories called *withdrawal*
-under Methylation/Datasets. You will find file(s) here with
+You will find one or more files on a directories called
+*Methylation/Datasets/withdrawal*. Here you will find file(s) with
 *sentrixList* as part of their name, possibly with a date. The files
 contain samples (identified by SentrixId) from individuals that have
 asked to have their data deleted from MoBa.
 
 The script *findIdats.sh* that can be run under linux and will look
-through all idat-files and show what data are to be deleted
-soon. If the script does not produce a list, the data has already been
-delete. (The script only show the 'green' idats. Results contain the
-path to the file so you can see what set it is part of)
+through all idat-files and show what data are to be deleted soon (or
+already has been deleted - of the script does not produce a list, the
+data has already been delete).  
+
+To reduce output and facilitate
+counting, the script only outputs the 'green' idats - however the
+'red' counterpart will be deleted as well . Results contain the path
+to the file so you can see what set it is part of)
 
 
 
