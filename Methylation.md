@@ -104,6 +104,7 @@ They are organized by batches named met*nnn*. This section is about info valid o
 
 You will also find a directory MetCommon  with some data common for all sets. 
 
+A file called md5 contains md5 checksums of the files in each dataset.
 
 ## raw-data
 These data are almost as delivered by the lab that processed the
