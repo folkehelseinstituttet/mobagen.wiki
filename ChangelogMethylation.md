@@ -7,7 +7,8 @@ This page contains a history and to a certain degree a road map on
 - [Status](#status)
 - [Changelog](#changelog)
     - [February 2022](#february-2022)
-        - [QC published (first pass?)](#qc-published-first-pass)
+        - [Sample delete and new QC](#sample-delete-and-new-qc)
+        - [QC published](#qc-published)
     - [January 2022](#january-2022)
         - [QC plots (pilot) updated with public plots](#qc-plots-pilot-updated-with-public-plots)
         - [QC-result pilot updated](#qc-result-pilot-updated)
@@ -39,7 +40,27 @@ TSD p229methylation only contains raw data-set, and only for some of the sets.
 # Changelog
 
 ## February 2022
-### QC published (first pass?)
+
+### Sample delete and new QC
+22.2.2022 The official [methylation](Methylation) documentation has
+been updated, and a brand new page [withdrawal](withdrawal) is present
+in the documentation.
+
+Together these describes how the methylation directories will be
+cleaned up as participant ask for their data to be deleted.
+
+Also, the first batch of deletion has started, and within a few days,
+a new data-set will replace the existing. A full QC has been run on
+the data where 14 samples have been deleted. For various reasons we
+lack the sentrixID for 12 more samples (belonging to met001 and
+met002). These will be deleted as soon as we can track down their IDs.
+
+Furthermore, the documentations now shows you what samples have or are
+known to be deleted. If you have analysis that not yet have started,
+then you are obliged to delete these samples yourself.
+
+
+### QC published
 5.2.2022 The totality of the QC was published to TSD, as well as some
 updates on the official [methylation](Methylation) documentation.
 
