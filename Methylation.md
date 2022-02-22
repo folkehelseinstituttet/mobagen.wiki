@@ -104,7 +104,11 @@ They are organized by batches named met*nnn*. This section is about info valid o
 
 You will also find a directory MetCommon  with some data common for all sets. 
 
-A file called md5 contains md5 checksums of the files in each dataset.
+## adm
+These are various administrative files. 
+- md5.yymmdd contains md5 checksums for all files on a given date. The
+  content will change slightly through the dates due to samples being
+  removed due to participants [withdrawing](withdrawal) from the cohort. 
 
 ## raw-data
 These data are almost as delivered by the lab that processed the
