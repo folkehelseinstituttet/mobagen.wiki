@@ -16,6 +16,8 @@
             - [idat files](#idat-files)
             - [bedset files](#bedset-files)
     - [Individual datasets](#individual-datasets)
+        - [snp001](#snp001)
+        - [snp002-012 not documented yet](#snp002-012-not-documented-yet)
         - [snp013](#snp013)
         - [snp015](#snp015)
             - [snp015a](#snp015a)
@@ -245,8 +247,32 @@ creation time.
 The individual sets might together contain more sample than the merged
 set (see above) due to duplicates.
 
-### snp013
+### snp001
 * NIPH reference of the project: PDB1382
+* NIPH Biobankretrieval id 581, 582, 583, 584, 585, 586, 588, 589, 590, 591, 592
+* Project lead:Pål R. Njølstad
+* Processed by lab: NTNU Genomics Core Facility, Trondheim, Norway
+* Chip used: Illumina GSAMDv1.0 (aka. Global Screening Array MD v.1.0).
+* Date scanned: 2017 
+* Number of samples: 18973
+
+This set is also part of [MoBaGenetics 1.0](MoBaGenetics1.0), and was
+there part of a set previously called _Harvest_ . snp002 and snp003 are
+also from _Harvest_. We here represent them as three sets since these
+data need to be QC'ed individually due to chip/batch effects.
+
+Historically, a batch effect in GSAMDv1.0 analysed samples in
+_Harvest_ caused to subsets, one called good (snp001) and one called
+bad (snp002). Neither was good or bad - they where just different.
+
+The directory structure might be changed later (see [Important
+warning](#important-warning))
+
+
+### snp002-012 not documented yet
+
+### snp013
+* NIPH reference of the project: PDB315
 * NIPH Biobankretrieval ids 875 876
 * Project lead: Ted Reichborn-Kjennerud
 * Processed by lab: DeCODE genetics, Island
