@@ -183,9 +183,6 @@ These data are almost as delivered by the lab that processed the
 underlying biological material. We might have done some minor renaming
 in order to protect/standardize IDs. 
 
-We will later try to harmonize the names of files/directories, but as
-of Januar 2021 we use the raw structure delivered by the lab.
-
 If you want to do your own QC or verify what has been done, here is
 the place to look. The MoBa Genetics team will not be able to help you
 with this, but you can of course use the slack channel to discuss this
@@ -227,21 +224,24 @@ If we have them, cluster files (often .egt) and manifest (often
 #### bedset files
 Bedset are suitable for analysis with programs like `plink`.
 
-Bedsets use sentrixID as both sample and family id.  In rare cases, there
-can be several bedsets for a set, with non-overlapping samples (and
-that is when the standard name is not used)
-
-We have not tampered with the data - they are delivered as the analzying lab did.
-The sole exception is changing the sample and
-family ID so they all used sentrixIs. 
-Additional fields,  like sex and pedigree will be as the lab/project returned them to the NIPH.
-
-You will always find .bed, .bim and .fam files. In addition a .log file will
-often be present, showing when the set was generated.
-
 The bedsets will normally be called snp*nnn*.bed/bin/fam/log. The
 logfile will contain traces of what the files were called at the
 creation time.
+
+You will always find .bed, .bim and .fam files. In addition a .log
+file might be present, showing when the set was generated.
+
+
+Raw data bedsets use sentrixID as both sample and family id.  In rare
+cases, there can be several bedsets for a set, with non-overlapping
+samples (and that is when the standard name is not used)
+
+We have not tampered with the data - they are delivered as the
+analzying lab did.  The sole exception is changing the sample and
+family ID so they all used sentrix_Ids.  Additional fields, like sex
+and pedigree will be as the lab/project returned them to the
+NIPH. (For data-sets earlier part of MoBaGenetics 1.0 this might not be
+completely true).
 
 ## Individual datasets
 The individual sets might together contain more sample than the merged
