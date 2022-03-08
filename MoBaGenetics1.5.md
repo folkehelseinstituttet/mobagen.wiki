@@ -17,7 +17,9 @@
             - [bedset files](#bedset-files)
     - [Individual datasets](#individual-datasets)
         - [snp001](#snp001)
-        - [snp002-012 not documented yet](#snp002-012-not-documented-yet)
+        - [snp002](#snp002)
+        - [snp003](#snp003)
+        - [snp004-012 not documented yet](#snp004-012-not-documented-yet)
         - [snp013](#snp013)
         - [snp015](#snp015)
             - [snp015a](#snp015a)
@@ -248,12 +250,12 @@ The individual sets might together contain more sample than the merged
 set (see above) due to duplicates.
 
 ### snp001
-* NIPH reference of the project: PDB1382
+* NIPH reference of the project: PDB315
 * NIPH Biobankretrieval id 581, 582, 583, 584, 585, 586, 588, 589, 590, 591, 592
 * Project lead:Pål R. Njølstad
 * Processed by lab: NTNU Genomics Core Facility, Trondheim, Norway
 * Chip used: [Illumina HumanCoreExome12v1.1](https://support.illumina.com/downloads/humancoreexome-12v1-1_product_support_files.html)
-* Date scanned: 2017 
+* Date scanned: 2014?
 * Number of samples: 18972
 
 This set is also part of [MoBaGenetics 1.0](MoBaGenetics1.0), and was
@@ -269,8 +271,48 @@ bad (snp002). Neither was good or bad - they where just different.
 The directory structure might be changed later (see [Important
 warning](#important-warning))
 
+### snp002
+* NIPH reference of the project: PDB315
+* NIPH Biobankretrieval id 586, 588, 589, 590, 591
+* Project lead:Pål R. Njølstad
+* Processed by lab: NTNU Genomics Core Facility, Trondheim, Norway
+* Chip used: [Illumina HumanCoreExome12v1.1](https://support.illumina.com/downloads/humancoreexome-12v1-1_product_support_files.html)
+* Date scanned: 2014? 
+* Number of samples: 1692
 
-### snp002-012 not documented yet
+This set is also part of [MoBaGenetics 1.0](MoBaGenetics1.0), and was
+there part of a set previously called _Harvest_ . snp001 (different
+batch) and snp003 (different chip) are also from _Harvest_. We here
+represent them as three sets since these data need to be QC'ed
+individually due to chip/batch effects.
+
+Historically, a batch effect in the HumanCoreExome12v1.1 analyzed samples in 
+_Harvest_ caused two subsets. One was called good (snp001) and one called
+bad (snp002). Neither was good or bad - they where just different.
+
+The directory structure might be changed later (see [Important
+warning](#important-warning))
+
+### snp003
+* NIPH reference of the project: PDB1438
+* NIPH Biobankretrieval id 630, 631
+* Project lead: Per Magnus
+* Processed by lab: NTNU Genomics Core Facility, Trondheim, Norway
+* Chip used: [Illumina HumanCoreExome24v1.0](https://support.illumina.com/downloads/humancoreexome-24-v1-0-product-files.html)
+* Date scanned: 2015? 
+* Number of samples: 12874
+
+This set is also part of [MoBaGenetics 1.0](MoBaGenetics1.0), and was
+there part of a set previously called _Harvest_ . snp001 and snp002
+(different chip) are also from _Harvest_. We here represent them as
+three sets since these data need to be QC'ed individually due to
+chip/batch effects.
+
+The directory structure might be changed later (see [Important
+warning](#important-warning))
+
+
+### snp004-012 not documented yet
 
 ### snp013
 * NIPH reference of the project: PDB315
