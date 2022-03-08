@@ -268,6 +268,10 @@ Historically, a batch effect in the HumanCoreExome12v1.1 analyzed samples in
 _Harvest_ caused two subsets. One was called good (snp001) and one called
 bad (snp002). Neither was good or bad - they where just different.
 
+For more info on selection criteria and original financing, see
+[projects that have contributed to MoBa
+Genetics](Projects-that-have-contributed-to-MoBa-Genetics##harvest-pdb-1438-315-1438magnusharvest24-and-315njølstadharvest12)
+
 The directory structure might be changed later (see [Important
 warning](#important-warning))
 
@@ -290,6 +294,11 @@ Historically, a batch effect in the HumanCoreExome12v1.1 analyzed samples in
 _Harvest_ caused two subsets. One was called good (snp001) and one called
 bad (snp002). Neither was good or bad - they where just different.
 
+For more info on selection criteria and original financing, see
+[projects that have contributed to MoBa
+Genetics](Projects-that-have-contributed-to-MoBa-Genetics##harvest-pdb-1438-315-1438magnusharvest24-and-315njølstadharvest12)
+
+
 The directory structure might be changed later (see [Important
 warning](#important-warning))
 
@@ -307,6 +316,11 @@ there part of a set previously called _Harvest_ . snp001 and snp002
 (different chip) are also from _Harvest_. We here represent them as
 three sets since these data need to be QC'ed individually due to
 chip/batch effects.
+
+For more info on selection criteria and original financing, see
+[projects that have contributed to MoBa
+Genetics](Projects-that-have-contributed-to-MoBa-Genetics##harvest-pdb-1438-315-1438magnusharvest24-and-315njølstadharvest12)
+
 
 The directory structure might be changed later (see [Important
 warning](#important-warning))
