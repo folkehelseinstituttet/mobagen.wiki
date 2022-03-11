@@ -6,6 +6,8 @@ This page contains a history and to a certain degree a road map on
 
 - [Status](#status)
 - [Changelog](#changelog)
+    - [March 2022](#march-2022)
+        - [snpArray update](#snparray-update)
     - [August 2021](#august-2021)
     - [June 2021](#june-2021)
         - [snp015a/b](#snp015ab)
@@ -26,6 +28,26 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 [individual datasets](MobaGenetics1.5#individual-datasets) for more details.
 
 # Changelog
+
+## March 2022
+### snpArray update
+11.03.2022 Until now, MoBaGenetics 1.0 files were not found on the
+[MoBaGenetics 1.5](MoBaGenetics1.5) directory. Gradually, we are
+including these - and rather recently
+[snp001](MoBaGenetics1.5#snp001), snp002 and snp003 have been
+added. This will continue until the totality of all raw-data sets have
+been published.  
+
+There still might be some changes in the directory
+structure - some of these sets contain more than 50000 samples - so
+for now many idats-directories contain subdirectories but not always
+following the same pattern.
+
+Also note that while MoBaGenetics 1.0 only consisted of datasets that
+made it to the merged set, MoBaGenetics will have snp\* sets that will
+not be part of the for now almost mythical to-be-QC'ed set.
+
+
 
 ## August 2021
 10.08.21 [snp013](MobaGenetics1.5#snp013) is uploaded. This is a
