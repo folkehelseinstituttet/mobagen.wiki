@@ -7,6 +7,7 @@ This page contains a history and to a certain degree a road map on
 - [Status](#status)
 - [Changelog](#changelog)
     - [March 2022](#march-2022)
+        - [Various QC related MobaGenetics 1.0 files uploaded](#various-qc-related-mobagenetics-10-files-uploaded)
         - [snpArray update](#snparray-update)
     - [August 2021](#august-2021)
     - [June 2021](#june-2021)
@@ -30,6 +31,19 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 # Changelog
 
 ## March 2022
+
+### Various QC related MobaGenetics 1.0 files uploaded
+29.03.2022 Yes, this is not 1.5, but we had requests for these files,
+so they have been added to version 1.0. These are mainly flaglist,
+that show what part of the QC samples/markers were removed.
+
+The [MoBaGenetics1.0](MoBaGenetics1.0) has been updated accordingly.
+The MERGEd set contain some extra pedigree info on the "ethnic core",
+pca plots and markerlists.
+
+
+
+
 ### snpArray update
 11.03.2022 Until now, MoBaGenetics 1.0 files were not found on the
 [MoBaGenetics 1.5](MoBaGenetics1.5) directory. Gradually, we are
@@ -46,7 +60,6 @@ following the same pattern.
 Also note that while MoBaGenetics 1.0 only consisted of datasets that
 made it to the merged set, MoBaGenetics will have snp\* sets that will
 not be part of the for now almost mythical to-be-QC'ed set.
-
 
 
 ## August 2021

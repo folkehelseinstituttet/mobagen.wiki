@@ -5,9 +5,10 @@
     - [Disclaimer](#disclaimer)
     - [MERGEd data-set](#merged-data-set)
     - [Individual data-sets](#individual-data-sets)
-        - [raw-data](#raw-data)
-        - [imputed](#imputed)
         - [docs](#docs)
+        - [data/raw-data](#dataraw-data)
+        - [flag-list](#flag-list)
+        - [data/imputed](#dataimputed)
 - [Quality control (QC)](#quality-control-qc)
     - [Pre-phasing and imputation](#pre-phasing-and-imputation)
     - [Minor changes](#minor-changes)
@@ -15,7 +16,7 @@
         - [Information score](#information-score)
     - [Overlapping samples](#overlapping-samples)
     - [Rare variants](#rare-variants)
-- [Older set - MoBa\_harvest](#older-set---mobaharvest)
+- [Older set - MoBa\_harvest](#older-set---moba_harvest)
 
 <!-- markdown-toc end -->
 
@@ -60,16 +61,25 @@ All SNP reference locations are from GRCh37.
 
 Sub-directories are
 
-* plink: bedsets suitable for use with
+- plink: bedsets suitable for use with
   [plink](https://www.cog-genomics.org/plink/) and the source for the
   other data. These are simply the concatenations of all the bedset/plink files described under [Individual data-sets](#individual-data-sets)
-* vcf: imputed data . See details on [Information score](#information-score) below
-* bgen: Plink2 generated bgen 1.2 files 
-* markerinfo: info on the markers but split in all data-sets (and
+- vcf: imputed data . See details on [Information score](#information-score) below
+- bgen: Plink2 generated bgen 1.2 files 
+- markerinfo: info on the markers but split in all data-sets (and
   sub-data-sets of these). This is of great help to find what sets had
   what markers. Refer to the section on the [individual
   data-sets](Projects-that-have-contributed-to-MoBa-Genetics) for more
   info.
+- aux is a subdirectory with auxiliary files
+  - flaglist-merged is a flaglist related to the merging process
+  - pedigree contains ethnic core samples and why segments used to identify them
+  - markerinfo contains info on markers in the merged set
+  - recode-files-all-prefullinference has probably little value but was (probably?) used to recode ids/parents. 
+  - pca are plots produced during QC
+  
+  
+  
 
 
 ## Individual data-sets
@@ -111,6 +121,10 @@ channel to discuss this with other members of the community.
 There are be two types of files here:
 * Bedset suitable for analysis with programs like `plink` (directory plink)
 * idat files - the idat directory contains raw data (.idat)  files as well as samplesheets
+
+### flag-list
+Contains info on what samples have passed/failed what stages of the
+QC. Steps are described in the docs directory described above.
 
 
 ### data/imputed
