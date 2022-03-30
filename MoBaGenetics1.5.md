@@ -19,7 +19,9 @@
         - [snp001](#snp001)
         - [snp002](#snp002)
         - [snp003](#snp003)
-        - [snp004-012 not documented yet](#snp004-012-not-documented-yet)
+        - [snp004-006](#snp004-006)
+        - [snp007](#snp007)
+        - [snp008-012 not documented yet](#snp008-012-not-documented-yet)
         - [snp013](#snp013)
         - [snp015](#snp015)
             - [snp015a](#snp015a)
@@ -321,12 +323,34 @@ For more info on selection criteria and original financing, see
 [projects that have contributed to MoBa
 Genetics](Projects-that-have-contributed-to-MoBa-Genetics##harvest-pdb-1438-315-1438magnusharvest24-and-315njølstadharvest12)
 
+The directory structure might be changed later (see [Important
+warning](#important-warning))
+
+### snp004-006
+These are placeholders for either a) empty sets b) very old sets that
+are hard to figure out. They were not part of MobaGenetics 1.0
+
+### snp007
+* NIPH reference of the project: PDB1479
+* NIPH Biobankretrieval ids 654
+* Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
+* Processed by lab: DeCODE genetics, Island
+* Chip used: Illumina HumanOmniExpress-24v1.0.
+* Date scanned: 2014?
+* Number of samples: 2983
+
+The set was previously known as Norment Jan15.  All individuals are
+unrelated parents used as controls for a separate project in January
+of 2015.The only exclusion criteria was samples from a plural birth
+pregnancy.
+
+idat-files are found in sub-directories of idats/ matching the
+sentrix_id.
 
 The directory structure might be changed later (see [Important
 warning](#important-warning))
 
-
-### snp004-012 not documented yet
+### snp008-012 not documented yet
 
 ### snp013
 * NIPH reference of the project: PDB315
@@ -337,25 +361,25 @@ warning](#important-warning))
 * Date scanned: 18.01.2018 - 19.01.2018
 * Number of samples: 2426
 
-There was a lot of logistic problems while receiving these data, and
+There were a lot of logistic problems while receiving these data, and
 certain valuable information like well-positions of the idat-files
 seem to be lost.
 
 idat-files are found in sub-directories of idats/ matching the
 sentrix-id.  However, for some reason, the sentrix positions were
 delivered in lower case letters (such as r01c01). In the sample
-sheet-file (sampleSheet_snp013.csv) this is visible by the
+sheet-file (sampleSheet\_snp013.csv) this is visible by the
 sample\_name being in uppercase (202034770033\_R01C01), while the
 sentrix position (r01c01) matches the actual directory/file name.
 
-The samplesheet_snp013.csv also contains 76 samples that were not
+The samplesheet\_snp013.csv also contains 76 samples that were not
 analyzed due to too low DNA concentration.
 
-bedset are found in the same bedset/ directory. The sample/family IDs
+bedset  are found in the same bedset/ directory. The sample/family IDs
 are just as other sets: Upper case sentrix IDs.
 
 The directory structure might be changed later (see [Important
-warning](#important-warning))
+-warning](#important-warning))
 
 
 
