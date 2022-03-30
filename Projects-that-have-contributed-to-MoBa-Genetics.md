@@ -12,10 +12,10 @@ about the data-files it contains. A corresponding page describes [nitty-gritty d
     - [ROTTERDAM1 (PDB 315) - 315/Njølstad/ROTTERDAM1](#rotterdam1-pdb-315---315njølstadrotterdam1)
     - [ROTTERDAM2 (PDB 315) 315/Njølstad/ROTTERDAM2](#rotterdam2-pdb-315-315njølstadrotterdam2)
     - [NORMENT1 (PDB 1479)](#norment1-pdb-1479)
-        - [FEB18 (PDB 1479) 1479/Andreassen/NORMENT-FEB18](#feb18-pdb-1479-1479andreassennorment-feb18)
-        - [MAY16 (PDB 1479)1479/Andreassen/NORMENT-MAY16](#may16-pdb-14791479andreassennorment-may16)
-        - [JUN15 (PDB 1479) 1479/Andreassen/NORMENT-JUN15](#jun15-pdb-1479-1479andreassennorment-jun15)
         - [JAN15 (PDB 1479) 1479/Andreassen/NORMENT-JAN15](#jan15-pdb-1479-1479andreassennorment-jan15)
+        - [JUN15 (PDB 1479) 1479/Andreassen/NORMENT-JUN15](#jun15-pdb-1479-1479andreassennorment-jun15)
+        - [MAY16 (PDB 1479)1479/Andreassen/NORMENT-MAY16](#may16-pdb-14791479andreassennorment-may16)
+        - [FEB18 (PDB 1479) 1479/Andreassen/NORMENT-FEB18](#feb18-pdb-1479-1479andreassennorment-feb18)
     - [TED (PDB 1382) 1382/Reichborn-Kjennerud/ADHD](#ted-pdb-1382-1382reichborn-kjennerudadhd)
         - [Selection criterias for samples in TED](#selection-criterias-for-samples-in-ted)
             - [Group A (ADHD child cases)](#group-a-adhd-child-cases)
@@ -100,12 +100,18 @@ Harvest, Rotterdam1, Rotterdam2, MAY16 and FEB18. However, JAN15 and
 JUN15 will have overlapping samples with other projects due to their
 selection criteria.
 
-### FEB18 (PDB 1479) 1479/Andreassen/NORMENT-FEB18
-Approximately 3000 triads (9000 samples) were genotyped in 2018 at
-deCODE genetics. The project used the same selection criteria as for
-Harvest except for criteria 6 (pregnancies where the mother did not
-answer the first questionnaire). Samples were genotyped using Illumina
-GSA24v1.0 with additional 50k custom SNPs added by Decode Genetics.
+### JAN15 (PDB 1479) 1479/Andreassen/NORMENT-JAN15
+Approximately 3000 unrelated parents were genotyped as controls for a
+separate project in January of 2015.The only exclusion criteria was
+samples from a plural birth pregnancy. Samples were genotyped at
+deCODE genetics, using Illumina HumanOmniExpress-24v1.0.
+
+### JUN15 (PDB 1479) 1479/Andreassen/NORMENT-JUN15
+Approximately 3000 unrelated parents were genotyped as controls for a
+separate project in June 2015. The only exclusion criteria was samples
+from a plural birth pregnancy. Samples were genotyped at deCODE
+genetics using Illumina HumanOmniExpress-24v1.0.
+
 
 ### MAY16 (PDB 1479)1479/Andreassen/NORMENT-MAY16
 Approximately 6000 triads (18 000 samples) were genotyped at deCODE
@@ -114,11 +120,13 @@ Harvest except for criteria 6 (pregnancies where the mother did not
 answer the first questionnaire). Samples were genotyped using Illumina
 InfiniumOmniExpress-24v1.2.
 
-### JUN15 (PDB 1479) 1479/Andreassen/NORMENT-JUN15
-Approximately 3000 unrelated parents were genotyped as controls for a separate project in June 2015. The only exclusion criteria was samples from a plural birth pregnancy. Samples were genotyped at deCODE genetics using Illumina HumanOmniExpress-24v1.0.
+### FEB18 (PDB 1479) 1479/Andreassen/NORMENT-FEB18
+Approximately 3000 triads (9000 samples) were genotyped in 2018 at
+deCODE genetics. The project used the same selection criteria as for
+Harvest except for criteria 6 (pregnancies where the mother did not
+answer the first questionnaire). Samples were genotyped using Illumina
+GSA24v1.0 with additional 50k custom SNPs added by Decode Genetics.
 
-### JAN15 (PDB 1479) 1479/Andreassen/NORMENT-JAN15
-Approximately 3000 unrelated parents were genotyped as controls for a separate project in January of 2015.The only exclusion criteria was samples from a plural birth pregnancy. Samples were genotyped at deCODE genetics, using Illumina HumanOmniExpress-24v1.0.
 
 ## TED (PDB 1382) 1382/Reichborn-Kjennerud/ADHD 
 Ted Reichborn-Kjennerud genotyped 5410 samples in 2016 and 2017 at
