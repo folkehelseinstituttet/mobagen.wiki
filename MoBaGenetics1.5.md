@@ -332,17 +332,24 @@ are hard to figure out. They were not part of MobaGenetics 1.0
 
 ### snp007
 * NIPH reference of the project: PDB1479
-* NIPH Biobankretrieval ids 654
+* NIPH Biobankretrieval id 654
 * Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
 * Processed by lab: DeCODE genetics, Island
 * Chip used: Illumina HumanOmniExpress-24v1.0.
 * Date scanned: 2014?
 * Number of samples: 2983
 
-The set was previously known as Norment Jan15.  All individuals are
-unrelated parents used as controls for a separate project in January
-of 2015.The only exclusion criteria was samples from a plural birth
-pregnancy.
+The set was previously known as [Norment
+Jan15](Projects-that-have-contributed-to-MoBa-Genetics#jan15-pdb-1479-1479andreassennorment-jan15).
+All individuals are unrelated parents used as controls for a separate
+project in January of 2015.The only exclusion criteria was samples
+from a plural birth pregnancy.
+
+Nitty gritty details: Note that the number of idat-files available for the
+corresponding set under MoBaGenetics 1.0 (3414) does not match the
+samples in snp007 (2983). The snp007 idat-files match the
+corresponding bedset for snp007, which is the same as the bedset
+published for Norment Jan15.
 
 idat-files are found in sub-directories of idats/ matching the
 sentrix_id.
