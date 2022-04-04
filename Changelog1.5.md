@@ -37,9 +37,14 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 ### MobaGenetics 1.0: Idatfiles removed from the Norment Jan15 set
 04.04.22 The Norment Jan15 bedset (plinkfiles) contained 2983 samples,
 while the sample sheet and idat-directories contained 3414. This has
-now been corrected.
-(Sorry for introducing 1.0 changes in the 1.5 changelog)
-...
+now been corrected. A side-effect is that the samplesheet has been
+renamed (since it had 3414 in its name).  
+
+Actually, suitable links were made to the 1.5 directory - in theory
+Windows systems could get a problem with that. Let us know and we will
+fix by creating a copy :-D
+
+(Sorry for introducing 1.0 changes in the 1.5 changelog) ...
 
 ## March 2022
 
