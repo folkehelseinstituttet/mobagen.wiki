@@ -6,6 +6,8 @@ This page contains a history and to a certain degree a road map on
 
 - [Status](#status)
 - [Changelog](#changelog)
+    - [April 2022](#april-2022)
+        - [MobaGenetics 1.0: Idatfiles removed from the Norment Jan15 set](#mobagenetics-10-idatfiles-removed-from-the-norment-jan15-set)
     - [March 2022](#march-2022)
         - [snpArray update snp007](#snparray-update-snp007)
         - [Various QC related MobaGenetics 1.0 files uploaded](#various-qc-related-mobagenetics-10-files-uploaded)
@@ -30,6 +32,14 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 [individual datasets](MobaGenetics1.5#individual-datasets) for more details.
 
 # Changelog
+
+## April 2022
+### MobaGenetics 1.0: Idatfiles removed from the Norment Jan15 set
+04.04.22 The Norment Jan15 bedset (plinkfiles) contained 2983 samples,
+while the sample sheet and idat-directories contained 3414. This has
+now been corrected.
+(Sorry for introducing 1.0 changes in the 1.5 changelog)
+...
 
 ## March 2022
 
