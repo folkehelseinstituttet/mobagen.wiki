@@ -1,30 +1,8 @@
+
+
 This page contains a history and to a certain degree a road map on
 [MoBaGenetics 1.5](MobaGenetics1.5).
 
-<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
-**Table of Contents**
-
-- [Status](#status)
-- [Changelog](#changelog)
-    - [April 2022](#april-2022)
-        - [MobaGenetics 1.0: Idatfiles removed from the Norment Jan15 set](#mobagenetics-10-idatfiles-removed-from-the-norment-jan15-set)
-    - [March 2022](#march-2022)
-        - [snpArray update snp007](#snparray-update-snp007)
-        - [Various QC related MobaGenetics 1.0 files uploaded](#various-qc-related-mobagenetics-10-files-uploaded)
-        - [snpArray update snp001-003](#snparray-update-snp001-003)
-    - [August 2021](#august-2021)
-    - [June 2021](#june-2021)
-        - [snp015a/b](#snp015ab)
-    - [May 2021](#may-2021)
-        - [snp019 -  data from University of Kiel](#snp019----data-from-university-of-kiel)
-        - [Norment2 data](#norment2-data)
-- [What to expect](#what-to-expect)
-    - [Removal of old-style naming](#removal-of-old-style-naming)
-    - [raw-files moving](#raw-files-moving)
-    - [1.0 raw-files published in 1.5 format](#10-raw-files-published-in-15-format)
-    - [Merged dataset/QC published](#merged-datasetqc-published)
-
-<!-- markdown-toc end -->
 
 # Status
 On TSD p229/mobagenetics now contains raw-data for everything that the
@@ -34,15 +12,22 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 # Changelog
 
 ## April 2022
+
+### New structure proposed for manifest files
+05.04.22
+Originally we wanted manifest files stored under the datasets, but
+since they actually are common they might be moved to a newly
+documented snpArray/Common/Manifest directory.
+
+Also it turned out that the Windows client on TSD does not understand
+unix softwlinks (just won't show them). So yesterdays Norment Jan15
+structure was remade based on snp006.c
+
 ### MobaGenetics 1.0: Idatfiles removed from the Norment Jan15 set
 04.04.22 The Norment Jan15 bedset (plinkfiles) contained 2983 samples,
 while the sample sheet and idat-directories contained 3414. This has
 now been corrected. A side-effect is that the samplesheet has been
 renamed (since it had 3414 in its name).  
-
-Actually, suitable links were made to the 1.5 directory - in theory
-Windows systems could get a problem with that. Let us know and we will
-fix by creating a copy :-D
 
 (Sorry for introducing 1.0 changes in the 1.5 changelog) ...
 
