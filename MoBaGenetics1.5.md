@@ -181,8 +181,8 @@ below, under [Individual datasets](#individual-datasets)
 
 
 If we have them, cluster files (often .egt) and manifest (often .bpm)
-will be placed on the idat directory as well. Note: Might acttally be
-moved to Common/Manifest and Common/Cluster (see above)
+will be placed on the idat directory as well. Note: Manifest files
+might actually end up in Common/Manifest (see above).
 
 #### bedset files
 Bedset are suitable for analysis with programs like `plink`.
