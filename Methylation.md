@@ -374,7 +374,8 @@ WARNING: The Sex column in the samplesheet cannot be trusted (always 1)
 * Date scanned: 2019.6.3 - 2019.7.4
 * Number of samples: 6046
 
-Sample info: Triads with (k1/k2) blood for parents, umbilical cord blood for childs
+Sample info: Triads with [k1/k2](sampleTypes) blood for parents,
+umbilical cord blood for childs
 
 ## met005 (only idat files)
 
@@ -400,7 +401,6 @@ Consists only of mothers
 * Selection criteria: 
 
 Sample info: Childs only, umbilical cord blood
-
 ## met007 (only idat files)
 * NIPH reference of the project: PDB1299/Biobankretrieval 943
 * Project title: Epigenetic effects of parcetamol during pregnancy and
@@ -423,3 +423,14 @@ Sample info: Childs only, umbilical cord blood
 * Number of samples: 3741 (?) to be checked
 
 Sample Info: Same as/see met004
+
+## met009 (under preparation)
+* NIPH reference of the project: PDB1605/Biobankretrieval 958 and 1161
+* Project lead: Nur Duale
+* Processed by lab: Life and Brain Laboratory, Bonn, Germany
+* Chip used: Illumina Infinium  Human MethylationEPIC BeadChip V1 manifest B3
+* Date scanned: 2021.07.20 - 2021.07.30
+* Number of samples: 1456
+
+Sample info: Triads with [k1/k2/m](sampleTypes) blood for parents,
+umbilical cord blood for childs
