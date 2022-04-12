@@ -13,11 +13,35 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 
 ## April 2022
 
+### met008 republished
+13.04.22 This set is actually the Norment June15 set.
+
+The bad (?) news is that the earlier warning about the changes in
+file-structure/format for 1.5 might be about to kick in...
+
+For snp008 we propose/test out a new format for the samplesheet. This
+in order to make it easier to use GenomeStudio - the previous
+samplesheets needed some tweaking.
+
+A couple of things have happened within the sampleSheet 
+ 1. Sample\_name has been renamed to Sample\_Id
+ 1. Sentrix\_ID and Sentrix\_Position have been renamed to SentrixBarcode\_A,SentrixPosition\_A
+ 1. The order of the columns have changed.
+ 
+In addition a new file, gsSamplesheet_snp008.csv is a suitable
+sampleSheet for Genome Studio if you want to process the idat-files -
+provided that you have the corresponding manifest. There is a
+possibility that the GenomeStudio version will have different headers
+than the plain version, but we will try to avoid that if possible.
+
+If this works out, we intend to (later) make sure that the directory structure for
+idat-files suits Genome Studio as well.
+
+
 ### New structure proposed for manifest files
-05.04.22
-Originally we wanted manifest files stored under the datasets, but
-since they actually are common they might be moved to a newly
-documented snpArray/Common/Manifest directory.
+05.04.22 Originally we wanted manifest files stored under the
+datasets, but since they actually are common they might be moved to a
+newly documented snpArray/Common/Manifest directory.
 
 Also it turned out that the Windows client on TSD does not understand
 unix softwlinks (just won't show them). So yesterdays Norment Jan15

@@ -17,7 +17,8 @@
         - [snp003](#snp003)
         - [snp004-006](#snp004-006)
         - [snp007](#snp007)
-        - [snp008-012 not documented yet](#snp008-012-not-documented-yet)
+        - [snp008](#snp008)
+        - [snp009-012 not documented yet](#snp009-012-not-documented-yet)
         - [snp013](#snp013)
         - [snp015](#snp015)
             - [snp015a](#snp015a)
@@ -316,7 +317,30 @@ sentrix_id.
 The directory structure might be changed later (see [Important
 warning](#important-warning))
 
-### snp008-012 not documented yet
+### snp008
+* NIPH reference of the project: PDB1479
+* NIPH Biobankretrieval id 654
+* Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
+* Processed by lab: DeCODE genetics, Island
+* Chip used: Illumina HumanOmniExpress-24v1.0
+* Date scanned: 
+* Number of samples: 2976
+
+snp007 and snp008 are closely related as they are both from NIPH Biobankretrieval 654
+
+The set was previously known as [Norment
+Jun15](Projects-that-have-contributed-to-MoBa-Genetics#jun15-pdb-1479-1479andreassennorment-jun15).
+All individuals are unrelated parents used as controls for a separate
+project in January of 2015.The only exclusion criteria was samples
+from a plural birth pregnancy.
+
+idat-files are found in sub-directories of idats/ matching the
+sentrix_id.
+
+The directory structure might be changed later (see [Important
+warning](#important-warning))
+
+### snp009-012 not documented yet
 
 ### snp013
 * NIPH reference of the project: PDB315
