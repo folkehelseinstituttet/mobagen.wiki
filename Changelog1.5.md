@@ -28,11 +28,13 @@ A couple of things have happened within the sampleSheet
  1. Sentrix\_ID and Sentrix\_Position have been renamed to SentrixBarcode\_A,SentrixPosition\_A
  1. The order of the columns have changed.
  
-In addition a new file, gsSamplesheet_snp008.csv is a suitable
+In addition a new file, gs\_Samplesheet\_snp008.csv is a suitable
 sampleSheet for Genome Studio if you want to process the idat-files -
-provided that you have the corresponding manifest. There is a
-possibility that the GenomeStudio version will have different headers
-than the plain version, but we will try to avoid that if possible.
+provided that you have the corresponding manifest (it is currently not
+available but named (A,HumanOmniExpress-24v1).  There is a possibility
+that later the GenomeStudio version will have different data-column
+headers than the plain version, but we will try to avoid that if
+possible.
 
 If this works out, we intend to (later) make sure that the directory structure for
 idat-files suits Genome Studio as well.
