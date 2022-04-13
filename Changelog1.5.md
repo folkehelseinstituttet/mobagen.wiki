@@ -13,8 +13,8 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 
 ## April 2022
 
-### met008 republished
-13.04.22 This set is actually the Norment June15 set.
+### snp008 republished
+13.04.22 This set is previously known as Norment Jun15.
 
 The bad (?) news is that the earlier warning about the changes in
 file-structure/format for 1.5 might be about to kick in...
