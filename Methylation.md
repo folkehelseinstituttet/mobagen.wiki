@@ -19,14 +19,14 @@
             - [plots](#plots-1)
         - [results](#results)
 - [Individual datasets](#individual-datasets)
-    - [met001 (only idat files)](#met001-only-idat-files)
-    - [met002 (only idat files)](#met002-only-idat-files)
-    - [met003 (result prototype)](#met003-result-prototype)
-    - [met004 (only idat files)](#met004-only-idat-files)
-    - [met005 (only idat files)](#met005-only-idat-files)
-    - [met006 (only idat files)](#met006-only-idat-files)
-    - [met007 (only idat files)](#met007-only-idat-files)
-    - [met008 (only idat files)](#met008-only-idat-files)
+    - [met001](#met001)
+    - [met002](#met002)
+    - [met003](#met003)
+    - [met004](#met004)
+    - [met005](#met005)
+    - [met006](#met006)
+    - [met007](#met007)
+    - [met008](#met008)
 
 <!-- markdown-toc end -->
 
@@ -313,7 +313,7 @@ chromosome probes, and median intenisty across X chromosome probes
 
 # Individual datasets
 
-## met001 (only idat files)
+## met001
 * NIPH reference of the project: PDB594/Biobankretrieval 414
 * Project lead: Wenche Nystad
 * Selection criteria: Asthma
@@ -330,7 +330,7 @@ The set contains control-samples as well as samples with errors. Check
 
 Sample info: Singleton childs only, umbilical cord blood
 
-## met002 (only idat files)
+## met002
 * NIPH reference of the project: PDB1423/Biobankretrieval 574
 * Project lead: Wenche Nystad
 * Selection criteria: Asthma?
@@ -347,7 +347,7 @@ We might clean up the set later.
 
 Sample info: Singleton childs only, umbilical cord blood
 
-## met003 (result prototype)
+## met003
 * NIPH reference of the project: PDB1152/Biobankretrieval 555/556
 * Project lead: Monica Munthe-Kaas
 * Selection criteria: Cancer
@@ -366,7 +366,7 @@ Sample info: Childs only, umbilical cord blood
 
 WARNING: The Sex column in the samplesheet cannot be trusted (always 1)
 
-## met004 (only idat files)
+## met004
 * NIPH reference of the project: PDB2374/Biobankretrieval 972
 * Project lead: Siri Håberg
 * Processed by lab: Life and Brain Laboratory, Bonn, Germany
@@ -377,7 +377,7 @@ WARNING: The Sex column in the samplesheet cannot be trusted (always 1)
 Sample info: Triads with [k1/k2](sampleTypes) blood for parents,
 umbilical cord blood for childs
 
-## met005 (only idat files)
+## met005
 
 * NIPH reference of the project: PDB2327/Biobankretrieval 1003
 * Project lead: Per Magnus
@@ -388,7 +388,7 @@ umbilical cord blood for childs
 
 Consists only of mothers
 
-## met006 (only idat files)
+## met006
 
 * NIPH reference of the project: PDB1299/Biobankretrieval 716/717
 * Project title: Epigenetic effects of parcetamol during pregnancy and
@@ -401,7 +401,7 @@ Consists only of mothers
 * Selection criteria: 
 
 Sample info: Childs only, umbilical cord blood
-## met007 (only idat files)
+## met007
 * NIPH reference of the project: PDB1299/Biobankretrieval 943
 * Project title: Epigenetic effects of parcetamol during pregnancy and
   the risk of neurodevelopmental disorders (ADHD) in childhood
@@ -414,7 +414,7 @@ Sample info: Childs only, umbilical cord blood
 
 Sample info: Childs only, umbilical cord blood
 
-## met008 (only idat files)
+## met008
 * NIPH reference of the project: PDB315/Biobankretrieval 1994
 * Project lead: Pål Njølstad
 * Processed by lab: Erasmus (Rotterdam)
