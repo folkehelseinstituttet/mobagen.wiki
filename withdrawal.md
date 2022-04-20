@@ -9,7 +9,13 @@
 
 <!-- markdown-toc end -->
 
+# Warning 
+Due to wiki-schizophrenia, this page has serious overlap with
+information on the
+[devops-wiki](https://fhi.visualstudio.com/MoBa/_wiki/wikis/MoBa.wiki/689/Deltagere-som-trekker-seg-fra-MoBa).
+
 # Background
+
 Participants in the MoBa cohort might withdraw their
 consent/participation and ask for their data to be deleted. This
 includes all data, including snpArray (GWAS) and
