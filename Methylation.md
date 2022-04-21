@@ -29,7 +29,6 @@
     - [met008](#met008)
 
 <!-- markdown-toc end -->
-#+BEGIN_QUOTE / #+END_QUOTE
 # Table of content :TOC:
 - [Introduction](#introduction)
   - [WARNING. PLEASE READ](#warning-please-read)
