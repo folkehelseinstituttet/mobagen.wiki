@@ -1,12 +1,7 @@
-<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
-**Table of Contents**
-
+# Table of contents <!-- :TOC: -->
 - [Background](#background)
-    - [Windows vs Linux clients](#windows-vs-linux-clients)
-        - [First time instructions for Windows users](#first-time-instructions-for-windows-users)
+  - [Windows vs Linux clients](#windows-vs-linux-clients)
 - [Further documentation](#further-documentation)
-
-<!-- markdown-toc end -->
 
 # Background
 This page is of use to you only after you getting access to MoBa
