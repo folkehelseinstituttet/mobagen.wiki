@@ -4,12 +4,13 @@
   - [DISCLAIMERS](#disclaimers)
   - [Changelog](#changelog)
   - [Naming conventions and historical comments](#naming-conventions-and-historical-comments)
-- [About the QC](#about-the-qc)
-  - [Software](#software)
 - [Documentation valid for all data-sets](#documentation-valid-for-all-data-sets)
   - [adm](#adm)
   - [raw-data](#raw-data)
-  - [QC](#qc)
+- [QC](#qc)
+  - [Participant withdrawal](#participant-withdrawal)
+  - [Details on what is done in the QC](#details-on-what-is-done-in-the-qc)
+  - [Directories and results available](#directories-and-results-available)
 - [Individual datasets](#individual-datasets)
   - [met001](#met001)
   - [met002](#met002)
@@ -65,28 +66,6 @@ convention for methylation data. In the same line of thoughts, GWAS
 To keep the naming confusion to a minimum, met001 will correspond to
 MoBa-1 and so on.
 
-
-# About the QC
-(QC of data is not yet performed, this section is a teaser of what is
-to come. Don't trust anything here for now ... anything can change as
-while we are setting this up and checking legal issues).
-
-## Software
-We hope to make source code code available on Github, so anyone with
-access to the [raw-data](#raw-data) can rerun/tweek the QC. We are
-most gratefull for any errors you might find that we can correct.
-
-The QC will probably be run on the [Individual
-datasets](#individual-datasets) independently of each others. Each set
-is defined as a chunk with no batch-effects in it, suitable for the QC-package.
-
-It is not yet decided what workflow-engine that will wrap the
-individual steps together. It could be simply a shell-script, or we
-will use [snakemake](https://snakemake.readthedocs.io/en/stable/)
-
-If participant in the MoBa cohort opt to withdraw, their idat-files
-will be deleted and the QC-rerun. This will be done in suitable
-intervals.
 
 
 # Documentation valid for all data-sets
@@ -144,15 +123,135 @@ and [sampleTypes](sampleTypes) describing where the DNA was extracted
 from. This information comes from the NIPH biobank. The are found
 under the idats directory described above.
 
-## QC 
+# QC 
 
+## Participant withdrawal
+If participant in the MoBa cohort opt to withdraw, their idat-files
+will be deleted and the QC-rerun. This will be done in suitable
+intervals.
+
+## Details on what is done in the QC
+### Set splitting
 As mentioned below, some of the larger sets have been split into
 smaller sets. In a future version, we anticipate to merge results into
 larger files. However, having smaller files is not necessary bad: The
 result files are of such size that unless you have very much memory,
 you will not be able to handle them efficiently.
 
+In addition child and parents will be split, due to properties of the blood that was used:
+blood for parents, umbilical cord blood for newborn.
+
 Feel free to merge them yourself if you want.
+
+### QC Pipeline Workflow
+(This will probably be available for all to see on GitHub).
+
+- load iDat files to RGset (all information in minfi object format)
+
+- filter probes from RGset
+	- poor quality probes (detection p-value larger than 0.01 for more than 5 % of the samples)
+	- cross-hybridizing probes (probes shown to have more than 1 possible binding site in the genome)
+	- non-CpG methylation (CpH, (H = A, C or T))
+	- probes influenced by SNPs with higher than 0.05 MAF. SNP placed
+      in interrogated CpG or at the neighboring positions
+
+- create boxplot and PCA plot of control probes:
+	- PCA pot: PC2 against PC1 from PCA of approximately 1200 Red and Green channel control probes
+		- meant to use as documentation and to get intuition of possible amount of outliers
+	- boxplot of control probe values for each sample
+		- if a sample has outlying pattern, such as very narrow range of values -> remove sample
+
+- filter samples with:
+	- more than 25% missing/infinite values for control probes
+	- more than 10% probes with high detection p value (> 0.01)
+	- less than 90% bisulphite conversion rate (calculated with
+      bscon() function, which uses bisulphite conversion control
+      probes to estimate conversion rate)
+	
+- preprocess with ss-Noob:
+	- single-sample-(normal-exponential out-of-band) method used for
+      background subtraction and dye-bias correction. It uses
+      out-of-band probes to estimate a normal-exponential background
+      signal for each color channel, and normalizes the signal from
+      regular probes based on these estimated distributions to obtain
+      a purer signal where the background is removed. This algorithm
+      only uses information within each sample to correct each
+      sample. It has been shown to be one of the better background
+      subtraction and dye-bias correction methods:
+      https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5408810/
+	- from the authors of ssNoob: "We note that on the Beta value
+      scale, there is no difference between values returned by Noob or
+      ssNoob. Differences are confined to the methylated and
+      unmethylated signals."
+
+- plotting of genomewide densities of RAW methylation data and after
+  ssNoob is applied
+	- if a sample has clear outlying distribution from the others,
+      remove sample
+
+- removing samples based on outlying pattern
+
+- check median methylated intensity against median unmethylated
+  intensity, and remove samples with (median_M + median_U)/2 <
+  10.5. Indicates low signal from either one or both channels.
+
+- cell type proportion estimation. Uses either Blood reference set or
+CordBlood reference set, dependening on input to config.yaml.  Blood
+reference set: DOI: 10.1371/journal.pone.0041361 CordBlood reference
+set: doi: 10.1080/15592294.2016.1161875
+
+- sex prediction and removement of sex discordant samples between
+  given sex and predicted sex
+	- measures the median intensity values from combined methylated
+      and unmethylated signal from Y chromsome probes and the same for
+      X chromosome probes. If the differences between these medians is
+      more than 2 (less than -2) a female is predicted.
+	
+- seperate out sex chromosome measurements from autosomal measurements
+
+- do BMIQ: probe type normalisation. The Beadchips have 2 different
+  probe designs, I and II. These have a clear difference in dynamic
+  range for the obtained methylation measurements. BMIQ projects the
+  global distribution of probe type II measurements onto the
+  distribution of probe type I, meaning that the methylation values
+  from probe type II measuements are slightly shifted. This is
+  especially an usual step when analysing regions of data,
+  i.e. looking for differentially methylation regions. It is also
+  believed that the dynamic range of probe type I is more correct than
+  probe type II. BMIQ also calculates only within each sample.
+
+- plotting og genomewide distribution of methylation values after BMIQ
+  is applied.
+
+- plot histogram of differences between raw methylation values and
+  after ssNoob is applied, and between methylation values after ssNoob
+  is applied and BMIQ is applied. These plots are for documenting the
+  difference after each major normalization method is applied.
+
+- clean up and delete unnecassry data stored at intermediate steps
+
+
+#### More information
+
+- Detection p value: a detection p value greater than 0.01 should not
+be trusted. It is calculated by comparing the total dna signal
+(methylated + unmethylated) for each position and sample to the
+background signal level. The background is estimated using the
+negative control probes, assuming a normal distribution. Calculations
+are performed on the original (non-log) scale.
+
+- Negative control probes: specifically design not to match the human
+  genome, reads/signal from these probes in red and green channel to
+  estimate the background signal distribution.
+
+- Out of band probes: for a given type I bead, the intensity from the
+  unused color channel has been proposed as a means of estimating
+  background signal, and termed the out-of-band intensity.
+
+
+## Directories and results available
+Results of the QC are found under each individual set, in a
+subdirectory called QC. Child/parent splitting my occur if relevant.
 
 ### input
 The yaml-files found here document various parameters used during the QC like, QC thresholds and
@@ -169,8 +268,6 @@ Files named \*\_manual\_remove\_samples\_bad\_density.txt are actually
 result of previous runs of the QC, documenting what samples were
 removed due to poor quality/density. These samples still exist in the
 [raw-data](#raw-data).
-
-<Pointers to the QC documentation will be added here>
 
 ### plots
 All plots are found the set/QC directory. As for the idat-files there
