@@ -29,7 +29,7 @@
     - [met008](#met008)
 
 <!-- markdown-toc end -->
-# Table of content :TOC:
+# Table of contents <-- :TOC: -->
 - [Introduction](#introduction)
   - [WARNING. PLEASE READ](#warning-please-read)
   - [DISCLAIMERS](#disclaimers)
