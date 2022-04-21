@@ -1,35 +1,4 @@
-<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
-**Table of Contents**
-
-- [Introduction](#introduction)
-    - [WARNING. PLEASE READ](#warning-please-read)
-    - [DISCLAIMERS](#disclaimers)
-    - [Changelog](#changelog)
-    - [Naming conventions and historical comments](#naming-conventions-and-historical-comments)
-- [About the QC](#about-the-qc)
-    - [Software](#software)
-- [Documentation valid for all data-sets](#documentation-valid-for-all-data-sets)
-    - [raw-data](#raw-data)
-        - [idat files](#idat-files)
-            - [Sample-sheets](#sample-sheets)
-    - [QC](#qc)
-        - [input](#input)
-        - [plots](#plots)
-            - [sensitive\_plots](#sensitive_plots)
-            - [plots](#plots-1)
-        - [results](#results)
-- [Individual datasets](#individual-datasets)
-    - [met001](#met001)
-    - [met002](#met002)
-    - [met003](#met003)
-    - [met004](#met004)
-    - [met005](#met005)
-    - [met006](#met006)
-    - [met007](#met007)
-    - [met008](#met008)
-
-<!-- markdown-toc end -->
-# Table of contents <-- :TOC: -->
+# Table of contents <!-- :TOC: -->
 - [Introduction](#introduction)
   - [WARNING. PLEASE READ](#warning-please-read)
   - [DISCLAIMERS](#disclaimers)
@@ -43,78 +12,14 @@
   - [QC](#qc)
 - [Individual datasets](#individual-datasets)
   - [met001](#met001)
-- [NIPH reference of the project: PDB594/Biobankretrieval 414](#niph-reference-of-the-project-pdb594biobankretrieval-414)
-- [Project lead: Wenche Nystad](#project-lead-wenche-nystad)
-- [Selection criteria: Asthma](#selection-criteria-asthma)
-- [Processed by lab:](#processed-by-lab)
-- [Chip used: Illumina Infinium 450k BeadChip](#chip-used-illumina-infinium-450k-beadchip)
-- [Date scanned: 2011?](#date-scanned-2011)
-- [Number of samples: 1204 (including controls and failed/low](#number-of-samples-1204-including-controls-and-failedlow)
-- [Also referred in literature/other places as MoBa-1](#also-referred-in-literatureother-places-as-moba-1)
   - [met002](#met002)
-- [NIPH reference of the project: PDB1423/Biobankretrieval 574](#niph-reference-of-the-project-pdb1423biobankretrieval-574)
-- [Project lead: Wenche Nystad](#project-lead-wenche-nystad-1)
-- [Selection criteria: Asthma?](#selection-criteria-asthma-1)
-- [Processed by lab:](#processed-by-lab-1)
-- [Chip used: Illumina Infinium 450k BeadChip](#chip-used-illumina-infinium-450k-beadchip-1)
-- [Date scanned: 2013.1.14 - 24.2.2013](#date-scanned-2013114---2422013)
-- [Number of samples: 864 (including controls, failed/low](#number-of-samples-864-including-controls-failedlow)
-- [Also referred in literature/other places as MoBa-2](#also-referred-in-literatureother-places-as-moba-2)
   - [met003](#met003)
-- [NIPH reference of the project: PDB1152/Biobankretrieval 555/556](#niph-reference-of-the-project-pdb1152biobankretrieval-555556)
-- [Project lead: Monica Munthe-Kaas](#project-lead-monica-munthe-kaas)
-- [Selection criteria: Cancer](#selection-criteria-cancer)
-- [Processed by lab: IARC (Lyon, France)](#processed-by-lab-iarc-lyon-france)
-- [Chip used: Illumina Infinium 450k BeadChip](#chip-used-illumina-infinium-450k-beadchip-2)
-- [Date scanned: Between August and December 2013](#date-scanned-between-august-and-december-2013)
-- [Number of samples: 264](#number-of-samples-264)
-- [Also referred to as MoBa-3](#also-referred-to-as-moba-3)
   - [met004](#met004)
-- [NIPH reference of the project: PDB2374/Biobankretrieval 972](#niph-reference-of-the-project-pdb2374biobankretrieval-972)
-- [Project lead: Siri Håberg](#project-lead-siri-håberg)
-- [Processed by lab: Life and Brain Laboratory, Bonn, Germany](#processed-by-lab-life-and-brain-laboratory-bonn-germany)
-- [Chip used: Illumina Infinium  Human MethylationEPIC BeadChip V1 manifest B3](#chip-used-illumina-infinium--human-methylationepic-beadchip-v1-manifest-b3)
-- [Date scanned: 2019.6.3 - 2019.7.4](#date-scanned-201963---201974)
-- [Number of samples: 6046](#number-of-samples-6046)
   - [met005](#met005)
-- [NIPH reference of the project: PDB2327/Biobankretrieval 1003](#niph-reference-of-the-project-pdb2327biobankretrieval-1003)
-- [Project lead: Per Magnus](#project-lead-per-magnus)
-- [Processed by lab: Erasmus (Rotterdam, the Netherlands)](#processed-by-lab-erasmus-rotterdam-the-netherlands)
-- [Chip used: Illumina Infinium Human MethylationEPIC BeadChip V1 manifest B5](#chip-used-illumina-infinium-human-methylationepic-beadchip-v1-manifest-b5)
-- [Date scanned: 2020.06.24](#date-scanned-20200624)
-- [Number of samples: 1000](#number-of-samples-1000)
   - [met006](#met006)
-- [NIPH reference of the project: PDB1299/Biobankretrieval 716/717](#niph-reference-of-the-project-pdb1299biobankretrieval-716717)
-- [Project title: Epigenetic effects of parcetamol during pregnancy and](#project-title-epigenetic-effects-of-parcetamol-during-pregnancy-and)
-- [Project lead: Robert Lyle](#project-lead-robert-lyle)
-- [Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics](#processed-by-lab-norwegian-radium-hospital-department-of-medical-genetics)
-- [Chip used: Illumina Infinium 450k BeadChip](#chip-used-illumina-infinium-450k-beadchip-3)
-- [Date scanned: 2015](#date-scanned-2015)
-- [Number of samples: 384](#number-of-samples-384)
-- [Selection criteria:](#selection-criteria)
   - [met007](#met007)
-- [NIPH reference of the project: PDB1299/Biobankretrieval 943](#niph-reference-of-the-project-pdb1299biobankretrieval-943)
-- [Project title: Epigenetic effects of parcetamol during pregnancy and](#project-title-epigenetic-effects-of-parcetamol-during-pregnancy-and-1)
-- [Project lead: Robert Lyle](#project-lead-robert-lyle-1)
-- [Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics](#processed-by-lab-norwegian-radium-hospital-department-of-medical-genetics-1)
-- [Chip used: Illumina Infinium Human MethylationEPIC BeadChip](#chip-used-illumina-infinium-human-methylationepic-beadchip)
-- [Date scanned: April-May 2019](#date-scanned-april-may-2019)
-- [Number of samples: 261](#number-of-samples-261)
-- [Selection criteria:](#selection-criteria-1)
   - [met008](#met008)
-- [NIPH reference of the project: PDB315/Biobankretrieval 1994](#niph-reference-of-the-project-pdb315biobankretrieval-1994)
-- [Project lead: Pål Njølstad](#project-lead-pål-njølstad)
-- [Processed by lab: Erasmus (Rotterdam)](#processed-by-lab-erasmus-rotterdam)
-- [Chip used: Illumina Infinium  Human MethylationEPIC BeadChip manifest B5 (???)](#chip-used-illumina-infinium--human-methylationepic-beadchip-manifest-b5-)
-- [Date scanned: 2021.07.13](#date-scanned-20210713)
-- [Number of samples: 3741 (?) to be checked](#number-of-samples-3741--to-be-checked)
   - [met009 (under preparation)](#met009-under-preparation)
-- [NIPH reference of the project: PDB1605/Biobankretrieval 958 and 1161](#niph-reference-of-the-project-pdb1605biobankretrieval-958-and-1161)
-- [Project lead: Nur Duale](#project-lead-nur-duale)
-- [Processed by lab: Life and Brain Laboratory, Bonn, Germany](#processed-by-lab-life-and-brain-laboratory-bonn-germany-1)
-- [Chip used: Illumina Infinium  Human MethylationEPIC BeadChip V1 manifest B3](#chip-used-illumina-infinium--human-methylationepic-beadchip-v1-manifest-b3-1)
-- [Date scanned: 2021.07.20 - 2021.07.30](#date-scanned-20210720---20210730)
-- [Number of samples: 1456](#number-of-samples-1456)
 
 # Introduction
 This page is about methylation data found on
@@ -400,15 +305,15 @@ chromosome probes, and median intenisty across X chromosome probes
 # Individual datasets
 
 ## met001
-* NIPH reference of the project: PDB594/Biobankretrieval 414
-* Project lead: Wenche Nystad
-* Selection criteria: Asthma
-* Processed by lab:
-* Chip used: Illumina Infinium 450k BeadChip
-* Date scanned: 2011?
-* Number of samples: 1204 (including controls and failed/low
+- NIPH reference of the project: PDB594/Biobankretrieval 414
+- Project lead: Wenche Nystad
+- Selection criteria: Asthma
+- Processed by lab:
+- Chip used: Illumina Infinium 450k BeadChip
+- Date scanned: 2011?
+- Number of samples: 1204 (including controls and failed/low
   concentration)
-* Also referred in literature/other places as MoBa-1
+- Also referred in literature/other places as MoBa-1
 
 The set contains control-samples as well as samples with errors. Check
  samplesheet comment field for details.  We might clean up the set
@@ -417,15 +322,15 @@ The set contains control-samples as well as samples with errors. Check
 Sample info: Singleton childs only, umbilical cord blood
 
 ## met002
-* NIPH reference of the project: PDB1423/Biobankretrieval 574
-* Project lead: Wenche Nystad
-* Selection criteria: Asthma?
-* Processed by lab:
-* Chip used: Illumina Infinium 450k BeadChip
-* Date scanned: 2013.1.14 - 24.2.2013
-* Number of samples: 864 (including controls, failed/low 
+- NIPH reference of the project: PDB1423/Biobankretrieval 574
+- Project lead: Wenche Nystad
+- Selection criteria: Asthma?
+- Processed by lab:
+- Chip used: Illumina Infinium 450k BeadChip
+- Date scanned: 2013.1.14 - 24.2.2013
+- Number of samples: 864 (including controls, failed/low 
   concentration and probably duplicates)
-* Also referred in literature/other places as MoBa-2
+- Also referred in literature/other places as MoBa-2
 
 The samplesheet contains (for now) a column called Best_run. This
 might be the result of a previous QC effort. 
@@ -434,14 +339,14 @@ We might clean up the set later.
 Sample info: Singleton childs only, umbilical cord blood
 
 ## met003
-* NIPH reference of the project: PDB1152/Biobankretrieval 555/556
-* Project lead: Monica Munthe-Kaas
-* Selection criteria: Cancer
-* Processed by lab: IARC (Lyon, France)
-* Chip used: Illumina Infinium 450k BeadChip
-* Date scanned: Between August and December 2013
-* Number of samples: 264
-* Also referred to as MoBa-3
+- NIPH reference of the project: PDB1152/Biobankretrieval 555/556
+- Project lead: Monica Munthe-Kaas
+- Selection criteria: Cancer
+- Processed by lab: IARC (Lyon, France)
+- Chip used: Illumina Infinium 450k BeadChip
+- Date scanned: Between August and December 2013
+- Number of samples: 264
+- Also referred to as MoBa-3
 
 Note the we currently do not have sample_plate/well info in the
 samplesheet. However a plate variable call MoBa1, MoBa2 and MoBa3
@@ -453,70 +358,70 @@ Sample info: Childs only, umbilical cord blood
 WARNING: The Sex column in the samplesheet cannot be trusted (always 1)
 
 ## met004
-* NIPH reference of the project: PDB2374/Biobankretrieval 972
-* Project lead: Siri Håberg
-* Processed by lab: Life and Brain Laboratory, Bonn, Germany
-* Chip used: Illumina Infinium  Human MethylationEPIC BeadChip V1 manifest B3
-* Date scanned: 2019.6.3 - 2019.7.4
-* Number of samples: 6046
+- NIPH reference of the project: PDB2374/Biobankretrieval 972
+- Project lead: Siri Håberg
+- Processed by lab: Life and Brain Laboratory, Bonn, Germany
+- Chip used: Illumina Infinium  Human MethylationEPIC BeadChip V1 manifest B3
+- Date scanned: 2019.6.3 - 2019.7.4
+- Number of samples: 6046
 
 Sample info: Triads with [k1/k2](sampleTypes) blood for parents,
 umbilical cord blood for childs
 
 ## met005
 
-* NIPH reference of the project: PDB2327/Biobankretrieval 1003
-* Project lead: Per Magnus
-* Processed by lab: Erasmus (Rotterdam, the Netherlands)
-* Chip used: Illumina Infinium Human MethylationEPIC BeadChip V1 manifest B5
-* Date scanned: 2020.06.24
-* Number of samples: 1000
+- NIPH reference of the project: PDB2327/Biobankretrieval 1003
+- Project lead: Per Magnus
+- Processed by lab: Erasmus (Rotterdam, the Netherlands)
+- Chip used: Illumina Infinium Human MethylationEPIC BeadChip V1 manifest B5
+- Date scanned: 2020.06.24
+- Number of samples: 1000
 
 Consists only of mothers
 
 ## met006
 
-* NIPH reference of the project: PDB1299/Biobankretrieval 716/717
-* Project title: Epigenetic effects of parcetamol during pregnancy and
+- NIPH reference of the project: PDB1299/Biobankretrieval 716/717
+- Project title: Epigenetic effects of parcetamol during pregnancy and
   the risk of neurodevelopmental disorders (ADHD) in childhood
-* Project lead: Robert Lyle
-* Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
-* Chip used: Illumina Infinium 450k BeadChip
-* Date scanned: 2015
-* Number of samples: 384
-* Selection criteria: 
+- Project lead: Robert Lyle
+- Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
+- Chip used: Illumina Infinium 450k BeadChip
+- Date scanned: 2015
+- Number of samples: 384
+- Selection criteria: 
 
 Sample info: Childs only, umbilical cord blood
 ## met007
-* NIPH reference of the project: PDB1299/Biobankretrieval 943
-* Project title: Epigenetic effects of parcetamol during pregnancy and
+- NIPH reference of the project: PDB1299/Biobankretrieval 943
+- Project title: Epigenetic effects of parcetamol during pregnancy and
   the risk of neurodevelopmental disorders (ADHD) in childhood
-* Project lead: Robert Lyle
-* Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
-* Chip used: Illumina Infinium Human MethylationEPIC BeadChip
-* Date scanned: April-May 2019
-* Number of samples: 261
-* Selection criteria: 
+- Project lead: Robert Lyle
+- Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
+- Chip used: Illumina Infinium Human MethylationEPIC BeadChip
+- Date scanned: April-May 2019
+- Number of samples: 261
+- Selection criteria: 
 
 Sample info: Childs only, umbilical cord blood
 
 ## met008
-* NIPH reference of the project: PDB315/Biobankretrieval 1994
-* Project lead: Pål Njølstad
-* Processed by lab: Erasmus (Rotterdam)
-* Chip used: Illumina Infinium  Human MethylationEPIC BeadChip manifest B5 (???)
-* Date scanned: 2021.07.13
-* Number of samples: 3741 (?) to be checked
+- NIPH reference of the project: PDB315/Biobankretrieval 1994
+- Project lead: Pål Njølstad
+- Processed by lab: Erasmus (Rotterdam)
+- Chip used: Illumina Infinium  Human MethylationEPIC BeadChip manifest B5 (???)
+- Date scanned: 2021.07.13
+- Number of samples: 3741 (?) to be checked
 
 Sample Info: Same as/see met004
 
 ## met009 (under preparation)
-* NIPH reference of the project: PDB1605/Biobankretrieval 958 and 1161
-* Project lead: Nur Duale
-* Processed by lab: Life and Brain Laboratory, Bonn, Germany
-* Chip used: Illumina Infinium  Human MethylationEPIC BeadChip V1 manifest B3
-* Date scanned: 2021.07.20 - 2021.07.30
-* Number of samples: 1456
+- NIPH reference of the project: PDB1605/Biobankretrieval 958 and 1161
+- Project lead: Nur Duale
+- Processed by lab: Life and Brain Laboratory, Bonn, Germany
+- Chip used: Illumina Infinium  Human MethylationEPIC BeadChip V1 manifest B3
+- Date scanned: 2021.07.20 - 2021.07.30
+- Number of samples: 1456
 
 Sample info: Triads with [k1/k2/m](sampleTypes) blood for parents,
 umbilical cord blood for childs
