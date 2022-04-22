@@ -1,4 +1,4 @@
-# Table of contents <!-- :TOC: -->
+# Table of contents <!-- :TOC_4_gh: -->
 - [Introduction](#introduction)
   - [WARNING. PLEASE READ](#warning-please-read)
   - [DISCLAIMERS](#disclaimers)
@@ -7,10 +7,20 @@
 - [Documentation valid for all data-sets](#documentation-valid-for-all-data-sets)
   - [adm](#adm)
   - [raw-data](#raw-data)
+    - [idat files](#idat-files)
+      - [Sample-sheets](#sample-sheets)
 - [QC](#qc)
   - [Participant withdrawal](#participant-withdrawal)
   - [Details on what is done in the QC](#details-on-what-is-done-in-the-qc)
+    - [Set splitting](#set-splitting)
+    - [QC Pipeline Workflow](#qc-pipeline-workflow)
+      - [More information](#more-information)
   - [Directories and results available](#directories-and-results-available)
+    - [input](#input)
+    - [plots](#plots)
+      - [sensitive\_plots](#sensitive_plots)
+      - [plots](#plots-1)
+    - [results](#results)
 - [Individual datasets](#individual-datasets)
   - [met001](#met001)
   - [met002](#met002)
@@ -124,6 +134,9 @@ from. This information comes from the NIPH biobank. The are found
 under the idats directory described above.
 
 # QC 
+The QC is extensively using the
+[minfi](https://bioconductor.org/packages/devel/bioc/vignettes/minfi/inst/doc/minfi.html)
+libraries.
 
 ## Participant withdrawal
 If participant in the MoBa cohort opt to withdraw, their idat-files
@@ -144,7 +157,7 @@ blood for parents, umbilical cord blood for newborn.
 Feel free to merge them yourself if you want.
 
 ### QC Pipeline Workflow
-(This will probably be available for all to see on GitHub).
+(The source code will probably be available for all to see on GitHub).
 
 - load iDat files to RGset (all information in minfi object format)
 
