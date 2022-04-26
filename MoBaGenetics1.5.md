@@ -1,34 +1,30 @@
-<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
-**Table of Contents**
-
+#### Table of contents <!-- :TOC_4: -->
 - [Background](#background)
-    - [Important warning](#important-warning)
-    - [Status of MoBa Genetics 1.5 vs. 1.0](#status-of-moba-genetics-15-vs-10)
+  - [Important warning](#important-warning)
+  - [Status of MoBa Genetics 1.5 vs. 1.0](#status-of-moba-genetics-15-vs-10)
 - [MoBa Genetics 1.5](#moba-genetics-15)
-    - [Common files](#common-files)
-    - [The yet non-existing Merge data-set](#the-yet-non-existing-merge-data-set)
-    - [Datasets - Common for all datasets](#datasets---common-for-all-datasets)
-        - [raw-data](#raw-data)
-            - [idat files](#idat-files)
-            - [bedset files](#bedset-files)
-    - [Individual datasets](#individual-datasets)
-        - [snp001](#snp001)
-        - [snp002](#snp002)
-        - [snp003](#snp003)
-        - [snp004-006](#snp004-006)
-        - [snp007](#snp007)
-        - [snp008](#snp008)
-        - [snp009-012 not documented yet](#snp009-012-not-documented-yet)
-        - [snp013](#snp013)
-        - [snp015](#snp015)
-            - [snp015a](#snp015a)
-            - [snp015b](#snp015b)
-        - [snp016](#snp016)
-        - [snp017](#snp017)
-        - [snp018](#snp018)
-        - [snp019](#snp019)
-
-<!-- markdown-toc end -->
+  - [Common files](#common-files)
+  - [The yet non-existing Merge data-set](#the-yet-non-existing-merge-data-set)
+  - [Datasets - Common for all datasets](#datasets---common-for-all-datasets)
+    - [raw-data](#raw-data)
+      - [idat files](#idat-files)
+      - [bedset files](#bedset-files)
+  - [Individual datasets](#individual-datasets)
+    - [snp001](#snp001)
+    - [snp002](#snp002)
+    - [snp003](#snp003)
+    - [snp004-006](#snp004-006)
+    - [snp007](#snp007)
+    - [snp008](#snp008)
+    - [snp009-012 not documented yet](#snp009-012-not-documented-yet)
+    - [snp013](#snp013)
+    - [snp015](#snp015)
+      - [snp015a](#snp015a)
+      - [snp015b](#snp015b)
+    - [snp016](#snp016)
+    - [snp017](#snp017)
+    - [snp018](#snp018)
+    - [snp019](#snp019)
 
 # Background
 MoBa Genetics has a long history, and projects have historically used
@@ -74,11 +70,11 @@ As of June 2021, all samples have been genotyped, but the merged QC is
 not done. The raw data is now available on TSD. 
 What we plan to do is:
 
-* Develop a robust QC pipeline
-* Fix/mark pedigree errors due to misplaced samples or unexpected father
-* Run all the samples (including the ones part of MoBa Genetics 1.0) through
+- Develop a robust QC pipeline
+- Fix/mark pedigree errors due to misplaced samples or unexpected father
+- Run all the samples (including the ones part of MoBa Genetics 1.0) through
   the pipeline
-* Merge all the individual sets to a large/final 250.000+ set
+- Merge all the individual sets to a large/final 250.000+ set
 
 Since this has proved more time-consuming than expected, the raw-data
 was published before the QC data and the merged data-set. A
@@ -123,8 +119,6 @@ Because there is overlap between sets certain documented under
         - [snp018](#snp018)
         - [snp019](#snp019)
 
-
-
 ## Datasets - Common for all datasets
 Every data-set will be found on its own sub-directory under Datasets.
 
@@ -134,8 +128,6 @@ clustering - in rare cases batch effects have caused clustering to be
 slightly off. In such cases, the raw data will be split in different
 data-sets. Details on the individual sets are found on [Individual
 datasets](#individual-datasets)
-
-
 
 ### raw-data
 These data are almost as delivered by the lab that processed the
@@ -152,12 +144,15 @@ for plink)
 
 
 #### idat files
-Contains idat files (directory structure can vary) as well as a
-samplesheet, typically called sampleSheet\_snp*nnn*.csv .
+Most users will not use these, but here is documentation for the specialists ...
 
-Update 5.4.22: The below is currently discussed at the
-information/documentation matches genome studio 1.0 and we will
-probably change it to match 2.0)
+The directory contains idat files (directory structure can vary) as
+well as a samplesheet, typically called sampleSheet\_snp*nnn*.csv .
+
+Even though it is not generally implemented, our intension is that
+idat-files are organized in subdirectories where with one for each
+Sample Plate from the chip. So an idat-file 123456789\_R01C01\_Red.idat
+will we found on the subdirectory 123456789\_R01C01
 
 We are aiming to have sample-files that contain at least the same
 information as found on the [Illumina sample sheet
@@ -170,20 +165,20 @@ Sample\_name will be named independent on whatever project scanned
 them, typically as they will be named in the bedsets and idat-files -
 using sentrix ID.
 
-The field Sample\_group (optional in the Illumina format described
-above) contains information on the chip and MoBaGenetics set where it
-is found.
-
 We try to include optional but relevant fields as sample plate/well,
-as well. In addiotn extra information the scanning lab gave us will
+as well. In addition extra information the scanning lab gave us will
 usually be left untouched. We can however not give you any support on
 these fields. If we get information about these, we will include it
 below, under [Individual datasets](#individual-datasets)
 
-
 If we have them, cluster files (often .egt) and manifest (often .bpm)
 will be placed on the idat directory as well. Note: Manifest files
 might actually end up in Common/Manifest (see above).
+
+Genome Studio version 2 is picky on the headers, and we will try to
+provide examples of the needed header. If it exists, it will be called
+gsHeader.csv. If not, it is trivial to create. If you use Genome Studio, you will need to create a new SampleSheet where the existing header is replaced by gsHeader.csv .
+
 
 #### bedset files
 Bedset are suitable for analysis with programs like `plink`.
@@ -194,7 +189,6 @@ creation time.
 
 You will always find .bed, .bim and .fam files. In addition a .log
 file might be present, showing when the set was generated.
-
 
 Raw data bedsets use sentrixID as both sample and family id.  In rare
 cases, there can be several bedsets for a set, with non-overlapping
@@ -212,13 +206,13 @@ The individual sets might together contain more sample than the merged
 set (see above) due to duplicates.
 
 ### snp001
-* NIPH reference of the project: PDB315
-* NIPH Biobankretrieval id 581, 582, 583, 584, 585, 586, 588, 589, 590, 591, 592
-* Project lead:Pål R. Njølstad
-* Processed by lab: NTNU Genomics Core Facility, Trondheim, Norway
-* Chip used: [Illumina HumanCoreExome12v1.1](https://support.illumina.com/downloads/humancoreexome-12v1-1_product_support_files.html)
-* Date scanned: 2014?
-* Number of samples: 18972
+- NIPH reference of the project: PDB315
+- NIPH Biobankretrieval id 581, 582, 583, 584, 585, 586, 588, 589, 590, 591, 592
+- Project lead:Pål R. Njølstad
+- Processed by lab: NTNU Genomics Core Facility, Trondheim, Norway
+- Chip used: [Illumina HumanCoreExome12v1.1](https://support.illumina.com/downloads/humancoreexome-12v1-1_product_support_files.html)
+- Date scanned: 2014?
+- Number of samples: 18972
 
 This set is also part of [MoBaGenetics 1.0](MoBaGenetics1.0), and was
 there part of a set previously called _Harvest_ . snp002 (different
@@ -238,13 +232,13 @@ The directory structure might be changed later (see [Important
 warning](#important-warning))
 
 ### snp002
-* NIPH reference of the project: PDB315
-* NIPH Biobankretrieval id 586, 588, 589, 590, 591
-* Project lead:Pål R. Njølstad
-* Processed by lab: NTNU Genomics Core Facility, Trondheim, Norway
-* Chip used: [Illumina HumanCoreExome12v1.1](https://support.illumina.com/downloads/humancoreexome-12v1-1_product_support_files.html)
-* Date scanned: 2014? 
-* Number of samples: 1692
+- NIPH reference of the project: PDB315
+- NIPH Biobankretrieval id 586, 588, 589, 590, 591
+- Project lead:Pål R. Njølstad
+- Processed by lab: NTNU Genomics Core Facility, Trondheim, Norway
+- Chip used: [Illumina HumanCoreExome12v1.1](https://support.illumina.com/downloads/humancoreexome-12v1-1_product_support_files.html)
+- Date scanned: 2014? 
+- Number of samples: 1692
 
 This set is also part of [MoBaGenetics 1.0](MoBaGenetics1.0), and was
 there part of a set previously called _Harvest_ . snp001 (different
@@ -265,13 +259,13 @@ The directory structure might be changed later (see [Important
 warning](#important-warning))
 
 ### snp003
-* NIPH reference of the project: PDB1438
-* NIPH Biobankretrieval id 630, 631
-* Project lead: Per Magnus
-* Processed by lab: NTNU Genomics Core Facility, Trondheim, Norway
-* Chip used: [Illumina HumanCoreExome24v1.0](https://support.illumina.com/downloads/humancoreexome-24-v1-0-product-files.html)
-* Date scanned: 2015? 
-* Number of samples: 12874
+- NIPH reference of the project: PDB1438
+- NIPH Biobankretrieval id 630, 631
+- Project lead: Per Magnus
+- Processed by lab: NTNU Genomics Core Facility, Trondheim, Norway
+- Chip used: [Illumina HumanCoreExome24v1.0](https://support.illumina.com/downloads/humancoreexome-24-v1-0-product-files.html)
+- Date scanned: 2015? 
+- Number of samples: 12874
 
 This set is also part of [MoBaGenetics 1.0](MoBaGenetics1.0), and was
 there part of a set previously called _Harvest_ . snp001 and snp002
@@ -291,13 +285,13 @@ These are placeholders for either a) empty sets b) very old sets that
 are hard to figure out. They were not part of MobaGenetics 1.0
 
 ### snp007
-* NIPH reference of the project: PDB1479
-* NIPH Biobankretrieval id 654
-* Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
-* Processed by lab: DeCODE genetics, Island
-* Chip used: Illumina HumanOmniExpress-24v1.0.
-* Date scanned: 2014?
-* Number of samples: 2983
+- NIPH reference of the project: PDB1479
+- NIPH Biobankretrieval id 654
+- Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
+- Processed by lab: DeCODE genetics, Island
+- Chip used: Illumina HumanOmniExpress-24v1.0.
+- Date scanned: 2014?
+- Number of samples: 2983
 
 The set was previously known as [Norment
 Jan15](Projects-that-have-contributed-to-MoBa-Genetics#jan15-pdb-1479-1479andreassennorment-jan15).
@@ -318,13 +312,13 @@ The directory structure might be changed later (see [Important
 warning](#important-warning))
 
 ### snp008
-* NIPH reference of the project: PDB1479
-* NIPH Biobankretrieval id 654
-* Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
-* Processed by lab: DeCODE genetics, Island
-* Chip used: Illumina HumanOmniExpress-24v1.0
-* Date scanned: 
-* Number of samples: 2976
+- NIPH reference of the project: PDB1479
+- NIPH Biobankretrieval id 654
+- Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
+- Processed by lab: DeCODE genetics, Island
+- Chip used: Illumina HumanOmniExpress-24v1.0
+- Date scanned: 
+- Number of samples: 2976
 
 snp007 and snp008 are closely related as they are both from NIPH Biobankretrieval 654
 
@@ -343,13 +337,13 @@ warning](#important-warning))
 ### snp009-012 not documented yet
 
 ### snp013
-* NIPH reference of the project: PDB315
-* NIPH Biobankretrieval ids 875 876
-* Project lead: Ted Reichborn-Kjennerud
-* Processed by lab: DeCODE genetics, Island
-* Chip used: DeCodeGenetics v1 v2
-* Date scanned: 18.01.2018 - 19.01.2018
-* Number of samples: 2426
+- NIPH reference of the project: PDB315
+- NIPH Biobankretrieval ids 875 876
+- Project lead: Ted Reichborn-Kjennerud
+- Processed by lab: DeCODE genetics, Island
+- Chip used: DeCodeGenetics v1 v2
+- Date scanned: 18.01.2018 - 19.01.2018
+- Number of samples: 2426
 
 There were a lot of logistic problems while receiving these data, and
 certain valuable information like well-positions of the idat-files
@@ -380,16 +374,16 @@ two. There were multiple problems during data-return to NIPH
 and the precise scan dates might have been lost.
 
 Common for both sets:
-* NIPH reference of the project: PDB1479
-* NIPH Biobankretrieval id 954
-* Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
-* Processed by lab: DeCODE genetics, Island
+- NIPH reference of the project: PDB1479
+- NIPH Biobankretrieval id 954
+- Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
+- Processed by lab: DeCODE genetics, Island
 
 
 #### snp015a
-* Chip used: DeCodeGenetics V1_v2
-* Number of samples 13505
-* Date scanned: 26.08.2019 - 28.8.2019 
+- Chip used: DeCodeGenetics V1_v2
+- Number of samples 13505
+- Date scanned: 26.08.2019 - 28.8.2019 
 
 idat-files are found in sub-directories of idats/ corresponding to the
 sentrix-ids.  bedset are found in the  bedset/ directory.
@@ -398,9 +392,9 @@ The directory structure might be changed later (see [Important
 warning](#important-warning))
 
 #### snp015b
-* Chip used: DeCodeGenetics v3 1_v2
-* Number of samples 4432 (4418 in raw plink file due to low dna/duplicates)
-* Date scanned: 28.8.2019 
+- Chip used: DeCodeGenetics v3 1_v2
+- Number of samples 4432 (4418 in raw plink file due to low dna/duplicates)
+- Date scanned: 28.8.2019 
 
 idat-files are found in sub-directories of idats/ corresponding to the
 sentrix-ids.  bedset are found in the  bedset/ directory.
@@ -411,20 +405,20 @@ twice. On TSD/Moba Genetics 1.5 you will seemingly find all duplicates,
 but the same idat-files is actually found twice under differently named
 directories. Here is a list over directory names in question.
 
-* 203980220142_r09c02 and 203981570122_r03c01
-* 203980240151_r12c02 and 203981570098_r01c01
-* 203981010030_r03c01 and 204163150028_r01c01
-* 203983990046_r12c02 and 203981570122_r01c01
-* 203983990114_r04c02 and 204163150019_r01c01
-* 203983970153_r04c01 and 203981580019_r02c01
-* 203983970033_r02c01 and 203981580019_r04c01
-* 203983970103_r09c01 and 203981580019_r08c01
-* 203983970103_r12c01 and 203981580019_r10c01
-* 203983970156_r05c01 and 203981580019_r03c01
-* 203983970156_r07c02 and 203981580019_r05c01
-* 203983970156_r12c02 and 203981580019_r07c01
-* 203981020061_r12c01 and 204167220054_r01c01
-* 203980210174_r08c02 and 204163160026_r01c01
+- 203980220142_r09c02 and 203981570122_r03c01
+- 203980240151_r12c02 and 203981570098_r01c01
+- 203981010030_r03c01 and 204163150028_r01c01
+- 203983990046_r12c02 and 203981570122_r01c01
+- 203983990114_r04c02 and 204163150019_r01c01
+- 203983970153_r04c01 and 203981580019_r02c01
+- 203983970033_r02c01 and 203981580019_r04c01
+- 203983970103_r09c01 and 203981580019_r08c01
+- 203983970103_r12c01 and 203981580019_r10c01
+- 203983970156_r05c01 and 203981580019_r03c01
+- 203983970156_r07c02 and 203981580019_r05c01
+- 203983970156_r12c02 and 203981580019_r07c01
+- 203981020061_r12c01 and 204167220054_r01c01
+- 203980210174_r08c02 and 204163160026_r01c01
 
 
 The directory structure might be changed later (see [Important
@@ -432,13 +426,13 @@ warning](#important-warning))
 
 
 ### snp016
-* NIPH reference of the project: PDB1479
-* NIPH Biobankretrieval ids 966 1029
-* Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
-* Processed by lab: DeCODE genetics, Island
-* Chip used: DeCodeGenetics v3 1_v2
-* Date scanned: 20.11.2020 - 10.2.2021
-* Number of samples 49979
+- NIPH reference of the project: PDB1479
+- NIPH Biobankretrieval ids 966 1029
+- Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
+- Processed by lab: DeCODE genetics, Island
+- Chip used: DeCodeGenetics v3 1_v2
+- Date scanned: 20.11.2020 - 10.2.2021
+- Number of samples 49979
 
 idat-files are found in sub-directories of idats/ corresponding to the
 biobank-retrieval ids.  bedset are found in the same bedset/ directory,
@@ -453,13 +447,13 @@ analyzed due to too low DNA concentration.
 
 
 ### snp017
-* NIPH reference of the project: PDB1479
-* NIPH Biobankretrieval ids 1066 1077 1108 1109 1135 1146
-* Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
-* Processed by lab: DeCODE genetics, Island
-* Chip used: DeCodeGenetics v3 1_v2
-* Date scanned: 3.12.2020
-* Number of samples 49972
+- NIPH reference of the project: PDB1479
+- NIPH Biobankretrieval ids 1066 1077 1108 1109 1135 1146
+- Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
+- Processed by lab: DeCODE genetics, Island
+- Chip used: DeCodeGenetics v3 1_v2
+- Date scanned: 3.12.2020
+- Number of samples 49972
 
 
 Since DeCODE delivered idat-files and bedsets in 6 directories
@@ -472,13 +466,13 @@ The samplesheet_snp017.csv also contains 32 samples that were not
 analyzed due to too low DNA concentration.
 
 ### snp018
-* NIPH reference of the project: PDB1479
-* NIPH Biobankretrieval ids 1273 1409 1413 1531 1532
-* Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
-* Processed by lab: DeCODE genetics, Island
-* Chip used: DeCodeGenetics v3 1_v2
-* Date scanned: 20.11.2020 - 10.2.2021
-* Number of samples 15975
+- NIPH reference of the project: PDB1479
+- NIPH Biobankretrieval ids 1273 1409 1413 1531 1532
+- Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
+- Processed by lab: DeCODE genetics, Island
+- Chip used: DeCodeGenetics v3 1_v2
+- Date scanned: 20.11.2020 - 10.2.2021
+- Number of samples 15975
 
 idat-files are found in sub-directories of idats/ corresponding to the
 biobank-retrievals.
@@ -491,13 +485,13 @@ other fam-files.  The directory structure might be changed later (see
 [Important warning](#important-warning))
 
 ### snp019
-* NIPH reference of the project: PDB2217
-* NIPH Biobankretrieval ids 913 914 915
-* Project lead: Morten Vatn
-* Processed by lab: Laboratorium Universitätsklinik Schlesvig Holstein, Kiel, Germany
-* Chip used: GSAMD-24v2-0_20024620_B1
-* Date scanned: 26.7.2019 - 5.2.2020
-* Number of samples 1164
+- NIPH reference of the project: PDB2217
+- NIPH Biobankretrieval ids 913 914 915
+- Project lead: Morten Vatn
+- Processed by lab: Laboratorium Universitätsklinik Schlesvig Holstein, Kiel, Germany
+- Chip used: GSAMD-24v2-0_20024620_B1
+- Date scanned: 26.7.2019 - 5.2.2020
+- Number of samples 1164
 
 This is a smaller set that is almost certainly re-genotyped in one of
 the set genotyped by the Norment project (search above) set . It might
