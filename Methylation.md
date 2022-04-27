@@ -30,7 +30,7 @@
   - [met006](#met006)
   - [met007](#met007)
   - [met008](#met008)
-  - [met009 (under preparation)](#met009-under-preparation)
+  - [met009](#met009)
 
 # Introduction
 This page is about methylation data found on
@@ -309,11 +309,11 @@ decrease.
 Subdirectories are
 
 - 3\_boxplots boxplot of log2()-values from
-  intensity measures from control probes for each sample
+  intensity measures from control probes for each sample. 
 
 - 6\_density\_plots genomewide density from RAW
   methylation values compared to after ssNoob is applied. Estimated
-  from a random (set.seed) selection of 50000 CpGs.
+  from a random (set.seed) selection of 50000 CpGs. 
 
 - 14\_density\_plots Similar to
   6\_density\_plots, but with genomewide density
@@ -331,11 +331,13 @@ example *met004*\_**child**-*02*\_3\_control\_probe\_PCA\_plot.pdf is for
 the met004 set - a set split in child and parents. Furthermore it is
 the second batch of childs.
 
+The underlying data for the plots are found under the results directory, see below. 
+
 The plots found are
 
 - 3\_control\_probe\_PCA\_plot.pdf PC2 against PC1 from PCA of
-  log2()-values from intensity measures from control probe
-
+  log2()-values from intensity measures from control probe. 
+  
 - 8\_qc\_plot.pdf minfi qc plot - median intensity from methylated vs
   unmethylated intensities. A mean of these being less than 10.5
   indicates bad sample/low signal
@@ -371,7 +373,8 @@ colnames and rownames.
 - 2\_SNP\_Betas.rds Matrix of beta values for the 65 (450k) or 60 (EPIC)
 SNPs on the array. Rows - rs id, column - samples
 
-- 3\_control\_probe\_PCA.rds  The PCA object of PCA analysis from control probes
+- 3\_control\_probe\_PCA.rds The PCA object of PCA analysis from
+  control probes described under plots.
 
 - 4\_bisulphite\_conversions.csv The calculated bisulphite conversion
   rate for each sample
@@ -414,6 +417,10 @@ chromosome probes, and median intenisty across X chromosome probes
 
 # Individual datasets
 
+Number of samples are specified to be 'original number of
+samples'. This is because some participants have withdrawn from MoBa
+and their sample information has been deleted. 
+
 ## met001
 - NIPH reference of the project: PDB594/Biobankretrieval 414
 - Project lead: Wenche Nystad
@@ -421,7 +428,7 @@ chromosome probes, and median intenisty across X chromosome probes
 - Processed by lab:
 - Chip used: Illumina Infinium 450k BeadChip
 - Date scanned: 2011?
-- Number of samples: 1204 (including controls and failed/low
+- Original number of samples: 1204 (including controls and failed/low
   concentration)
 - Also referred in literature/other places as MoBa-1
 
@@ -438,7 +445,7 @@ Sample info: Singleton childs only, umbilical cord blood
 - Processed by lab:
 - Chip used: Illumina Infinium 450k BeadChip
 - Date scanned: 2013.1.14 - 24.2.2013
-- Number of samples: 864 (including controls, failed/low 
+- Original number of samples: 864 (including controls, failed/low 
   concentration and probably duplicates)
 - Also referred in literature/other places as MoBa-2
 
@@ -455,7 +462,7 @@ Sample info: Singleton childs only, umbilical cord blood
 - Processed by lab: IARC (Lyon, France)
 - Chip used: Illumina Infinium 450k BeadChip
 - Date scanned: Between August and December 2013
-- Number of samples: 264
+- Original number of samples: 264
 - Also referred to as MoBa-3
 
 Note the we currently do not have sample_plate/well info in the
@@ -473,7 +480,7 @@ WARNING: The Sex column in the samplesheet cannot be trusted (always 1)
 - Processed by lab: Life and Brain Laboratory, Bonn, Germany
 - Chip used: Illumina Infinium  Human MethylationEPIC BeadChip V1 manifest B3
 - Date scanned: 2019.6.3 - 2019.7.4
-- Number of samples: 6046
+- Original number of samples: 6046
 
 Sample info: Triads with [k1/k2](sampleTypes) blood for parents,
 umbilical cord blood for childs
@@ -485,7 +492,7 @@ umbilical cord blood for childs
 - Processed by lab: Erasmus (Rotterdam, the Netherlands)
 - Chip used: Illumina Infinium Human MethylationEPIC BeadChip V1 manifest B5
 - Date scanned: 2020.06.24
-- Number of samples: 1000
+- Original number of samples: 1000
 
 Consists only of mothers
 
@@ -498,7 +505,7 @@ Consists only of mothers
 - Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
 - Chip used: Illumina Infinium 450k BeadChip
 - Date scanned: 2015
-- Number of samples: 384
+- Original number of samples: 384
 - Selection criteria: 
 
 Sample info: Childs only, umbilical cord blood
@@ -510,7 +517,7 @@ Sample info: Childs only, umbilical cord blood
 - Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
 - Chip used: Illumina Infinium Human MethylationEPIC BeadChip
 - Date scanned: April-May 2019
-- Number of samples: 261
+- Original number of samples: 261
 - Selection criteria: 
 
 Sample info: Childs only, umbilical cord blood
@@ -521,17 +528,17 @@ Sample info: Childs only, umbilical cord blood
 - Processed by lab: Erasmus (Rotterdam)
 - Chip used: Illumina Infinium  Human MethylationEPIC BeadChip manifest B5 (???)
 - Date scanned: 2021.07.13
-- Number of samples: 3741 (?) to be checked
+- Original number of samples: 3741 (?) to be checked
 
 Sample Info: Same as/see met004
 
-## met009 (under preparation)
+## met009
 - NIPH reference of the project: PDB1605/Biobankretrieval 958 and 1161
 - Project lead: Nur Duale
 - Processed by lab: Life and Brain Laboratory, Bonn, Germany
 - Chip used: Illumina Infinium  Human MethylationEPIC BeadChip V1 manifest B3
 - Date scanned: 2021.07.20 - 2021.07.30
-- Number of samples: 1456
+- Original number of samples: 1456
 
 Sample info: Triads with [k1/k2/m](sampleTypes) blood for parents,
 umbilical cord blood for childs
