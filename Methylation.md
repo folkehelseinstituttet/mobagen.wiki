@@ -14,6 +14,23 @@
   - [Details on what is done in the QC](#details-on-what-is-done-in-the-qc)
     - [Set splitting](#set-splitting)
     - [QC Pipeline Workflow](#qc-pipeline-workflow)
+      - [Step 0 - splitting large datasets](#step-0---splitting-large-datasets)
+      - [Step 1 - Build RGset](#step-1---build-rgset)
+      - [Step 2 - Filter probes from RGset](#step-2---filter-probes-from-rgset)
+      - [Step 3 - PCA plot/boxplots of control probes](#step-3---pca-plotboxplots-of-control-probes)
+      - [Step 4 - Filter samples](#step-4---filter-samples)
+      - [Step 5 - Preprocess RGChannelSet to MethylSet widt ss-Noob](#step-5---preprocess-rgchannelset-to-methylset-widt-ss-noob)
+      - [Step 6 - Genomwide density plots](#step-6---genomwide-density-plots)
+      - [Step 7 - Filter out samples that failed manual QC](#step-7---filter-out-samples-that-failed-manual-qc)
+      - [Step 8 - QC plot for selected preprocessing method](#step-8---qc-plot-for-selected-preprocessing-method)
+      - [Step 9 - Estimate cell type proportions](#step-9---estimate-cell-type-proportions)
+      - [Step 10 - Convert GenomicMethylSet to GenomicRatioSet and add annotations](#step-10---convert-genomicmethylset-to-genomicratioset-and-add-annotations)
+      - [Step 11 - Sex prediction and removement of discordant gender/predicted sex samples](#step-11---sex-prediction-and-removement-of-discordant-genderpredicted-sex-samples)
+      - [Step 12 - Seperate out sex chromosome measurements from autosomal measurements](#step-12---seperate-out-sex-chromosome-measurements-from-autosomal-measurements)
+      - [Step 13 - BMIQ on beta values from GenomicRatioSet](#step-13---bmiq-on-beta-values-from-genomicratioset)
+      - [Step 14 - Plot density after BMIQ](#step-14---plot-density-after-bmiq)
+      - [Step 15 - Plot histogram of differences](#step-15---plot-histogram-of-differences)
+      - [(Step 16 - Clean up)](#step-16---clean-up)
       - [More information](#more-information)
   - [Directories and results available](#directories-and-results-available)
     - [input](#input)
@@ -159,30 +176,36 @@ Feel free to merge them yourself if you want.
 ### QC Pipeline Workflow
 (The source code will probably be available for all to see on GitHub).
 
+#### Step 0 - splitting large datasets
+Memory limitations will cause systems to crash/use slowly so big sets
+are split. This is configured in
+`MetCommon/QC/input/globalConfig.yaml`
+
+#### Step 1 - Build RGset
 - load iDat files to RGset (all information in minfi object format)
 
-- filter probes from RGset
-	- poor quality probes (detection p-value larger than 0.01 for more than 5 % of the samples)
-	- cross-hybridizing probes (probes shown to have more than 1 possible binding site in the genome)
-	- non-CpG methylation (CpH, (H = A, C or T))
-	- probes influenced by SNPs with higher than 0.05 MAF. SNP placed
-      in interrogated CpG or at the neighboring positions
+#### Step 2 - Filter probes from RGset
+- poor quality probes (detection p-value larger than 0.01 for more than 5 % of the samples)
+- cross-hybridizing probes (probes shown to have more than 1 possible binding site in the genome)
+- non-CpG methylation (CpH, (H = A, C or T))
+- probes influenced by SNPs with higher than 0.05 MAF. SNP placed in
+  interrogated CpG or at the neighboring positions
 
-- create boxplot and PCA plot of control probes:
-	- PCA pot: PC2 against PC1 from PCA of approximately 1200 Red and Green channel control probes
-		- meant to use as documentation and to get intuition of possible amount of outliers
-	- boxplot of control probe values for each sample
-		- if a sample has outlying pattern, such as very narrow range of values -> remove sample
+#### Step 3 - PCA plot/boxplots of control probes
+- PCA plot: PC2 against PC1 from PCA of approximately 1200 Red and Green channel control probes
+	- meant to use as documentation and to get intuition of possible amount of outliers
+- boxplot of control probe values for each sample
+	- if a sample has outlying pattern, such as very narrow range of values -> remove sample
 
+#### Step 4 - Filter samples 
 - filter samples with:
 	- more than 25% missing/infinite values for control probes
 	- more than 10% probes with high detection p value (> 0.01)
 	- less than 90% bisulphite conversion rate (calculated with
       bscon() function, which uses bisulphite conversion control
       probes to estimate conversion rate)
-	
-- preprocess with ss-Noob:
-	- single-sample-(normal-exponential out-of-band) method used for
+#### Step 5 - Preprocess RGChannelSet to MethylSet widt ss-Noob
+- single-sample-(normal-exponential out-of-band) method used for
       background subtraction and dye-bias correction. It uses
       out-of-band probes to estimate a normal-exponential background
       signal for each color channel, and normalizes the signal from
@@ -192,56 +215,81 @@ Feel free to merge them yourself if you want.
       sample. It has been shown to be one of the better background
       subtraction and dye-bias correction methods:
       https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5408810/
-	- from the authors of ssNoob: "We note that on the Beta value
-      scale, there is no difference between values returned by Noob or
+- from the authors of ssNoob: "We note that on the Beta value scale,
+      there is no difference between values returned by Noob or
       ssNoob. Differences are confined to the methylated and
       unmethylated signals."
+
+#### Step 6 - Genomwide density plots
 
 - plotting of genomewide densities of RAW methylation data and after
   ssNoob is applied
 	- if a sample has clear outlying distribution from the others,
       remove sample
 
-- removing samples based on outlying pattern
+#### Step 7 - Filter out samples that failed manual QC
+Manual inspection of earlier results (mainly PCA (step 3) and
+genomwide density plots (step 6) resulted in samples that will be
+removed from further QC due to poor quality.
+
+These are documented in
+`QC/input/met*_manual_remove_samples_bad_density.txt`for every set.
+
+#### Step 8 - QC plot for selected preprocessing method
+
+#### Step 9 - Estimate cell type proportions
 
 - check median methylated intensity against median unmethylated
   intensity, and remove samples with (median_M + median_U)/2 <
   10.5. Indicates low signal from either one or both channels.
 
 - cell type proportion estimation. Uses either Blood reference set or
-CordBlood reference set, dependening on input to config.yaml.  Blood
-reference set: DOI: 10.1371/journal.pone.0041361 CordBlood reference
-set: doi: 10.1080/15592294.2016.1161875
+CordBlood reference set, dependening on input to config.yaml
+  - Blood reference set: http://dx.doi.org/10.1371/journal.pone.0041361
+  - CordBlood reference set: http://dx.doi.org/10.1080/15592294.2016.1161875
 
-- sex prediction and removement of sex discordant samples between
-  given sex and predicted sex
-	- measures the median intensity values from combined methylated
-      and unmethylated signal from Y chromsome probes and the same for
-      X chromosome probes. If the differences between these medians is
-      more than 2 (less than -2) a female is predicted.
+#### Step 10 - Convert GenomicMethylSet to GenomicRatioSet and add annotations
+
+#### Step 11 - Sex prediction and removement of discordant gender/predicted sex samples
+
+- measures the median intensity values from combined methylated and
+unmethylated signal from Y chromsome probes and the same for X
+chromosome probes. If the differences between these medians is more
+than 2 (less than -2) a female is predicted.
+
+
 	
-- seperate out sex chromosome measurements from autosomal measurements
+#### Step 12 - Seperate out sex chromosome measurements from autosomal measurements
 
-- do BMIQ: probe type normalisation. The Beadchips have 2 different
-  probe designs, I and II. These have a clear difference in dynamic
-  range for the obtained methylation measurements. BMIQ projects the
-  global distribution of probe type II measurements onto the
-  distribution of probe type I, meaning that the methylation values
-  from probe type II measuements are slightly shifted. This is
-  especially an usual step when analysing regions of data,
-  i.e. looking for differentially methylation regions. It is also
-  believed that the dynamic range of probe type I is more correct than
-  probe type II. BMIQ also calculates only within each sample.
+#### Step 13 - BMIQ on beta values from GenomicRatioSet
 
-- plotting og genomewide distribution of methylation values after BMIQ
-  is applied.
+The Beadchips (450k/EPIC) have 2 different probe designs, I and
+II. These have a clear difference in dynamic range for the obtained
+methylation measurements. 
 
-- plot histogram of differences between raw methylation values and
-  after ssNoob is applied, and between methylation values after ssNoob
-  is applied and BMIQ is applied. These plots are for documenting the
-  difference after each major normalization method is applied.
+BMIQ projects the global distribution of probe type II measurements
+onto the distribution of probe type I, meaning that the methylation
+values from probe type II measuements are slightly shifted. This is
+especially an usual step when analyzing regions of data, i.e. looking
+for different methylation regions. It is also believed that the
+dynamic range of probe type I is more correct than probe type II.
 
-- clean up and delete unnecassry data stored at intermediate steps
+BMIQ is calculated only within each sample.
+
+#### Step 14 - Plot density after BMIQ
+plots created of genomewide distribution of methylation values after
+BMIQ is applied.
+
+#### Step 15 - Plot histogram of differences
+Plot histogram of differences between raw methylation values and after
+ssNoob is applied, and between methylation values after ssNoob is
+applied and BMIQ is applied. These plots are for documenting the
+difference after each major normalization method is applied.
+
+#### (Step 16 - Clean up)
+
+Clean up and delete unnecessary temporary data stored at intermediate
+steps.
 
 
 #### More information
@@ -265,6 +313,9 @@ are performed on the original (non-log) scale.
 ## Directories and results available
 Results of the QC are found under each individual set, in a
 subdirectory called QC. Child/parent splitting my occur if relevant.
+
+Resultfiles contain numberes that can be traced back to the QC-step. For example,  `met009\_child-01_4_probes_failed_per_sample_p0.01.csv` is from set met009, child-01 batch, step 4. 
+
 
 ### input
 The yaml-files found here document various parameters used during the QC like, QC thresholds and
