@@ -16,9 +16,11 @@ Regardless of what you choose to use, the MoBa Genetics team cannot
 help you install software you need on TSD - Contact TSD directly.
 
 The home of the MoBa Genetic data on TSD is
-/tsd/p229mobagenetics/data/durable (windows users will want to mount
-up \\\tsd-evs\p229mobagenetics\data\durable). Furthermore, almost everybody
+`/tsd/p229mobagenetics/data/durable` (windows users will want to mount
+up `\\tsd-evs\p229mobagenetics\data\durable`). Furthermore, almost everybody
 will want to access the structure MOBAGENETICS-V1.
+
+The corresponding home for [methylation](Methylation) data is `/tsd/p229mobagenetics/data/durable`
 
 ### First time instructions for Windows users
 

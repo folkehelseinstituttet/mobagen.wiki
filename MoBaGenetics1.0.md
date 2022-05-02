@@ -42,7 +42,7 @@ sparse backbone for pre-phasing all samples together that would have
 made harmonization a lot easier.
 
 To find the data, assuming that you have secured access to TSD, is
-described on the [Access data from TSD](Access data from TSD) page.
+described on the [Access data from TSD](Access-data-from-TSD) page.
 
 One you have touched base with V1.0, you will see a MERGE
 sub-directory (see below) that you probably will end up
