@@ -557,19 +557,19 @@ Consists only of mothers
 - Chip used: Illumina Infinium 450k BeadChip
 - Date scanned: 2015
 - Original number of samples: 384
-- Selection criteria: 
+- Selection criteria: ADHD/Paracetamol
 
 Sample info: Childs only, umbilical cord blood
 ## met007
 - NIPH reference of the project: PDB1299/Biobankretrieval 943
-- Project title: Epigenetic effects of parcetamol during pregnancy and
+- Project title: Epigenetic effects of paracetamol during pregnancy and
   the risk of neurodevelopmental disorders (ADHD) in childhood
 - Project lead: Robert Lyle
 - Processed by lab: Norwegian Radium Hospital, Department of Medical Genetics
 - Chip used: Illumina Infinium Human MethylationEPIC BeadChip
 - Date scanned: April-May 2019
 - Original number of samples: 261
-- Selection criteria: 
+- Selection criteria: ADHD/Paracetamol
 
 Sample info: Childs only, umbilical cord blood
 
@@ -580,6 +580,7 @@ Sample info: Childs only, umbilical cord blood
 - Chip used: Illumina Infinium  Human MethylationEPIC BeadChip manifest B5 (???)
 - Date scanned: 2021.07.13
 - Original number of samples: 3741 (?) to be checked
+- Selection criteria: Obesity/diabetes for childs
 
 Sample Info: Same as/see met004
 
@@ -590,6 +591,7 @@ Sample Info: Same as/see met004
 - Chip used: Illumina Infinium  Human MethylationEPIC BeadChip V1 manifest B3
 - Date scanned: 2021.07.20 - 2021.07.30
 - Original number of samples: 1456
+- Selection criteria: ADHD
 
 Sample info: Triads with [k1/k2/m](sampleTypes) blood for parents,
 umbilical cord blood for childs
