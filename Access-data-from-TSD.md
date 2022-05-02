@@ -4,9 +4,11 @@
 - [Further documentation](#further-documentation)
 
 # Background
-This page is of use to you only after you getting access to MoBa
-Genetics data as well as to
+This page is of use to you only after you getting access to [MoBa
+Genetics data](https://www.fhi.no/en/studies/moba/for-forskere-artikler/research-and-data-access/) as well as to
 [TSD](https://www.uio.no/english/services/it/research/sensitive-data).
+
+
 
 ## Windows vs Linux clients
 You can access TSD with both - in the documentation below we will
@@ -15,7 +17,7 @@ refer to paths on the unix form, using / to separate directories.
 Regardless of what you choose to use, the MoBa Genetics team cannot
 help you install software you need on TSD - Contact TSD directly.
 
-The home of the MoBa Genetic data on TSD is
+The home of the [MoBa Genetic data](MoBa-Genetics-Wikipage) on TSD is
 `/tsd/p229mobagenetics/data/durable` (windows users will want to mount
 up `\\tsd-evs\p229mobagenetics\data\durable`). Furthermore, almost everybody
 will want to access the structure MOBAGENETICS-V1.
@@ -28,7 +30,7 @@ Windows users should mount the disk when accessing TSD for the first
 time: Inside TSD, open the file explorer and right-click _This PC_ and
 select _Map network drive_ from the menu. The drive name could be M:
 (for MoBa) and the folder name is
-\\\tsd-evs\p229mobagenetics\data\durable (type it instead of using
+`\\tsd-evs\p229mobagenetics\data\durable` (type it instead of using
 Browse). Select “Reconnect at sign-in” for convenience and press
 Finish.
 
