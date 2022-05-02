@@ -1,27 +1,24 @@
-<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
-**Table of Contents**
-
+# Table of contents <!-- :TOC_4_gh: -->
 - [How do I get access to genetic data from MoBa?](#how-do-i-get-access-to-genetic-data-from-moba)
-    - [How to obtain access](#how-to-obtain-access)
-    - [How to acknowledge the use of the data](#how-to-acknowledge-the-use-of-the-data)
+  - [How to obtain access](#how-to-obtain-access)
+  - [How to acknowledge the use of the data](#how-to-acknowledge-the-use-of-the-data)
 - [What is ...](#what-is-)
-    - [MoBa](#moba)
-    - [TSD](#tsd)
+  - [MoBa](#moba)
+  - [TSD](#tsd)
 - [What data are you interested in](#what-data-are-you-interested-in)
-    - [GWAS data](#gwas-data)
-    - [Methylation data](#methylation-data)
-    - [Telomere](#telomere)
+  - [GWAS data](#gwas-data)
+  - [Methylation data](#methylation-data)
+  - [Telomere, metabolomics and exome data](#telomere-metabolomics-and-exome-data)
+  - [Questionnaires](#questionnaires)
 - [Individuals and Samples](#individuals-and-samples)
-    - [Can individuals have samples in different sets](#can-individuals-have-samples-in-different-sets)
-- [Where can I get more help and info?](#where-can-i-get-more-help-and-info)
-    - [Official info from the Norwegian Institute of Public Health (NIPH)](#official-info-from-the-norwegian-institute-of-public-health-niph)
-    - [Slack](#slack)
+  - [Can individuals have samples in different sets](#can-individuals-have-samples-in-different-sets)
+-  [Where can I get more help and info?](#where-can-i-get-more-help-and-info)
+  - [Official info from the Norwegian Institute of Public Health (NIPH)](#official-info-from-the-norwegian-institute-of-public-health-niph)
+  - [Slack](#slack)
 - [How to access data](#how-to-access-data)
-    - [Can I use other platforms to analyze data than TSD?](#can-i-use-other-platforms-to-analyze-data-than-tsd)
+  - [Can I use other platforms to analyze data than TSD?](#can-i-use-other-platforms-to-analyze-data-than-tsd)
 - [How to return analyzed data to MobaGenetics](#how-to-return-analyzed-data-to-mobagenetics)
 - [Can I share data/results (such as QC) with other projects](#can-i-share-dataresults-such-as-qc-with-other-projects)
-
-<!-- markdown-toc end -->
 
 # How do I get access to genetic data from MoBa?
 You will find details on the [NIPH site](https://www.fhi.no/en/studies/moba/for-forskere-artikler/genetic-data-from-the-norwegian-mother-and-child-cohort-study-mobagenetics/). 
@@ -49,38 +46,54 @@ for
 papers](https://www.fhi.no/en/studies/moba/for-forskere-artikler/checklist-for-papers/)
 
 
-
 # What is ...
 ## MoBa
 See https://www.fhi.no/en/studies/moba/ . For projects that already
-have - or are applying for data see (in norwegian)
+have - or are applying for data see (in Norwegian)
 https://www.fhi.no/studier/moba/forskere/moba-prosjekter/ .
 ## TSD
 See https://www.uio.no/english/services/it/research/sensitive-data/.
 It is, for now, the only platform that will let you access the data.
 
 # What data are you interested in
+
+Note that not all participants have agreed to share biological
+material. This comes in addition to participants that have withdrawn
+completely from the cohort. So there are participant where
+[questionnaire](Questionnaires) data exist, but no data from
+biological samples.
+
+
 ## GWAS data
 As of March 2021, only snpArray/GWAS data are published, see [Version
 1.0](MoBaGenetics1.0) and the unfinished [Version
 1.5](MoBaGenetics1.5). You might want to check out the entry on [sharing of QC](#can-i-share-dataresults-such-as-qc-with-other-projects) below. 
 
+In theory, the whole MoBa cohort has been genotyped but there are some
+pitfalls, mostly the lack of some biological samples (see above).
+
 ## Methylation data
 These are not part of MoBa Genetics - the  name MoBa
 Genetics is reserved for GWAS data).
 
-We have slowly started the way towards publishing these - as of
-October 2021 only a subset of our data are published, and for now only
-raw idat files.  See more on [Methylation](Methylation).
+See more on [Methylation](Methylation).
 
 Since there are so few methylation data available, there is currently no
 extra charge for using methylation data if you already have access to
 GWAS (snpArray) data.
 
 
-## Telomere 
-These are not yet part of MoBa Genetics - (actually the name MoBa
-Genetics will be reserved for GWAS data).
+## Telomere, metabolomics and exome data
+We have a received small set of these data, but they are not ready for
+sharing. We are currently prioritizing GWAS and Methylation. Refer to
+[the official MoBa site](https://www.fhi.no/en/studies/moba/) -
+particularly the contact link.
+
+## Questionnaires
+Refer to
+[the official MoBa site](https://www.fhi.no/en/studies/moba/) -
+particularly the contact link. There is a [separate sub-page concerning questionnaires](https://www.fhi.no/en/studies/moba/for-forskere-artikler/viktige-dokumenter-for-moba-forskere/)
+
 
 
 # Individuals and Samples
