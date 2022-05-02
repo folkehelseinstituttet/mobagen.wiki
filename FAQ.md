@@ -63,18 +63,22 @@ completely from the cohort. So there are participant where
 [questionnaire](Questionnaires) data exist, but no data from
 biological samples.
 
+Regardless of what data you need, you need approval first, see [How to
+obtain access](#How-to-obtain-access) above.
 
 ## GWAS data
 As of March 2021, only snpArray/GWAS data are published, see [Version
 1.0](MoBaGenetics1.0) and the unfinished [Version
-1.5](MoBaGenetics1.5). You might want to check out the entry on [sharing of QC](#can-i-share-dataresults-such-as-qc-with-other-projects) below. 
+1.5](MoBaGenetics1.5). You might want to check out the entry on
+[sharing of
+QC](#can-i-share-dataresults-such-as-qc-with-other-projects) below.
 
 In theory, the whole MoBa cohort has been genotyped but there are some
-pitfalls, mostly the lack of some biological samples (see above).
+pitfalls, mostly the fact that we lack some biological samples (roughly around 30000 out of 25000).
 
 ## Methylation data
-These are not part of MoBa Genetics - the  name MoBa
-Genetics is reserved for GWAS data).
+(These are not technically part of MoBa Genetics - the  name MoBa
+Genetics is reserved for GWAS data))
 
 See more on [Methylation](Methylation).
 
@@ -84,7 +88,7 @@ GWAS (snpArray) data.
 
 
 ## Telomere, metabolomics and exome data
-We have a received small set of these data, but they are not ready for
+We have a received small sets of these data, but they are not ready for
 sharing. We are currently prioritizing GWAS and Methylation. Refer to
 [the official MoBa site](https://www.fhi.no/en/studies/moba/) -
 particularly the contact link.
