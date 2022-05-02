@@ -51,22 +51,19 @@
 
 # Introduction
 This page is about methylation data found on
-p229methylation/data/durable/Datasets on TSD.  The data is neither
-complete nor in it's final form, the same disclaimers exists as for
-the corresponding GWAS data in [MoBa Genetics 1.5](MoBaGenetics1.5).
+p229methylation/data/durable/Datasets on TSD.
 
-However, as of 2022.2.4 we have share all the methylation data we have
-returned as well as a QC'ed set.
-
-Data is available on TSD infrastructure. 
+Raw data and QC results are shared on [TSD for those with
+access](Access-data-from-TSD).
 
 ## WARNING. PLEASE READ
 (... and excuse the caps-lock. But this is really important).
 
 The NIPH has an obligation to remove all data (including methylation
 data) from MoBa participants that have withdrawn their consent. This
-means that raw-data and QC'ed data from individuals might be removed
-from TSD with no or very short warning.
+means that raw-data and QC'ed results from withdrawn individuals has
+been removed. Furthermore more data will be removed with sort/no
+warning when more individuals withdraw their consent.
 
 See more details on the [withdrawal](withdrawal) page. 
 
