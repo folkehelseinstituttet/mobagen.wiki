@@ -1,43 +1,50 @@
 This page contains a history and to a certain degree a road map on
 [Methylation](Methylation) data from MoBa
 
-<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
-**Table of Contents**
-
+# Table of contents <!-- :TOC_4_gh: -->
 - [Status](#status)
 - [Changelog](#changelog)
-    - [February 2022](#february-2022)
-        - [Sample delete and new QC](#sample-delete-and-new-qc)
-        - [QC published](#qc-published)
-    - [January 2022](#january-2022)
-        - [QC plots (pilot) updated with public plots](#qc-plots-pilot-updated-with-public-plots)
-        - [QC-result pilot updated](#qc-result-pilot-updated)
-        - [met006 - confirmed correct idat files](#met006---confirmed-correct-idat-files)
-        - [met006 - updated raw-data](#met006---updated-raw-data)
-        - [met003 qc-results for discussion](#met003-qc-results-for-discussion)
-        - [met004 split in child and parent](#met004-split-in-child-and-parent)
-    - [December 2021](#december-2021)
-        - [Tentative QC-directory set up](#tentative-qc-directory-set-up)
-        - [Updated sample-sheets (met001-met002)](#updated-sample-sheets-met001-met002)
-    - [November 2021](#november-2021)
-        - [Updated sample-sheets (met003-met008)](#updated-sample-sheets-met003-met008)
-        - [Updated sample-sheets (met003, met004, met008)](#updated-sample-sheets-met003-met004-met008)
-    - [October 2021](#october-2021)
-        - [met008](#met008)
-        - [met004 and met005](#met004-and-met005)
-        - [met003](#met003)
-        - [met002](#met002)
-        - [met001](#met001)
-        - [met006 and met007](#met006-and-met007)
+  - [May 2022](#may-2022)
+    - [New dataset met009 published](#new-dataset-met009-published)
+  - [February 2022](#february-2022)
+    - [Sample delete and new QC](#sample-delete-and-new-qc)
+    - [QC published](#qc-published)
+  - [January 2022](#january-2022)
+    - [QC plots (pilot) updated with public plots](#qc-plots-pilot-updated-with-public-plots)
+    - [QC-result pilot updated](#qc-result-pilot-updated)
+    - [met006 - confirmed correct idat files](#met006---confirmed-correct-idat-files)
+    - [met006 - updated raw-data](#met006---updated-raw-data)
+    - [met003 qc-results for discussion](#met003-qc-results-for-discussion)
+    - [met004 split in child and parent](#met004-split-in-child-and-parent)
+  - [December 2021](#december-2021)
+    - [Tentative QC-directory set up](#tentative-qc-directory-set-up)
+    - [Updated sample-sheets (met001-met002)](#updated-sample-sheets-met001-met002)
+  - [November 2021](#november-2021)
+    - [Updated sample-sheets (met003-met008)](#updated-sample-sheets-met003-met008)
+    - [Updated sample-sheets (met003, met004, met008)](#updated-sample-sheets-met003-met004-met008)
+  - [October 2021](#october-2021)
+    - [met008](#met008)
+    - [met004 and met005](#met004-and-met005)
+    - [met003](#met003)
+    - [met002](#met002)
+    - [met001](#met001)
+    - [met006 and met007](#met006-and-met007)
 - [What to expect](#what-to-expect)
-    - [Raw data sets](#raw-data-sets)
-    - [QC](#qc)
-
-<!-- markdown-toc end -->
+  - [Raw data sets](#raw-data-sets)
+  - [QC](#qc)
 
 # Status
 TSD p229methylation only contains raw data-set, and only for some of the sets.
 # Changelog
+
+## May 2022
+### New dataset met009 published
+02.05.2022 [met009](Methylation#met009) has now been published,
+including QC results. The (common) documentation on the [QC
+pipeline](Methylation#QC) is clearer/better.
+
+Feel  free to  report strangeness,  a lots  of new  scripts have  been
+created to automate new parts of the production/publishing process!
 
 ## February 2022
 
