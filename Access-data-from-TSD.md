@@ -5,8 +5,11 @@
 
 # Background
 This page is of use to you only after you getting access to [MoBa
-Genetics data](https://www.fhi.no/en/studies/moba/for-forskere-artikler/research-and-data-access/) as well as to
-[TSD](https://www.uio.no/english/services/it/research/sensitive-data). Make sure to have received confirmation of the access before you spend to much time debugging.
+Genetics
+data](https://www.fhi.no/en/studies/moba/for-forskere-artikler/research-and-data-access/)
+as well as to
+[TSD](https://www.uio.no/english/services/it/research/sensitive-data). Make
+sure you have received access confirmation of before you try accessing data.
 
 ## Windows vs Linux clients
 You can access TSD with both - in the documentation below we will
