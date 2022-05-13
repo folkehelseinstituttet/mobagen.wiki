@@ -9,14 +9,19 @@ Genetics
 data](https://www.fhi.no/en/studies/moba/for-forskere-artikler/research-and-data-access/)
 as well as to
 [TSD](https://www.uio.no/english/services/it/research/sensitive-data). Make
-sure you have received access confirmation of before you try accessing data.
+sure you have received access confirmation from your MoBa administrator before you try accessing data.
+
+Here is a link for [contacting
+TSD](https://www.uio.no/english/services/it/research/sensitive-data/contact/)
+directly.
+
 
 ## Windows vs Linux clients
 You can access TSD with both - in the documentation below we will
 refer to paths on the unix form, using / to separate directories.
 
 Regardless of what you choose to use, the MoBa Genetics team cannot
-help you install software you need on TSD - Contact TSD directly.
+help you install software you need on TSD - [Contact TSD](https://www.uio.no/english/services/it/research/sensitive-data/contact/) directly.
 
 The home of the [MoBa Genetic data](MoBa-Genetics-Wikipage) on TSD is
 `/tsd/p229mobagenetics/data/durable` (windows users will want to mount
