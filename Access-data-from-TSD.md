@@ -36,8 +36,9 @@ Finish.
 
 If you have problems or want to map up more drives, refer The TSD
 documentation [Map up network
-drives](http://www.uio.no/english/services/it/research/storage/sensitive-data/use-tsd/directories-files/shortcuts/index.html)
-for details.
+drives](https://www.uio.no/english/services/it/research/sensitive-data/help/windows-shortcuts.html)
+for details. Also note that you are not allowed to access p229 itself,
+but rather published sub-directories p229mobagenetics and p229methylation (see above).
 
 Note that since files are generated on a linux system, you might need
 some non-standard tools on windows (.gz files …) as well as
