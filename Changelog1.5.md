@@ -49,10 +49,10 @@ we investigate its completeness.
 ## April 2022
 
 ### snp008 sampleSheet changes
-26.04.22 The changes (pilot from 13.04.22) har undone.  Headers on the
-sampleSheet files are similar to before, and a new file (gsHeader.csv)
-is (sometimes) made availble for users of gs-studio. It contains
-examples on how the header should be.
+26.04.22 The sample sheet changes (pilot from 13.04.22) have been
+undone.  Headers on the sampleSheet files are similar to before, and a
+new file (gsHeader.csv) is (sometimes) made availble for users of
+gs-studio. It contains examples on how the header should be.
 
 We will gradually stop indicating the chip in the sampleSheet files:
 By definition of set, it is the same for all and belong elsewhere.
