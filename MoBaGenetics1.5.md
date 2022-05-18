@@ -16,7 +16,9 @@
     - [snp004-006](#snp004-006)
     - [snp007](#snp007)
     - [snp008](#snp008)
-    - [snp009-012 not documented yet](#snp009-012-not-documented-yet)
+    - [snp009](#snp009)
+    - [snp010](#snp010)
+    - [snp011-012 not documented yet](#snp011-012-not-documented-yet)
     - [snp013](#snp013)
     - [snp015](#snp015)
       - [snp015a](#snp015a)
@@ -144,12 +146,17 @@ for plink)
 
 
 #### idat files
-Most users will not use these, but here is documentation for the specialists ...
+Most users will not use these, but here is documentation for the
+specialists ...
 
 The directory contains idat files (directory structure can vary) as
 well as a samplesheet, typically called sampleSheet\_snp*nnn*.csv .
 
-Even though it is not generally implemented, our intension is that
+For each set, the "original number of samples" is supplied - due to
+participants withdrawing from MoBa, the number might be slightly
+lower.
+
+Even though it is not yet generally implemented, our intension is that
 idat-files are organized in subdirectories where with one for each
 Sample Plate from the chip. So an idat-file 123456789\_R01C01\_Red.idat
 will we found on the subdirectory 123456789\_R01C01
@@ -212,7 +219,7 @@ set (see above) due to duplicates.
 - Processed by lab: NTNU Genomics Core Facility, Trondheim, Norway
 - Chip used: [Illumina HumanCoreExome12v1.1](https://support.illumina.com/downloads/humancoreexome-12v1-1_product_support_files.html)
 - Date scanned: 2014?
-- Number of samples: 18972
+- Original number of samples: 18972
 
 This set is also part of [MoBaGenetics 1.0](MoBaGenetics1.0), and was
 there part of a set previously called _Harvest_ . snp002 (different
@@ -224,7 +231,18 @@ Historically, a batch effect in the HumanCoreExome12v1.1 analyzed samples in
 _Harvest_ caused two subsets. One was called good (snp001) and one called
 bad (snp002). Neither was good or bad - they where just different.
 
-For more info on selection criteria and original financing, see
+The triads in the project were selected randomly, however samples
+matching any of the following criteria were _excluded_:
+1. Stillborn
+2. Deceased
+3. Twins
+4. Non-existing Medical Birth Registry data
+5. Missing anthropometric measurements at birth in Medical Birth Registry
+6. Pregnancies where the mother did not answer the first questionnaire (Q1) (as a proxy for higher fallout rate)
+7. Missing parental DNA samples.
+
+
+For more info on original financing, see
 [projects that have contributed to MoBa
 Genetics](Projects-that-have-contributed-to-MoBa-Genetics##harvest-pdb-1438-315-1438magnusharvest24-and-315njølstadharvest12)
 
@@ -238,7 +256,7 @@ warning](#important-warning))
 - Processed by lab: NTNU Genomics Core Facility, Trondheim, Norway
 - Chip used: [Illumina HumanCoreExome12v1.1](https://support.illumina.com/downloads/humancoreexome-12v1-1_product_support_files.html)
 - Date scanned: 2014? 
-- Number of samples: 1692
+- Original number of samples: 1692
 
 This set is also part of [MoBaGenetics 1.0](MoBaGenetics1.0), and was
 there part of a set previously called _Harvest_ . snp001 (different
@@ -250,10 +268,7 @@ Historically, a batch effect in the HumanCoreExome12v1.1 analyzed samples in
 _Harvest_ caused two subsets. One was called good (snp001) and one called
 bad (snp002). Neither was good or bad - they where just different.
 
-For more info on selection criteria and original financing, see
-[projects that have contributed to MoBa
-Genetics](Projects-that-have-contributed-to-MoBa-Genetics##harvest-pdb-1438-315-1438magnusharvest24-and-315njølstadharvest12)
-
+For more info on selection criteria and original financing, see snp001 above.
 
 The directory structure might be changed later (see [Important
 warning](#important-warning))
@@ -265,7 +280,7 @@ warning](#important-warning))
 - Processed by lab: NTNU Genomics Core Facility, Trondheim, Norway
 - Chip used: [Illumina HumanCoreExome24v1.0](https://support.illumina.com/downloads/humancoreexome-24-v1-0-product-files.html)
 - Date scanned: 2015? 
-- Number of samples: 12874
+- Original number of samples: 12874
 
 This set is also part of [MoBaGenetics 1.0](MoBaGenetics1.0), and was
 there part of a set previously called _Harvest_ . snp001 and snp002
@@ -273,16 +288,14 @@ there part of a set previously called _Harvest_ . snp001 and snp002
 three sets since these data need to be QC'ed individually due to
 chip/batch effects.
 
-For more info on selection criteria and original financing, see
-[projects that have contributed to MoBa
-Genetics](Projects-that-have-contributed-to-MoBa-Genetics##harvest-pdb-1438-315-1438magnusharvest24-and-315njølstadharvest12)
+For more info on selection criteria and original financing, see snp001 above.
 
 The directory structure might be changed later (see [Important
 warning](#important-warning))
 
 ### snp004-006
 These are placeholders for either a) empty sets b) very old sets that
-are hard to figure out. They were not part of MobaGenetics 1.0
+are hard to figure out. They were not part of MobaGenetics 1.0 - but might be added here later. 
 
 ### snp007
 - NIPH reference of the project: PDB1479
@@ -291,7 +304,7 @@ are hard to figure out. They were not part of MobaGenetics 1.0
 - Processed by lab: DeCODE genetics, Island
 - Chip used: Illumina HumanOmniExpress-24v1.0.
 - Date scanned: 2014?
-- Number of samples: 2983
+- Original number of samples: 2983
 
 The set was previously known as [Norment
 Jan15](Projects-that-have-contributed-to-MoBa-Genetics#jan15-pdb-1479-1479andreassennorment-jan15).
@@ -317,8 +330,8 @@ warning](#important-warning))
 - Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
 - Processed by lab: DeCODE genetics, Island
 - Chip used: Illumina HumanOmniExpress-24v1.0
-- Date scanned: 
-- Number of samples: 2976
+- Date scanned: Start of 2015?
+- Original number of samples: 2976
 
 snp007 and snp008 are closely related as they are both from NIPH Biobankretrieval 654
 
@@ -334,16 +347,44 @@ sentrix_id.
 The directory structure might be changed later (see [Important
 warning](#important-warning))
 
-### snp009-012 not documented yet
+### snp009
+We want to make sure that that the set is complete, and are currently (May 2022) investigating some details here.
+
+### snp010
+- NIPH reference of the project: PDB1479
+- NIPH Biobankretrieval id 887
+- Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
+- Processed by lab: DeCODE genetics, Island
+- Chip used: Illumina GSA24v1.0 with additional 50k custom SNPs added by Decode Genetics.
+- Date scanned: End of 2017 (?)
+- Original number of samples: 9632 (approximately 3000 triads)
+
+The triads in the project were selected randomly, however samples
+matching any of the following criteria were _excluded_:
+1. Stillborn
+2. Deceased
+3. Twins
+4. Non-existing Medical Birth Registry data
+5. Missing anthropometric measurements at birth in Medical Birth Registry
+6. Missing parental DNA samples.
+Note that the exclusion criteria is almost as snp001.
+
+idat-files are found in sub-directories of idats/ matching the
+sentrix_id.
+
+The directory structure might be changed later (see [Important
+warning](#important-warning))
+
+### snp011-012 not documented yet
 
 ### snp013
 - NIPH reference of the project: PDB315
-- NIPH Biobankretrieval ids 875 876
+- NIPH Biobankretrieval id 875 876
 - Project lead: Ted Reichborn-Kjennerud
 - Processed by lab: DeCODE genetics, Island
 - Chip used: DeCodeGenetics v1 v2
 - Date scanned: 18.01.2018 - 19.01.2018
-- Number of samples: 2426
+- Original number of samples: 2426
 
 There were a lot of logistic problems while receiving these data, and
 certain valuable information like well-positions of the idat-files
@@ -382,7 +423,7 @@ Common for both sets:
 
 #### snp015a
 - Chip used: DeCodeGenetics V1_v2
-- Number of samples 13505
+- Original number of samples 13505
 - Date scanned: 26.08.2019 - 28.8.2019 
 
 idat-files are found in sub-directories of idats/ corresponding to the
@@ -393,7 +434,7 @@ warning](#important-warning))
 
 #### snp015b
 - Chip used: DeCodeGenetics v3 1_v2
-- Number of samples 4432 (4418 in raw plink file due to low dna/duplicates)
+- Original number of samples 4432 (4418 in raw plink file due to low dna/duplicates)
 - Date scanned: 28.8.2019 
 
 idat-files are found in sub-directories of idats/ corresponding to the
@@ -432,7 +473,7 @@ warning](#important-warning))
 - Processed by lab: DeCODE genetics, Island
 - Chip used: DeCodeGenetics v3 1_v2
 - Date scanned: 20.11.2020 - 10.2.2021
-- Number of samples 49979
+- Original number of samples 49979
 
 idat-files are found in sub-directories of idats/ corresponding to the
 biobank-retrieval ids.  bedset are found in the same bedset/ directory,
@@ -453,7 +494,7 @@ analyzed due to too low DNA concentration.
 - Processed by lab: DeCODE genetics, Island
 - Chip used: DeCodeGenetics v3 1_v2
 - Date scanned: 3.12.2020
-- Number of samples 49972
+- Original number of samples 49972
 
 
 Since DeCODE delivered idat-files and bedsets in 6 directories
@@ -472,7 +513,7 @@ analyzed due to too low DNA concentration.
 - Processed by lab: DeCODE genetics, Island
 - Chip used: DeCodeGenetics v3 1_v2
 - Date scanned: 20.11.2020 - 10.2.2021
-- Number of samples 15975
+- Original number of samples 15975
 
 idat-files are found in sub-directories of idats/ corresponding to the
 biobank-retrievals.
@@ -491,7 +532,7 @@ other fam-files.  The directory structure might be changed later (see
 - Processed by lab: Laboratorium Universitätsklinik Schlesvig Holstein, Kiel, Germany
 - Chip used: GSAMD-24v2-0_20024620_B1
 - Date scanned: 26.7.2019 - 5.2.2020
-- Number of samples 1164
+- Original number of samples 1164
 
 This is a smaller set that is almost certainly re-genotyped in one of
 the set genotyped by the Norment project (search above) set . It might
