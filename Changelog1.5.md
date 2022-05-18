@@ -36,14 +36,23 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 18.5.22 The raw-data for [snp010](MoBaGenetics1.5#snp010) (aka [Norment
 Feb18](Projects-that-have-contributed-to-MoBa-Genetics#feb18-pdb-1479-1479andreassennorment-feb18))
 is now available.
- 
+
+Extremely observant nerds will see that the names of the idat-files
+have changed to a more standard form as compared to the raw-data
+pubished under MoBaGenetics 1.0. This should have no practical
+consequences, but we strive at streamlining formats. This makes it
+much easier to create efficient reusable pipelines during the QC.
+
+The same nerds will also notice that snp009 is not published yet, as
+we investigate its completeness.
+
 ## April 2022
 
 ### snp008 sampleSheet changes
 26.04.22 The changes (pilot from 13.04.22) har undone.  Headers on the
-sampleSheet files are similar to before, and a new file (gsHeader.csv) is
-(sometimes) made availble for users of gs-studio. It contains examples
-on how the header should be.
+sampleSheet files are similar to before, and a new file (gsHeader.csv)
+is (sometimes) made availble for users of gs-studio. It contains
+examples on how the header should be.
 
 We will gradually stop indicating the chip in the sampleSheet files:
 By definition of set, it is the same for all and belong elsewhere.
