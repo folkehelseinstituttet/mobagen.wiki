@@ -142,7 +142,7 @@ with this, but you can of course use the slack channel to discuss this
 with other members of the MoBa Genetic community.
 
 In most cases you will find both idat-files as well bedsets (suitable
-for plink)
+for `plink`).
 
 
 #### idat files
@@ -150,7 +150,7 @@ Most users will not use these, but here is documentation for the
 specialists ...
 
 The directory contains idat files (directory structure can vary) as
-well as a samplesheet, typically called sampleSheet\_snp*nnn*.csv .
+well as a samplesheet, typically called `sampleSheet_snp`*nnn*`.csv`.
 
 For each set, the "original number of samples" is supplied - due to
 participants withdrawing from MoBa, the number might be slightly
@@ -159,24 +159,23 @@ lower.
 Even though it is not yet generally implemented, our intension is that
 idat-files are organized in subdirectories where with one for each
 Sample Plate from the chip. So an idat-file 123456789\_R01C01\_Red.idat
-will we found on the subdirectory 123456789\_R01C01
+will we found on the subdirectory 123456789\_R01C01 .
 
 We are aiming to have sample-files that contain at least the same
 information as found on the [Illumina sample sheet
 format](https://sapac.support.illumina.com/content/dam/illumina-support/documents/documentation/software_documentation/genomestudio/genomestudio-2011-1/genomestudio-gx-module-v1-0-user-guide-11319121-a.pdf) -
-see appendix A. The 6 first columns will always be Sample\_Name,
-Sample\_Well, Sample\_Plate, Sample\_Group,
-Sentrix\_ID,SentrixPosition
+see appendix A. The 6 first columns will always be `Sample_Name,
+Sentrix_ID,Sentrix_Position,Sample_Well,Sample_Plate`.
 
-Sample\_name will be named independent on whatever project scanned
+`Sample_Name` will be named independent on whatever project scanned
 them, typically as they will be named in the bedsets and idat-files -
-using sentrix ID.
+using the combination of `Sentrix_ID`and `Sentrix_Position`.
 
 We try to include optional but relevant fields as sample plate/well,
 as well. In addition extra information the scanning lab gave us will
 usually be left untouched. We can however not give you any support on
 these fields. If we get information about these, we will include it
-below, under [Individual datasets](#individual-datasets)
+below, under [Individual datasets](#individual-datasets).
 
 If we have them, cluster files (often .egt) and manifest (often .bpm)
 will be placed on the idat directory as well. Note: Manifest files
@@ -184,7 +183,9 @@ might actually end up in Common/Manifest (see above).
 
 Genome Studio version 2 is picky on the headers, and we will try to
 provide examples of the needed header. If it exists, it will be called
-gsHeader.csv. If not, it is trivial to create. If you use Genome Studio, you will need to create a new SampleSheet where the existing header is replaced by gsHeader.csv .
+gsHeader.csv. If not, it is trivial to create. If you use Genome
+Studio, you will need to create a new SampleSheet where the existing
+header is replaced by `gsHeader.csv`.
 
 
 #### bedset files
