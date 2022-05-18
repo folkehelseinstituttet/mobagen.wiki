@@ -158,8 +158,8 @@ lower.
 
 Even though it is not yet generally implemented, our intension is that
 idat-files are organized in subdirectories where with one for each
-Sample Plate from the chip. So an idat-file 123456789\_R01C01\_Red.idat
-will we found on the subdirectory 123456789\_R01C01 .
+Sample Plate from the chip. So an idat-file `123456789_R01C01_Red.idat`
+will we found on the sub-directory `123456789_R01C01` .
 
 We are aiming to have sample-files that contain at least the same
 information as found on the [Illumina sample sheet
@@ -391,17 +391,18 @@ There were a lot of logistic problems while receiving these data, and
 certain valuable information like well-positions of the idat-files
 seem to be lost.
 
-idat-files are found in sub-directories of idats/ matching the
-sentrix-id.  However, for some reason, the sentrix positions were
-delivered in lower case letters (such as r01c01). In the sample
-sheet-file (sampleSheet\_snp013.csv) this is visible by the
-sample\_name being in uppercase (202034770033\_R01C01), while the
-sentrix position (r01c01) matches the actual directory/file name.
+idat-files are found in sub-directories of `idats/` matching the
+sentrix id.  However, for some reason, the sentrix positions were
+delivered in lower case letters - probably due to 4 multiple scans
+(using upper case letters) . In the sample sheet-file
+(`sampleSheet_snp013.csv`) this is visible by the `Sample_Name` being
+in uppercase (`202034770033_R01C01`), while the sentrix position
+(r01c01) matches the actual directory/file name.
 
-The samplesheet\_snp013.csv also contains 76 samples that were not
+`Samplesheet_snp013.csv` also contains 76 samples that were not
 analyzed due to too low DNA concentration.
 
-bedset  are found in the same bedset/ directory. The sample/family IDs
+The bedset is  found in the ... `bedset/` directory. The sample/family IDs
 are just as other sets: Upper case sentrix IDs.
 
 The directory structure might be changed later (see [Important
@@ -427,8 +428,8 @@ Common for both sets:
 - Original number of samples 13505
 - Date scanned: 26.08.2019 - 28.8.2019 
 
-idat-files are found in sub-directories of idats/ corresponding to the
-sentrix-ids.  bedset are found in the  bedset/ directory.
+idat-files are found in sub-directories `idats/` corresponding to the
+sentrix-ids.  Bedset files are found in the `bedset/` directory.
 
 The directory structure might be changed later (see [Important
 warning](#important-warning))
@@ -439,14 +440,14 @@ warning](#important-warning))
 - Date scanned: 28.8.2019 
 
 idat-files are found in sub-directories of idats/ corresponding to the
-sentrix-ids.  bedset are found in the  bedset/ directory.
+sentrix-ids.  Bedset files are found in the  `bedset/` directory.
 
 Note that we as of 14.6.21, lack 14 idat-files and we are waiting to
 get them from deCODE via Norment. These are samples genotyped
 twice. On TSD/Moba Genetics 1.5 you will seemingly find all duplicates,
 but the same idat-files is actually found twice under differently named
 directories. Here is a list over directory names in question.
-
+```
 - 203980220142_r09c02 and 203981570122_r03c01
 - 203980240151_r12c02 and 203981570098_r01c01
 - 203981010030_r03c01 and 204163150028_r01c01
@@ -461,7 +462,7 @@ directories. Here is a list over directory names in question.
 - 203983970156_r12c02 and 203981580019_r07c01
 - 203981020061_r12c01 and 204167220054_r01c01
 - 203980210174_r08c02 and 204163160026_r01c01
-
+```
 
 The directory structure might be changed later (see [Important
 warning](#important-warning))
