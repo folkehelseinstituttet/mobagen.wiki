@@ -2,6 +2,7 @@
 - [Status](#status)
 - [Changelog](#changelog)
   - [May 2022](#may-2022)
+    - [snp010 (TED)](#snp010-ted)
     - [snp010 (Norment Feb2018)](#snp010-norment-feb2018)
   - [April 2022](#april-2022)
     - [snp008 sampleSheet changes](#snp008-samplesheet-changes)
@@ -32,6 +33,12 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 # Changelog
 
 ## May 2022
+
+### snp010 (TED)
+20.5.22 The raw-data for [snp011](MoBaGenetics1.5#snp011) (aka
+[TED](Projects-that-have-contributed-to-MoBa-Genetics#ted-pdb-1382-1382reichborn-kjennerudadhd))
+is now available.
+
 ### snp010 (Norment Feb2018)
 18.5.22 The raw-data for [snp010](MoBaGenetics1.5#snp010) (aka [Norment
 Feb18](Projects-that-have-contributed-to-MoBa-Genetics#feb18-pdb-1479-1479andreassennorment-feb18))

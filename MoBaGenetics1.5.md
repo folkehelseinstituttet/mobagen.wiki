@@ -18,7 +18,12 @@
     - [snp008](#snp008)
     - [snp009](#snp009)
     - [snp010](#snp010)
-    - [snp011-012 not documented yet](#snp011-012-not-documented-yet)
+    - [snp011](#snp011)
+- [Case children: 1649](#case-children-1649)
+- [Control children: 1651](#control-children-1651)
+- [Mothers (only selected for cases): 1595](#mothers-only-selected-for-cases-1595)
+- [Fathers (only selected for cases): 923](#fathers-only-selected-for-cases-923)
+    - [snp012 not documented yet](#snp012-not-documented-yet)
     - [snp013](#snp013)
     - [snp015](#snp015)
       - [snp015a](#snp015a)
@@ -376,7 +381,33 @@ sentrix_id.
 The directory structure might be changed later (see [Important
 warning](#important-warning))
 
-### snp011-012 not documented yet
+### snp011
+- NIPH reference of the project: PDB1382
+- NIPH Biobankretrieval id 766, 767
+- Project lead: Ted Reichborn-Kjennerud
+- Processed by lab: DeCODE genetics, Island
+- Chip used: Illumina InfiniumOmniExpress-24v1-2
+- Date scanned: 2016/2017
+- Original number of samples: 5410
+
+These are ADHD case and controls triads and duos. There are overlapping samples with other
+sets MoBa Genetics.
+
+Detailed overview of samples in this project: 
+5818 samples were selected for genotyping.
+
+* Case children: 1649
+* Control children: 1651
+* Mothers (only selected for cases): 1595
+* Fathers (only selected for cases): 923
+
+(28 wells turned out empty, 5790 samples were sent for genotyping, 5410 samples successfully genotyped).
+
+The directory structure might be changed later (see [Important
+-warning](#important-warning))
+
+
+### snp012 not documented yet
 
 ### snp013
 - NIPH reference of the project: PDB315
