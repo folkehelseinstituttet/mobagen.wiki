@@ -19,10 +19,6 @@
     - [snp009](#snp009)
     - [snp010](#snp010)
     - [snp011](#snp011)
-- [Case children: 1649](#case-children-1649)
-- [Control children: 1651](#control-children-1651)
-- [Mothers (only selected for cases): 1595](#mothers-only-selected-for-cases-1595)
-- [Fathers (only selected for cases): 923](#fathers-only-selected-for-cases-923)
     - [snp012 not documented yet](#snp012-not-documented-yet)
     - [snp013](#snp013)
     - [snp015](#snp015)
@@ -396,10 +392,10 @@ sets MoBa Genetics.
 Detailed overview of samples in this project: 
 5818 samples were selected for genotyping.
 
-* Case children: 1649
-* Control children: 1651
-* Mothers (only selected for cases): 1595
-* Fathers (only selected for cases): 923
+- Case children: 1649
+- Control children: 1651
+- Mothers (only selected for cases): 1595
+- Fathers (only selected for cases): 923
 
 (28 wells turned out empty, 5790 samples were sent for genotyping, 5410 samples successfully genotyped).
 
