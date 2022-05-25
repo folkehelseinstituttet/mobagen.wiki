@@ -351,10 +351,35 @@ The directory structure might be changed later (see [Important
 warning](#important-warning))
 
 ### snp009
-We want to make sure that that the set is complete, and are currently (May 2022) investigating some details here.
+- NIPH reference of the project: PDB1479
+- NIPH Biobankretrieval id 738/739
+- Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
+- Processed by lab: DeCODE genetics, Island
+- Chip used: Illumina InfiniumOmniExpress-24v1.2
+- Date scanned: 2016 (?)
+- Original number of samples: 17608/18436 (bedset/idats - approximately 6000 triads)
+
 
 The set was previously know as [Norment
 May16](Projects-that-have-contributed-to-MoBa-Genetics#may16-pdb-1479-1479andreassennorment-may16).
+
+The triads in the project were selected randomly, however samples
+matching any of the following criteria were _excluded_ (same as snp010 and almost the same as snp001):
+1. Stillborn
+2. Deceased
+3. Twins
+4. Non-existing Medical Birth Registry data
+5. Missing anthropometric measurements at birth in Medical Birth Registry
+6. Missing parental DNA samples.
+
+The number of bedset/plink samples mentioned (17608) are almost the
+same samples as where part of MoBaGenetics 1.0, short of 122 samples
+that should not have been part for 1.0.
+
+For some reason yet unknown as of 25.5.22, there are more "idat"
+samples than "plink" samples. As we progress with the QC, this will hopefully be
+sorted out.
+
 
 ### snp010
 - NIPH reference of the project: PDB1479
@@ -370,7 +395,7 @@ The set was previously know as
 
 
 The triads in the project were selected randomly, however samples
-matching any of the following criteria were _excluded_:
+matching any of the following criteria were _excluded_ (same as snp009 and almost the same as snp001):
 1. Stillborn
 2. Deceased
 3. Twins
