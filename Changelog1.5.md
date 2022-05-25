@@ -2,6 +2,7 @@
 - [Status](#status)
 - [Changelog](#changelog)
   - [May 2022](#may-2022)
+    - [snp009 (Norment May2016)](#snp009-norment-may2016)
     - [snp010 (TED)](#snp010-ted)
     - [snp010 (Norment Feb2018)](#snp010-norment-feb2018)
   - [April 2022](#april-2022)
@@ -33,6 +34,14 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 # Changelog
 
 ## May 2022
+
+### snp009 (Norment May2016)
+25.5.22 The raw-data for [snp009](MoBaGenetics1.5#snp009) (aka [Norment
+May16](Projects-that-have-contributed-to-MoBa-Genetics#may16-pdb-1479-1479andreassennorment-may16))
+is now available.
+
+Please follow the snp009 link to read about discrepancies between MonbaGenetics 1.0 and 1.5 data.
+
 
 ### snp010 (TED)
 20.5.22 The raw-data for [snp011](MoBaGenetics1.5#snp011) (aka
