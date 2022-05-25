@@ -1,30 +1,26 @@
 This page is offered as a reference page to describe where MoBa
 Genetics data have their origin. It also describes overall  details
-about the data-files it contains. A corresponding page describes [nitty-gritty details about the sets](dataSetDetails)
+about the data-files it contains. 
 
-<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
-**Table of Contents**
-
+#### Table of contents <!-- :TOC_4: -->
 - [About version 1.0 vs 1.5](#about-version-10-vs-15)
 - [Version 1.0 data-sets](#version-10-data-sets)
-    - [HARVEST (PDB 1438, 315) 1438/Magnus/HARVEST24 and 315/Njølstad/HARVEST12](#harvest-pdb-1438-315-1438magnusharvest24-and-315njølstadharvest12)
-        - [Selection criterias for samples in Harvest](#selection-criterias-for-samples-in-harvest)
-    - [ROTTERDAM1 (PDB 315) - 315/Njølstad/ROTTERDAM1](#rotterdam1-pdb-315---315njølstadrotterdam1)
-    - [ROTTERDAM2 (PDB 315) 315/Njølstad/ROTTERDAM2](#rotterdam2-pdb-315-315njølstadrotterdam2)
-    - [NORMENT1 (PDB 1479)](#norment1-pdb-1479)
-        - [JAN15 (PDB 1479) 1479/Andreassen/NORMENT-JAN15](#jan15-pdb-1479-1479andreassennorment-jan15)
-        - [JUN15 (PDB 1479) 1479/Andreassen/NORMENT-JUN15](#jun15-pdb-1479-1479andreassennorment-jun15)
-        - [MAY16 (PDB 1479)1479/Andreassen/NORMENT-MAY16](#may16-pdb-14791479andreassennorment-may16)
-        - [FEB18 (PDB 1479) 1479/Andreassen/NORMENT-FEB18](#feb18-pdb-1479-1479andreassennorment-feb18)
-    - [TED (PDB 1382) 1382/Reichborn-Kjennerud/ADHD](#ted-pdb-1382-1382reichborn-kjennerudadhd)
-        - [Selection criterias for samples in TED](#selection-criterias-for-samples-in-ted)
-            - [Group A (ADHD child cases)](#group-a-adhd-child-cases)
-            - [Group B (Control children)](#group-b-control-children)
-            - [Group C (Mothers of ADHD children)](#group-c-mothers-of-adhd-children)
-            - [Group D (Fathers of ADHD children)](#group-d-fathers-of-adhd-children)
+  - [HARVEST (PDB 1438, 315) 1438/Magnus/HARVEST24 and 315/Njølstad/HARVEST12](#harvest-pdb-1438-315-1438magnusharvest24-and-315njølstadharvest12)
+    - [Selection criterias for samples in Harvest](#selection-criterias-for-samples-in-harvest)
+  - [ROTTERDAM1 (PDB 315) - 315/Njølstad/ROTTERDAM1](#rotterdam1-pdb-315---315njølstadrotterdam1)
+  - [ROTTERDAM2 (PDB 315) 315/Njølstad/ROTTERDAM2](#rotterdam2-pdb-315-315njølstadrotterdam2)
+  - [NORMENT1 (PDB 1479)](#norment1-pdb-1479)
+    - [JAN15 (PDB 1479) 1479/Andreassen/NORMENT-JAN15](#jan15-pdb-1479-1479andreassennorment-jan15)
+    - [JUN15 (PDB 1479) 1479/Andreassen/NORMENT-JUN15](#jun15-pdb-1479-1479andreassennorment-jun15)
+    - [MAY16 (PDB 1479) 1479/Andreassen/NORMENT-MAY16](#may16-pdb-1479-1479andreassennorment-may16)
+    - [FEB18 (PDB 1479) 1479/Andreassen/NORMENT-FEB18](#feb18-pdb-1479-1479andreassennorment-feb18)
+  - [TED (PDB 1382) 1382/Reichborn-Kjennerud/ADHD](#ted-pdb-1382-1382reichborn-kjennerudadhd)
+    - [Selection criterias for samples in TED](#selection-criterias-for-samples-in-ted)
+      - [Group A (ADHD child cases)](#group-a-adhd-child-cases)
+      - [Group B (Control children)](#group-b-control-children)
+      - [Group C (Mothers of ADHD children)](#group-c-mothers-of-adhd-children)
+      - [Group D (Fathers of ADHD children)](#group-d-fathers-of-adhd-children)
 - [Version 1.5 data-sets](#version-15-data-sets)
-
-<!-- markdown-toc end -->
 
 # About version 1.0 vs 1.5
 Version 1.0 is complete and will not change, unless serious errors are
@@ -113,7 +109,7 @@ from a plural birth pregnancy. Samples were genotyped at deCODE
 genetics using Illumina HumanOmniExpress-24v1.0.
 
 
-### MAY16 (PDB 1479)1479/Andreassen/NORMENT-MAY16
+### MAY16 (PDB 1479) 1479/Andreassen/NORMENT-MAY16
 Approximately 6000 triads (18 000 samples) were genotyped at deCODE
 genetics in 2016. The project used the same selection criteria as for
 Harvest except for criteria 6 (pregnancies where the mother did not
@@ -138,10 +134,10 @@ overlapping samples with other sub-projects in MoBa Genetics.
 Detailed overview of samples in this project: 
 5818 samples were selected for genotyping.
 
-* Case children: 1649
-* Control children: 1651
-* Mothers (only selected for cases): 1595
-* Fathers (only selected for cases): 923
+- Case children: 1649
+- Control children: 1651
+- Mothers (only selected for cases): 1595
+- Fathers (only selected for cases): 923
 
 28 wells turned out empty, 5790 samples were sent for genotyping, 5410 samples successfully genotyped.
 
