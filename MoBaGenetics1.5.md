@@ -395,7 +395,7 @@ warning](#important-warning))
 - Original number of samples: 5410
 
 The set was previously know as
-[TED](Projects-that-have-contributed-to-MoBa-Genetics#Ted-pdb-1382-1382reichborn-kjennerudadhd)
+[TED](Projects-that-have-contributed-to-MoBa-Genetics#Ted-pdb-1382-1382reichborn-kjennerudadhd).
 
 
 These are ADHD case and controls triads and duos. There are overlapping samples with other
@@ -417,10 +417,7 @@ The directory structure might be changed later (see [Important
 
 ### snp012 not documented yet
 The set was previously know as
-[Rotterdam1](Projects-that-have-contributed-to-MoBa-Genetics#rotterdam1-pdb-315---315njølstadrotterdam1)
-
-
-    - [ROTTERDAM2 (PDB 315) 315/Njølstad/ROTTERDAM2](#rotterdam2-pdb-315-315njølstadrotterdam2)
+[Rotterdam1](Projects-that-have-contributed-to-MoBa-Genetics#rotterdam1-pdb-315---315njølstadrotterdam1).
 
 
 ### snp013
@@ -432,9 +429,12 @@ The set was previously know as
 - Date scanned: 18.01.2018 - 19.01.2018
 - Original number of samples: 2426
 
+Despite the low snp-number, these data were not
+returned to NIPH at the time MoBaGenetics 1.0 was produced.
+
 There were a lot of logistic problems while receiving these data, and
 certain valuable information like well-positions of the idat-files
-seem to be lost.
+seem to be lost. 
 
 idat-files are found in sub-directories of `idats/` matching the
 sentrix id.  However, for some reason, the sentrix positions were
