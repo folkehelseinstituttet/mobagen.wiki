@@ -21,6 +21,7 @@
     - [snp011](#snp011)
     - [snp012 not documented yet](#snp012-not-documented-yet)
     - [snp013](#snp013)
+    - [snp014 not documented yet](#snp014-not-documented-yet)
     - [snp015](#snp015)
       - [snp015a](#snp015a)
       - [snp015b](#snp015b)
@@ -352,6 +353,9 @@ warning](#important-warning))
 ### snp009
 We want to make sure that that the set is complete, and are currently (May 2022) investigating some details here.
 
+The set was previously know as [Norment
+May16](Projects-that-have-contributed-to-MoBa-Genetics#may16-pdb-1479-1479andreassennorment-may16).
+
 ### snp010
 - NIPH reference of the project: PDB1479
 - NIPH Biobankretrieval id 887
@@ -360,6 +364,10 @@ We want to make sure that that the set is complete, and are currently (May 2022)
 - Chip used: Illumina GSA24v1.0 with additional 50k custom SNPs added by Decode Genetics.
 - Date scanned: End of 2017 (?)
 - Original number of samples: 9632 (approximately 3000 triads)
+
+The set was previously know as
+[Norment_Feb18](Projects-that-have-contributed-to-MoBa-Genetics#feb18-pdb-1479-1479andreassennorment-feb18).
+
 
 The triads in the project were selected randomly, however samples
 matching any of the following criteria were _excluded_:
@@ -386,6 +394,10 @@ warning](#important-warning))
 - Date scanned: 2016/2017
 - Original number of samples: 5410
 
+The set was previously know as
+[TED](Projects-that-have-contributed-to-MoBa-Genetics#Ted-pdb-1382-1382reichborn-kjennerudadhd)
+
+
 These are ADHD case and controls triads and duos. There are overlapping samples with other
 sets MoBa Genetics.
 
@@ -404,6 +416,12 @@ The directory structure might be changed later (see [Important
 
 
 ### snp012 not documented yet
+The set was previously know as
+[Rotterdam1](Projects-that-have-contributed-to-MoBa-Genetics#rotterdam1-pdb-315---315njølstadrotterdam1)
+
+
+    - [ROTTERDAM2 (PDB 315) 315/Njølstad/ROTTERDAM2](#rotterdam2-pdb-315-315njølstadrotterdam2)
+
 
 ### snp013
 - NIPH reference of the project: PDB315
@@ -435,7 +453,9 @@ are just as other sets: Upper case sentrix IDs.
 The directory structure might be changed later (see [Important
 -warning](#important-warning))
 
-
+### snp014 not documented yet
+The set was previously know as
+[Rotterdam2](Projects-that-have-contributed-to-MoBa-Genetics#rotterdam2-pdb-315---315njølstadrotterdam2)
 
 ### snp015
 Because the set, all with data from the Biobank Retrieval id 954 has
