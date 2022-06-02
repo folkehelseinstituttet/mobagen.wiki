@@ -19,7 +19,7 @@
     - [snp009](#snp009)
     - [snp010](#snp010)
     - [snp011](#snp011)
-    - [snp012 not documented yet](#snp012-not-documented-yet)
+    - [snp012](#snp012)
     - [snp013](#snp013)
     - [snp014 not documented yet](#snp014-not-documented-yet)
     - [snp015](#snp015)
@@ -255,7 +255,7 @@ warning](#important-warning))
 ### snp002
 - NIPH reference of the project: PDB315
 - NIPH Biobankretrieval id 586, 588, 589, 590, 591
-- Project lead:Pål R. Njølstad
+- Project lead: Pål R. Njølstad
 - Processed by lab: NTNU Genomics Core Facility, Trondheim, Norway
 - Chip used: [Illumina HumanCoreExome12v1.1](https://support.illumina.com/downloads/humancoreexome-12v1-1_product_support_files.html)
 - Date scanned: 2014? 
@@ -440,9 +440,19 @@ The directory structure might be changed later (see [Important
 -warning](#important-warning))
 
 
-### snp012 not documented yet
-The set was previously know as
+### snp012
+- NIPH reference of the project: PDB315
+- NIPH Biobankretrieval id 867, 868
+- Project lead: Pål R. Njølstad
+- Processed by lab: Erasmus MC, Rotterdam, Netherlands
+- Chip used: Illumina GSAMDv1.0 (aka. Global Screening Array MD v.1.0)
+- Date scanned: 16.3.2018
+- Original number of samples: 17949
+
+The set was previously known as
 [Rotterdam1](Projects-that-have-contributed-to-MoBa-Genetics#rotterdam1-pdb-315---315njølstadrotterdam1).
+
+For selection criteria, see [snp001](#snp001)
 
 
 ### snp013
