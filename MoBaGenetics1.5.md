@@ -4,6 +4,7 @@
   - [Status of MoBa Genetics 1.5 vs. 1.0](#status-of-moba-genetics-15-vs-10)
 - [MoBa Genetics 1.5](#moba-genetics-15)
   - [Common files](#common-files)
+    - [Manifest files](#manifest-files)
   - [The yet non-existing Merge data-set](#the-yet-non-existing-merge-data-set)
   - [Datasets - Common for all datasets](#datasets---common-for-all-datasets)
     - [raw-data](#raw-data)
@@ -100,8 +101,16 @@ When version 1.5 is ready, it will replace version 1.0.
 
 ## Common files 
 Certain files are part of a common infrastructure. The subdirectory
+SnpCommon contains common files/directories. 
+
+### Manifest files
 Manifest contain chip-manifest files that have been returned to us and
-shared - but more documentation is needed here.
+shared - more documentation is needed here, we will add it somehow but
+the chip used are already documented on the individual datasets.
+
+If you know where to find manifest-files we are lacking - please let
+us know!  (As of June 2022 we are building up the directory, so it
+could take some time before it is complete).
 
 ## The yet non-existing Merge data-set
 As for [Version 1.0](MoBaGenetics1.0), a merged data-set will be made

@@ -3,6 +3,7 @@
 - [Changelog](#changelog)
   - [June 2022](#june-2022)
     - [snp012 (Rotterdam1)](#snp012-rotterdam1)
+  - [Manifest files](#manifest-files)
   - [May 2022](#may-2022)
     - [snp011 Faulty snp011.fam file](#snp011-faulty-snp011fam-file)
     - [snp009 (Norment May2016)](#snp009-norment-may2016)
@@ -37,10 +38,15 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 # Changelog
 
 ## June 2022
+
 ### snp012 (Rotterdam1)
 2.6.22 The raw-data for [snp012](MoBaGenetics1.5#snp012) (aka
 [Rotterdam1](Projects-that-have-contributed-to-MoBa-Genetics#rotterdam1-pdb-315---315njølstadrotterdam1)
 is now available.
+
+## Manifest files
+2.6.22 A subdir SnpCommon now exits with a sub-directory Manifest. Just one
+manifest-file there for now ... more to come!
 
 ## May 2022
 
