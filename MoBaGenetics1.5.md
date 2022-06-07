@@ -469,7 +469,8 @@ For selection criteria, see [snp001](#snp001)
 - NIPH Biobankretrieval id 875 876
 - Project lead: Ted Reichborn-Kjennerud
 - Processed by lab: DeCODE genetics, Island
-- Chip used: DeCodeGenetics v1 v2
+- Chip used: DeCodeGenetics V1_v2
+- Genome Studio manifest-file `DeCodeGenetics_V1_20012591_A1.bpm`
 - Date scanned: 18.01.2018 - 19.01.2018
 - Original number of samples: 2426
 
@@ -481,17 +482,19 @@ certain valuable information like well-positions of the idat-files
 seem to be lost. 
 
 idat-files are found in sub-directories of `idats/` matching the
-sentrix id.  However, for some reason, the sentrix positions were
-delivered in lower case letters - probably due to 4 multiple scans
-(using upper case letters) . In the sample sheet-file
-(`sampleSheet_snp013.csv`) this is visible by the `Sample_Name` being
-in uppercase (`202034770033_R01C01`), while the sentrix position
-(r01c01) matches the actual directory/file name.
+sentrix id.  there are 76 pairs of idat-files where the DNA
+concentration was to low for genotyping. The idatfiles are still
+there, but they are not present in the bedset/plink-files.  The
+cluster-file used by deCODE is available on
+`DeCodeGenetics_V1_v2.egt`.
 
-`Samplesheet_snp013.csv` also contains 76 samples that were not
-analyzed due to too low DNA concentration.
+`Samplesheet_snp013.csv` contains the 76 problematic samples described
+above, these can be found by the comment column. It also contains
+fields we got from the lab (deCODE) `Yield` and `ng/l` . We cannot
+support these fields as we don't understand them well enough, but
+should you have information on them we will share it here :-)
 
-The bedset is  found in the ... `bedset/` directory. The sample/family IDs
+The bedset is  found in the `bedset/` directory. The sample/family IDs
 are just as other sets: Upper case sentrix IDs.
 
 The directory structure might be changed later (see [Important
