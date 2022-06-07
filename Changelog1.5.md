@@ -45,8 +45,8 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 refreshed. The data was just dumped on TSD before the structure of the
 data was decided. Changes:
 
-- idata-files now are on a standard format (they had lower case
-  filenames and were in a strange directory-strcture).
+- idat-files now are on a standard format (they had lower case
+  filenames and were in a strange directory-structure).
 - GS header exists, documentation updated with respect to
   cluster/manifest files.
 - sampleSheet_snp013.csv is cleansed of 76 rows due to biobank-samples having to low DNA to create idat-files
