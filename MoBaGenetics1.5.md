@@ -482,23 +482,17 @@ certain valuable information like well-positions of the idat-files
 seem to be lost. 
 
 idat-files are found in sub-directories of `idats/` matching the
-sentrix id.  there are 76 pairs of idat-files where the DNA
-concentration was to low for genotyping. The idatfiles are still
-there, but they are not present in the bedset/plink-files.  The
-cluster-file used by deCODE is available on
+sentrix id.  The cluster-file used by deCODE is available on
 `DeCodeGenetics_V1_v2.egt`.
 
-`Samplesheet_snp013.csv` contains the 76 problematic samples described
-above, these can be found by the comment column. It also contains
-fields we got from the lab (deCODE) `Yield` and `ng/l` . We cannot
-support these fields as we don't understand them well enough, but
-should you have information on them we will share it here :-)
+`Samplesheet_snp013.csv` contains fields we got from the lab (deCODE)
+`Yield` and `ng/ul` . We cannot support these fields as we don't
+understand them well enough, but should you have information on them
+we will share it here :-)
 
 The bedset is  found in the `bedset/` directory. The sample/family IDs
 are just as other sets: Upper case sentrix IDs.
 
-The directory structure might be changed later (see [Important
--warning](#important-warning))
 
 ### snp014 not documented yet
 The set was previously know as

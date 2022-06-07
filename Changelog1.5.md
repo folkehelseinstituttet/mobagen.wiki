@@ -2,6 +2,7 @@
 - [Status](#status)
 - [Changelog](#changelog)
   - [June 2022](#june-2022)
+    - [snp013 Updated](#snp013-updated)
     - [snp012 (Rotterdam1)](#snp012-rotterdam1)
   - [Manifest files](#manifest-files)
   - [May 2022](#may-2022)
@@ -38,6 +39,17 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 # Changelog
 
 ## June 2022
+
+### snp013 Updated
+7.6.22 raw-data for [snp013](MoBaGenetics1.5#snp013) has been
+refreshed. The data was just dumped on TSD before the structure of the
+data was decided. Changes:
+
+- idata-files now are on a standard format (they had lower case
+  filenames and were in a strange directory-strcture).
+- GS header exists, documentation updated with respect to
+  cluster/manifest files.
+- sampleSheet_snp013.csv is cleansed of 76 rows due to biobank-samples having to low DNA to create idat-files
 
 ### snp012 (Rotterdam1)
 2.6.22 The raw-data for [snp012](MoBaGenetics1.5#snp012) (aka
