@@ -121,14 +121,6 @@ We most probably will sort out duplicates, so if individuals have been
 genotyped in several sets, only one sample will end up in the merged
 set.
 
-Because there is overlap between sets certain documented under 
-        - [snp015](#snp015)
-            - [snp015a](#snp015a)
-            - [snp015b](#snp015b)
-        - [snp016](#snp016)
-        - [snp017](#snp017)
-        - [snp018](#snp018)
-        - [snp019](#snp019)
 
 ## Datasets - Common for all datasets
 Every data-set will be found on its own sub-directory under Datasets.
