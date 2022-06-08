@@ -22,7 +22,7 @@
     - [snp011](#snp011)
     - [snp012](#snp012)
     - [snp013](#snp013)
-    - [snp014 not documented yet](#snp014-not-documented-yet)
+    - [snp014](#snp014)
     - [snp015](#snp015)
       - [snp015a](#snp015a)
       - [snp015b](#snp015b)
@@ -455,6 +455,7 @@ The directory structure might be changed later (see [Important
 - Project lead: Pål R. Njølstad
 - Processed by lab: Erasmus MC, Rotterdam, Netherlands
 - Chip used: Illumina GSAMDv1.0 (aka. Global Screening Array MD v.1.0)
+- Genome Studio manifest-file `GSA-24v1-0_C1`
 - Date scanned: 16.3.2018
 - Original number of samples: 17949
 
@@ -490,11 +491,19 @@ sentrix id.  The cluster-file used by deCODE is available on
 understand them well enough, but should you have information on them
 we will share it here :-)
 
-The bedset is  found in the `bedset/` directory. The sample/family IDs
-are just as other sets: Upper case sentrix IDs.
+The bedset is  found in the `bedset/` directory. 
 
 
-### snp014 not documented yet
+### snp014
+- NIPH reference of the project: PDB315
+- NIPH Biobankretrieval ids  926 928 930 
+- Project lead: Pål R. Njølstad
+- Processed by lab: Erasmus MC, Rotterdam, Netherlands
+- Chip used: Illumina GSAMDv1.0 (aka. Global Screening Array MD v.1.0)
+- Genome Studio manifest-file `GSA-24v1-0_C1`
+- Date scanned: November 2018
+- Original number of samples: 9041
+
 The set was previously know as
 [Rotterdam2](Projects-that-have-contributed-to-MoBa-Genetics#rotterdam2-pdb-315---315njølstadrotterdam2)
 

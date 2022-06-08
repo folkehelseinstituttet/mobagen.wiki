@@ -2,6 +2,7 @@
 - [Status](#status)
 - [Changelog](#changelog)
   - [June 2022](#june-2022)
+    - [snp014 (Rotterdam2)](#snp014-rotterdam2)
     - [snp013 Updated](#snp013-updated)
     - [snp012 (Rotterdam1)](#snp012-rotterdam1)
   - [Manifest files](#manifest-files)
@@ -39,6 +40,13 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 # Changelog
 
 ## June 2022
+### snp014 (Rotterdam2)
+8.6.22 The raw-data for [snp014](MoBaGenetics1.5#snp014) (aka
+[Rotterdam2](Projects-that-have-contributed-to-MoBa-Genetics#rotterdam2-pdb-315---315njølstadrotterdam1)
+is now available. A GenomeStudio suitable manifest-file (GSA-24v1-0_C1.bpm) has been uploaded to SnpCommon/Manifest (downloaded from the [Illumina-site](https://support.illumina.com/downloads/infinium-global-screening-array-v1-0-product-files.html)). 
+
+All snpArray raw.data returned to FHI should now be published under MoBaGenetics 1.5.
+
 
 ### snp013 Updated
 7.6.22 raw-data for [snp013](MoBaGenetics1.5#snp013) has been
