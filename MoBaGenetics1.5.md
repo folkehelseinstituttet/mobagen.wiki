@@ -53,11 +53,6 @@ the structure in which they are presented. As of January 2021 the
 naming structure is not final, and raw data file structure will match
 the structure we got from the lab that genotyped the data.
 
-For a starter, only data *not* present in the Interim (1.0) version
-will be available under the sub-directory MoBa Genetics1.5 and only
-raw-data. This is to avoid duplicate content and create ambiguity in
-the data.
-
 Later, the version 1.0 will still be available in it's current form,
 but 1.5 will be a more complete and better data-set.
 
@@ -104,9 +99,12 @@ Certain files are part of a common infrastructure. The subdirectory
 SnpCommon contains common files/directories. 
 
 ### Manifest files
-Manifest contain chip-manifest files that have been returned to us and
-shared - more documentation is needed here, we will add it somehow but
-the chip used are already documented on the individual datasets.
+Provided we have them, the directgory SnpCommon/Manifest contain
+chip-manifest files suited for programs like [Genome
+Studio](https://www.illumina.com/techniques/microarrays/array-data-analysis-experimental-design/genomestudio.html).
+Ithat have been returned to us and shared - more documentation is
+needed here, we will add it somehow but the chip used are already
+documented on the individual data-sets.
 
 If you know where to find manifest-files we are lacking - please let
 us know!  (As of June 2022 we are building up the directory, so it
@@ -172,11 +170,10 @@ idat-files are organized in subdirectories where with one for each
 Sample Plate from the chip. So an idat-file `123456789_R01C01_Red.idat`
 will we found on the sub-directory `123456789_R01C01` .
 
-We are aiming to have sample-files that contain at least the same
-information as found on the [Illumina sample sheet
-format](https://sapac.support.illumina.com/content/dam/illumina-support/documents/documentation/software_documentation/genomestudio/genomestudio-2011-1/genomestudio-gx-module-v1-0-user-guide-11319121-a.pdf) -
-see appendix A. The 6 first columns will always be `Sample_Name,
-Sentrix_ID,Sentrix_Position,Sample_Well,Sample_Plate`.
+We are aiming to have sample-files that contain at least contain the
+following 6 columns `Sample_Name,
+Sentrix_ID,Sentrix_Position,Sample_Well,Sample_Plate`. In rare cases
+the well/plate information might have been lost.
 
 `Sample_Name` will be named independent on whatever project scanned
 them, typically as they will be named in the bedsets and idat-files -
@@ -188,16 +185,16 @@ usually be left untouched. We can however not give you any support on
 these fields. If we get information about these, we will include it
 below, under [Individual datasets](#individual-datasets).
 
-If we have them, cluster files (often .egt) and manifest (often .bpm)
-will be placed on the idat directory as well. Note: Manifest files
-might actually end up in Common/Manifest (see above).
+If we have them, cluster files (often .egt) will be placed on the idat
+directory as well.  Provided we have them, Manifest files are found on
+the SnpCommon/Manifest directory. (They are common for the chip and
+hence not placed under the dataset)
 
 Genome Studio version 2 is picky on the headers, and we will try to
 provide examples of the needed header. If it exists, it will be called
 gsHeader.csv. If not, it is trivial to create. If you use Genome
 Studio, you will need to create a new SampleSheet where the existing
 header is replaced by `gsHeader.csv`.
-
 
 #### bedset files
 Bedset are suitable for analysis with programs like `plink`.
