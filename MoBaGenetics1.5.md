@@ -1,6 +1,7 @@
 #### Table of contents <!-- :TOC_4: -->
 - [Background](#background)
   - [Important warning](#important-warning)
+    - [Sex mismatch](#sex-mismatch)
   - [Status of MoBa Genetics 1.5 vs. 1.0](#status-of-moba-genetics-15-vs-10)
 - [MoBa Genetics 1.5](#moba-genetics-15)
   - [Common files](#common-files)
@@ -55,6 +56,14 @@ the structure we got from the lab that genotyped the data.
 
 Later, the version 1.0 will still be available in it's current form,
 but 1.5 will be a more complete and better data-set.
+
+### Sex mismatch
+8.6.22 Many sets, in particular those number after snp014 (snp015++)
+we have seen problems with sex-coding in the plink files (.fam). You
+cannot trust these coding according to the [fam-file
+format](https://www.cog-genomics.org/plink/1.9/formats#fam): It seems
+that sometimes 0 is female (should be 2).
+We are working on resolving/documenting this further.
 
 
 ## Status of MoBa Genetics 1.5 vs. 1.0
