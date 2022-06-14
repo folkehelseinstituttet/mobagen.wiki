@@ -462,7 +462,6 @@ The set was previously known as
 
 For selection criteria, see [snp001](#snp001)
 
-
 ### snp013
 - NIPH reference of the project: PDB315
 - NIPH Biobankretrieval id 875 876
@@ -517,50 +516,18 @@ Common for both sets:
 - Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
 - Processed by lab: DeCODE genetics, Island
 
+idat-files are found in sub-directories `idats/` corresponding to the
+sentrix-ids.  Bedset files are found in the `bedset/` directory.
 
 #### snp015a
 - Chip used: DeCodeGenetics V1_v2
 - Original number of samples 13505
 - Date scanned: 26.08.2019 - 28.8.2019 
 
-idat-files are found in sub-directories `idats/` corresponding to the
-sentrix-ids.  Bedset files are found in the `bedset/` directory.
-
-The directory structure might be changed later (see [Important
-warning](#important-warning))
-
 #### snp015b
 - Chip used: DeCodeGenetics v3 1_v2
-- Original number of samples 4432 (4418 in raw plink file due to low dna/duplicates)
+- Original number of samples 4418
 - Date scanned: 28.8.2019 
-
-idat-files are found in sub-directories of idats/ corresponding to the
-sentrix-ids.  Bedset files are found in the  `bedset/` directory.
-
-Note that we as of 14.6.21, lack 14 idat-files and we are waiting to
-get them from deCODE via Norment. These are samples genotyped
-twice. On TSD/Moba Genetics 1.5 you will seemingly find all duplicates,
-but the same idat-files is actually found twice under differently named
-directories. Here is a list over directory names in question.
-```
-- 203980220142_r09c02 and 203981570122_r03c01
-- 203980240151_r12c02 and 203981570098_r01c01
-- 203981010030_r03c01 and 204163150028_r01c01
-- 203983990046_r12c02 and 203981570122_r01c01
-- 203983990114_r04c02 and 204163150019_r01c01
-- 203983970153_r04c01 and 203981580019_r02c01
-- 203983970033_r02c01 and 203981580019_r04c01
-- 203983970103_r09c01 and 203981580019_r08c01
-- 203983970103_r12c01 and 203981580019_r10c01
-- 203983970156_r05c01 and 203981580019_r03c01
-- 203983970156_r07c02 and 203981580019_r05c01
-- 203983970156_r12c02 and 203981580019_r07c01
-- 203981020061_r12c01 and 204167220054_r01c01
-- 203980210174_r08c02 and 204163160026_r01c01
-```
-
-The directory structure might be changed later (see [Important
-warning](#important-warning))
 
 
 ### snp016
