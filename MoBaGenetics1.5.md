@@ -30,6 +30,11 @@
     - [snp016](#snp016)
     - [snp017](#snp017)
     - [snp018](#snp018)
+      - [snp018a](#snp018a)
+      - [snp018b](#snp018b)
+      - [snp018c](#snp018c)
+      - [snp018d](#snp018d)
+      - [snp018e](#snp018e)
     - [snp019](#snp019)
 
 # Background
@@ -571,13 +576,21 @@ The samplesheet_snp017.csv also contains 32 samples that were not
 analyzed due to too low DNA concentration.
 
 ### snp018
+
+A set of multiple rather small retrievals from the NIPH biobank were
+extracted to 'complete' the genotyping of MoBa. Time will probably
+show that we still need to genotype some individuals due to various
+errors, but this is the explanation for this odd set.
+
+Since deCODE made different bedsets/plink-files, we decided to respect these sets. They have been named snp018a-e
+
+Common for all sets:
+
 - NIPH reference of the project: PDB1479
-- NIPH Biobankretrieval ids 1273 1409 1413 1531 1532
 - Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
 - Processed by lab: DeCODE genetics, Island
 - Chip used: DeCodeGenetics v3 1_v2
-- Date scanned: 20.11.2020 - 10.2.2021
-- Original number of samples 15975
+
 
 idat-files are found in sub-directories of idats/ corresponding to the
 biobank-retrievals.
@@ -585,9 +598,36 @@ biobank-retrievals.
 bedset are found in the same bedset/ directory, with names sporting
 the biobank retrieval-id. This is an exception to the
 naming-convention and will probably be changed later.
-There is a concetanated .fam file made from all the
-other fam-files.  The directory structure might be changed later (see
-[Important warning](#important-warning))
+
+#### snp018a
+
+- NIPH Biobankretrieval id 1273
+- Data called: 19.11.2020 - 8.2.2020 
+- Original number of samples 5446
+
+#### snp018b
+
+- NIPH Biobankretrieval id 1409
+- Data called: 1.12.2020 - 19.1.2021
+- Original number of samples 2702
+
+#### snp018c
+
+- NIPH Biobankretrieval id 1413
+- Data called: 3.12.2020 - 9.2.2021
+- Original number of samples 5637
+
+#### snp018d
+
+- NIPH Biobankretrieval id 1531
+- Data called: 16.12.2020 - 8.2.2021
+- Original number of samples 1971
+
+#### snp018e
+
+- NIPH Biobankretrieval id 1532
+- Data called: 16.12.2020 - 19.1.2021
+- Original number of samples 219
 
 ### snp019
 - NIPH reference of the project: PDB2217

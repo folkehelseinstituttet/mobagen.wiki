@@ -2,6 +2,7 @@
 - [Status](#status)
 - [Changelog](#changelog)
   - [June 2022](#june-2022)
+    - [snp018 republished](#snp018-republished)
     - [snp015a/b Updated](#snp015ab-updated)
     - [snp014 (Rotterdam2)](#snp014-rotterdam2)
     - [snp013 Updated](#snp013-updated)
@@ -41,6 +42,19 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 # Changelog
 
 ## June 2022
+
+### snp018 republished
+The standard (hopefully final!) has been used for snp018. Furthermore
+the set has been split in subsets a-e: This previously actually was
+the case if looking at the (at the time non-standardized) names of the
+plink-files.
+
+We have done this to make minimize the chance of batch effects - not
+wanting to merge plink-files.
+
+Directories of idat-files are now as one should expect, and so is the
+naming of the bedsets.
+
 ### snp015a/b Updated
 14.6.22 idat-files are now in a structure matching standard
 MobaGenetics. See [snp015](MoBaGenetics1.5#snp015).
