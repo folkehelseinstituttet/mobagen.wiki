@@ -470,7 +470,7 @@ samples'. This is because some participants have withdrawn from MoBa
 and their sample information has been deleted. 
 
 ## met001
-- NIPH reference of the project: PDB594/Biobankretrieval 414
+- NIPH reference of the project: PDB291/Biobankretrieval 406
 - Project lead: Wenche Nystad
 - Selection criteria: Asthma
 - Processed by lab:
@@ -487,12 +487,12 @@ The set contains control-samples as well as samples with errors. Check
 Sample info: Singleton childs only, umbilical cord blood
 
 ## met002
-- NIPH reference of the project: PDB1423/Biobankretrieval 574
+- NIPH reference of the project: PDB594/Biobankretrieval 491
 - Project lead: Wenche Nystad
 - Selection criteria: Asthma?
 - Processed by lab:
 - Chip used: Illumina Infinium 450k BeadChip
-- Date scanned: 2013.1.14 - 24.2.2013
+- Date scanned: 1.14.2013 - 24.2.2013
 - Original number of samples: 864 (including controls, failed/low 
   concentration and probably duplicates)
 - Also referred in literature/other places as MoBa-2
