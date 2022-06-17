@@ -44,12 +44,12 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 ## June 2022
 
 ### snp018 republished
-17.6.22 The standard (hopefully final!) has been used for snp018. Furthermore
-the set has been split in subsets a-e: This previously actually was
-the case if looking at the (at the time non-standardized) names of the
-plink-files.
+17.6.22 The standard (hopefully final!) structure has been used for
+[snp018](MoBaGenetics1.5#snp018) Furthermore the set has been split in
+subsets a-e: This previously actually was the case if looking at the
+(at the time non-standardized) names of the plink-files.
 
-We have done this to make minimize the chance of batch effects - not
+We have done this to minimize the chance of batch effects - not
 wanting to merge plink-files.
 
 Directories of idat-files are now as one should expect, and so is the
