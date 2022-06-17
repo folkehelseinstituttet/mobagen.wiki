@@ -44,7 +44,7 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 ## June 2022
 
 ### snp018 republished
-The standard (hopefully final!) has been used for snp018. Furthermore
+17.6.22 The standard (hopefully final!) has been used for snp018. Furthermore
 the set has been split in subsets a-e: This previously actually was
 the case if looking at the (at the time non-standardized) names of the
 plink-files.
@@ -54,6 +54,9 @@ wanting to merge plink-files.
 
 Directories of idat-files are now as one should expect, and so is the
 naming of the bedsets.
+
+Note that the old directory (snp018 that contained a mix of everything
+in a somewhat unstructured way) has been deleted.
 
 ### snp015a/b Updated
 14.6.22 idat-files are now in a structure matching standard
