@@ -28,6 +28,8 @@
       - [snp015a](#snp015a)
       - [snp015b](#snp015b)
     - [snp016](#snp016)
+      - [snp016a](#snp016a)
+      - [snp016b](#snp016b)
     - [snp017](#snp017)
     - [snp018](#snp018)
       - [snp018a](#snp018a)
@@ -548,24 +550,27 @@ sentrix-ids.  Bedset files are found in the `bedset/` directory.
 
 
 ### snp016
+
+Common for subsets:
+
 - NIPH reference of the project: PDB1479
-- NIPH Biobankretrieval ids 966 1029
 - Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
 - Processed by lab: DeCODE genetics, Island
 - Chip used: DeCodeGenetics v3 1_v2
-- Date scanned: 20.11.2020 - 10.2.2021
-- Original number of samples 49979
 
 idat-files are found in sub-directories of idats/ corresponding to the
 biobank-retrieval ids.  bedset are found in the same bedset/ directory,
 with names sporting the biobank retrieval-id. 
 
-The directory structure might be changed later (see [Important
-warning](#important-warning))
+#### snp016a
+- NIPH Biobankretrieval id 966
+- Date called: 11.11.2019 - 28.5.2020
+- Original number of samples 24999
 
-The samplesheet_snp016.csv also contains 29 samples that were not
-analyzed due to too low DNA concentration.
-
+#### snp016b
+- NIPH Biobankretrieval id 1029
+- Date called: 8.1.2020 - 28.5.2020
+- Original number of samples 24980
 
 
 ### snp017
@@ -576,7 +581,6 @@ analyzed due to too low DNA concentration.
 - Chip used: DeCodeGenetics v3 1_v2
 - Date scanned: 3.12.2020
 - Original number of samples 49972
-
 
 Since DeCODE delivered idat-files and bedsets in 6 directories
 corresponding to the biobank-retrievals, that's also the way you will
