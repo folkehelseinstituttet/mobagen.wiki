@@ -2,6 +2,7 @@
 - [Status](#status)
 - [Changelog](#changelog)
   - [June 2022](#june-2022)
+    - [MobaGenetics 1.0 - Raw data deleted and Warning updated](#mobagenetics-10---raw-data-deleted-and-warning-updated)
     - [snp018 republished](#snp018-republished)
     - [snp015a/b Updated](#snp015ab-updated)
     - [snp014 (Rotterdam2)](#snp014-rotterdam2)
@@ -42,6 +43,29 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 # Changelog
 
 ## June 2022
+
+### MobaGenetics 1.0 - Raw data deleted and Warning updated
+21.06.22 (Technically most of this does not belong to the 1.5
+changelog but we have no changelog for 1.0)
+
+Part of the raw data-set (plink and idats) found
+MOBAGENETICS-V1/NORMENT1/data/raw-data have been deleted. This is true
+for the plink files and the idats-files of the subdirectories called
+may16. 
+
+Most of the data is available in the 1.5 set, under the name
+[snp009](MoBaGenetics1.5#snp009).
+
+The reason for this is that some of the samples had to be deleted in
+1.5, and we don't want them visible in the 1.0 raw-dataset. Soon, all
+the 1.0 raw-data files will be removed as they are duplicated on
+1.5. However, in version 1.5, we will remove MoBa participants that
+have withdrawn their consent - and doing so in 1.0 will cause extra work. 
+
+The section [Important warning MoBaGenetics
+1.5](MoBaGenetics1.5#important-warning) has been updated as well: We
+now are pretty sure the data-structure is fixed, and we described
+version handling (or rather lack thereof) better.
 
 ### snp018 republished
 17.6.22 The standard (hopefully final!) structure has been used for
