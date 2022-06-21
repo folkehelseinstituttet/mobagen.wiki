@@ -50,17 +50,29 @@ version of MoBa Genetics (MoBa Genetics 1.5). Keep in mind that as for
 accessible to projects that have been allowed to use MoBa Genetics.
 
 ## Important warning
+
+Due to legal/ethical aspects MoBaGenetics datasets will not be
+completely static: Participant can ask for their data to be
+deleted. It is still undecided if we will change the version numbering when
+this happens, but what is important is that we will delete data as
+requested and without keeping a backup.
+
 While we work on MoBa Genetics 1.5 the data-structure and naming
-conventions might change slightly, and data-errors might be corrected.
+conventions might change slightly, and data-errors might be
+corrected. As of June 2022, we think that the structure/format has
+found its form. The structure is described below. 
 
 You will have access to the same raw-data as we have. The only thing
-we will do is to standardize the naming of samples and (at some point)
-the structure in which they are presented. As of January 2021 the
-naming structure is not final, and raw data file structure will match
-the structure we got from the lab that genotyped the data.
+we do is to standardize the naming of samples and the 
+structure in which they are presented. 
 
-Later, the version 1.0 will still be available in it's current form,
-but 1.5 will be a more complete and better data-set.
+Later, the version MoBaGenetics 1.0 will be deleted. We will first
+delete the raw data - plink and idat files. When the 1.5 QC is in
+place, 1.0 will be completely removed. This brutal deleting is due to
+the fact that when participants ask for their data to be deleted, they
+must be deleted in every data-set. Dynamically maintaining multiple
+sets (including QC!) is just to expensive for us. 
+
 
 ### Sex mismatch
 8.6.22 Many sets, in particular those number after snp014 (snp015++)
