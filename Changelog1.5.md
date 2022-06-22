@@ -2,6 +2,7 @@
 - [Status](#status)
 - [Changelog](#changelog)
   - [June 2022](#june-2022)
+    - [Updated samplesheets (snp00[1237]) and manifestfiles](#updated-samplesheets-snp001237-and-manifestfiles)
     - [snp016 republished](#snp016-republished)
     - [MobaGenetics 1.0 - Raw data deleted and Warning updated](#mobagenetics-10---raw-data-deleted-and-warning-updated)
     - [snp018 republished](#snp018-republished)
@@ -44,6 +45,14 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 # Changelog
 
 ## June 2022
+
+### Updated samplesheets (snp00[1237]) and manifestfiles
+22.6.22 The samplesheets for the snp001, snp002, snp003 and snp007 had
+different headers than the rest - due to changes in
+standardization. This has now been corrected, and corresponding
+gsheader.csv files (for use with Genome Studio) have been added to the set. 
+
+The SnpCommon/Manifest directory has been updated with new manifest-files. 
 
 ### snp016 republished
 22.6.22 The standard structure has been used for
