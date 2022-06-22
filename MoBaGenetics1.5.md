@@ -130,9 +130,10 @@ SnpCommon contains common files/directories.
 Provided we have them, the directgory SnpCommon/Manifest contain
 chip-manifest files suited for programs like [Genome
 Studio](https://www.illumina.com/techniques/microarrays/array-data-analysis-experimental-design/genomestudio.html).
-Ithat have been returned to us and shared - more documentation is
+Those that have been returned to us are shared. 
+**More documentation is
 needed here, we will add it somehow but the chip used are already
-documented on the individual data-sets.
+documented on the individual data-sets**
 
 If you know where to find manifest-files we are lacking - please let
 us know!  (As of June 2022 we are building up the directory, so it
