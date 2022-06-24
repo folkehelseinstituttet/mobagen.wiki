@@ -50,11 +50,8 @@
   - [met009](#met009)
 
 # Introduction
-This page is about methylation data found on
-p229methylation/data/durable/Datasets on TSD.
-
-Raw data and QC results are shared on [TSD for those with
-access](Access-data-from-TSD).
+This page is about methylation data (raw data and QC results) are found on
+p229methylation/data/durable/Datasets on TSD. ([Getting access to TSD](Access-data-from-TSD))
 
 ## WARNING. PLEASE READ
 (... and excuse the caps-lock. But this is really important).
