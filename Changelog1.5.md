@@ -2,6 +2,7 @@
 - [Status](#status)
 - [Changelog](#changelog)
   - [June 2022](#june-2022)
+    - [snp017 republished](#snp017-republished)
     - [Updated samplesheets (snp00[1237]) and manifestfiles](#updated-samplesheets-snp001237-and-manifestfiles)
     - [snp016 republished](#snp016-republished)
     - [MobaGenetics 1.0 - Raw data deleted and Warning updated](#mobagenetics-10---raw-data-deleted-and-warning-updated)
@@ -45,6 +46,19 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 # Changelog
 
 ## June 2022
+
+### snp017 republished
+24.6.22 The standard structure has been used for
+[snp017](MoBaGenetics1.5#snp017) Furthermore the set has been split in
+subsets a-f: This previously actually was the case if looking at the
+(at the time non-standardized) names of the plink-files.
+
+Directories of idat-files are now as one should expect, and so is the
+naming of the bedsets.
+
+Samplesheets have also been cleaned up so they only contain samples
+that actually have corresponding idat-files. This means that the
+original number of samples has changed slightly in the documentation.
 
 ### Updated samplesheets (snp00[1237]) and manifestfiles
 22.6.22 The samplesheets for the snp001, snp002, snp003 and snp007 had

@@ -31,6 +31,12 @@
       - [snp016a](#snp016a)
       - [snp016b](#snp016b)
     - [snp017](#snp017)
+      - [snp017a](#snp017a)
+      - [snp017b](#snp017b)
+      - [snp017c](#snp017c)
+      - [snp017d](#snp017d)
+      - [snp017e](#snp017e)
+      - [snp017f](#snp017f)
     - [snp018](#snp018)
       - [snp018a](#snp018a)
       - [snp018b](#snp018b)
@@ -575,22 +581,44 @@ with names sporting the biobank retrieval-id.
 
 
 ### snp017
+Common for all
 - NIPH reference of the project: PDB1479
-- NIPH Biobankretrieval ids 1066 1077 1108 1109 1135 1146
 - Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
 - Processed by lab: DeCODE genetics, Island
 - Chip used: DeCodeGenetics v3 1_v2
-- Date scanned: 3.12.2020
-- Original number of samples 49972
 
 Since DeCODE delivered idat-files and bedsets in 6 directories
-corresponding to the biobank-retrievals, that's also the way you will
-find them. Files and bedset-files have names containing the biobank
-retrieval ids, see above. The directory structure might be changed
-later (see [Important warning](#important-warning))
+corresponding to the biobank-retrievals, we split the set.
 
-The samplesheet_snp017.csv also contains 32 samples that were not
-analyzed due to too low DNA concentration.
+#### snp017a
+- NIPH Biobankretrieval id 1066
+- Date called: 12.5.2020 - 9.9.2020
+- Original number of samples 24995
+
+#### snp017b
+- NIPH Biobankretrieval id  1077
+- Date called: 31.7.2020 - 11.9.2020
+- Original number of samples 4699
+
+#### snp017c
+- NIPH Biobankretrieval id  1108 
+- Date called: 7.8.2020 - 11.9.2020
+- Original number of samples 4792
+
+#### snp017d
+- NIPH Biobankretrieval id 1109 
+- Date called: 11.8.2020 - 15.9.2020
+- Original number of samples 5625
+
+#### snp017e
+- NIPH Biobankretrieval id 1135 
+- Date called: 12.8.2020 - 15.9.2020
+- Original number of samples 4605
+
+#### snp017f
+- NIPH Biobankretrieval id  1146 
+- Date called: 14.5.2020 - 15.9.2020
+- Original number of samples 5256
 
 ### snp018
 
@@ -608,13 +636,6 @@ Common for all sets:
 - Processed by lab: DeCODE genetics, Island
 - Chip used: DeCodeGenetics v3 1_v2
 
-
-idat-files are found in sub-directories of idats/ corresponding to the
-biobank-retrievals.
-
-bedset are found in the same bedset/ directory, with names sporting
-the biobank retrieval-id. This is an exception to the
-naming-convention and will probably be changed later.
 
 #### snp018a
 
