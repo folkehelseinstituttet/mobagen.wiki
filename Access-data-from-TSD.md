@@ -4,12 +4,20 @@
 - [Further documentation](#further-documentation)
 
 # Background
-This page is of use to you only after you getting access to [MoBa
-Genetics
-data](https://www.fhi.no/en/studies/moba/for-forskere-artikler/research-and-data-access/)
+This page is of use to you only after you getting access to [the GWAS/Methylation](https://www.fhi.no/en/studies/moba/for-forskere-artikler/research-and-data-access/) 
 as well as to
 [TSD](https://www.uio.no/english/services/it/research/sensitive-data). Make
 sure you have received access confirmation from your MoBa administrator before you try accessing data.
+
+The GWAS/snpArray data will be available to you through a shared directory
+p229MobaGenetics, while methylation data will be found on
+p229methylation. Both directories are on TSD.
+
+The MoBa administrator is the one to give access to one or both of
+these directories. One way of contacting them is you can contact them
+is mail to [mobaadm@fhi.no](mailto:mobaadm@fhi.no) - but you probably
+have been in touch with them during the apllication process.
+
 
 Here is a link for [contacting
 TSD](https://www.uio.no/english/services/it/research/sensitive-data/contact/)
@@ -21,14 +29,16 @@ You can access TSD with both - in the documentation below we will
 refer to paths on the unix form, using / to separate directories.
 
 Regardless of what you choose to use, the MoBa Genetics team cannot
-help you install software you need on TSD - [Contact TSD](https://www.uio.no/english/services/it/research/sensitive-data/contact/) directly.
+help you install software you need on TSD - [Contact
+TSD](https://www.uio.no/english/services/it/research/sensitive-data/contact/)
+directly.
 
 The home of the [MoBa Genetic data](MoBa-Genetics-Wikipage) on TSD is
 `/tsd/p229mobagenetics/data/durable` (windows users will want to mount
 up `\\tsd-evs\p229mobagenetics\data\durable`). Furthermore, almost everybody
 will want to access the structure MOBAGENETICS-V1.
 
-The corresponding home for [methylation](Methylation) data is `/tsd/p229mobagenetics/data/durable`
+The corresponding home for [methylation](Methylation) data is `/tsd/p229methylation/data/durable`
 
 ### First time instructions for Windows users
 
