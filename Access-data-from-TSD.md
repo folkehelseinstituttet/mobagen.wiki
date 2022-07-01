@@ -21,7 +21,8 @@ have been in touch with them during the apllication process.
 
 Here is a link for [contacting
 TSD](https://www.uio.no/english/services/it/research/sensitive-data/contact/)
-directly.
+directly - you might need them for installing software that is not
+pre-installed or can be installed by yourself. 
 
 
 ## Windows vs Linux clients
@@ -35,7 +36,7 @@ directly.
 
 The home of the [MoBa Genetic data](MoBa-Genetics-Wikipage) on TSD is
 `/tsd/p229mobagenetics/data/durable` (windows users will want to mount
-up `\\tsd-evs\p229mobagenetics\data\durable`). Furthermore, almost everybody
+up `\\tsd-evs\p229mobagenetics\data\durable` note slash vs backslash). Furthermore, almost everybody
 will want to access the structure MOBAGENETICS-V1.
 
 The corresponding home for [methylation](Methylation) data is `/tsd/p229methylation/data/durable`
@@ -44,9 +45,10 @@ The corresponding home for [methylation](Methylation) data is `/tsd/p229methylat
 
 Windows users should mount the disk when accessing TSD for the first
 time: Inside TSD, open the file explorer and right-click _This PC_ and
-select _Map network drive_ from the menu. The drive name could be M:
-(for MoBa) and the folder name is
-`\\tsd-evs\p229mobagenetics\data\durable` (type it instead of using
+select _Map network drive_ from the menu. The drive letter can be any
+ letter not in use and the folder name is
+`\\tsd-evs\p229mobagenetics\data\durable` or
+`\\tsd-evs\p229methylation\data\durable` (type it instead of using
 Browse). Select “Reconnect at sign-in” for convenience and press
 Finish.
 
