@@ -672,7 +672,7 @@ Common for all sets:
 - NIPH Biobankretrieval ids 913 914 915
 - Project lead: Morten Vatn
 - Processed by lab: Laboratorium Universitätsklinik Schlesvig Holstein, Kiel, Germany
-- Chip used: GSAMD-24v2-0_20024620_B1
+- Chip used: `GSAMD-24v2-0_20024620_B1`
 - Date scanned: 26.7.2019 - 5.2.2020
 - Original number of samples 1164
 
@@ -686,6 +686,7 @@ the number suggests)
 
 No bedset/plinkfiles were returned by the lab.
 
-Note the two .egt files and the README file concerning the custom part of the chip.
+Note the two .egt files and the README file concerning the custom part
+of the chip found on the idats directory.
 
 
