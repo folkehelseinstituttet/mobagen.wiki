@@ -686,7 +686,12 @@ the number suggests)
 
 No bedset/plinkfiles were returned by the lab.
 
-Note the two .egt files and the README file concerning the custom part
-of the chip found on the idats directory.
+The chip used to produce the idat-files has been customized (by
+LifeBrain?).  Two cluster (.egt) files are supplied, one standard from
+Illumina, and one with cluster definition added for the self-defined
+content of the array. See `README_GSA-ClusterFile_definition.txt` for
+a minimum of information.
+
+
 
 

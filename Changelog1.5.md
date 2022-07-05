@@ -1,6 +1,8 @@
 #### Table of contents <!-- :TOC_4: -->
 - [Status](#status)
 - [Changelog](#changelog)
+  - [July 2022](#july-2022)
+  - [snp019 republished](#snp019-republished)
   - [June 2022](#june-2022)
     - [snp017 republished](#snp017-republished)
     - [Updated samplesheets (snp00[1237]) and manifestfiles](#updated-samplesheets-snp001237-and-manifestfiles)
@@ -45,7 +47,19 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 
 # Changelog
 
+## July 2022
+## snp019 republished
+
+
 ## June 2022
+5.7.22 The standard structure has been used for
+[snp019](MoBaGenetics1.5#snp019). We also discovered and are investigating 28 samples
+that seem to be duplicates of the same person.
+
+Note that, as earlier, this set is special as 
+1. It most probably only has duplicates found in other sets
+1. There are two cluster-files but no bedset (plink). This is due to the chip being customized
+
 
 ### snp017 republished
 24.6.22 The standard structure has been used for
