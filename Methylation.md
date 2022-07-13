@@ -464,7 +464,18 @@ chromosome probes, and median intenisty across X chromosome probes
 
 Number of samples are specified to be 'original number of
 samples'. This is because some participants have withdrawn from MoBa
-and their sample information has been deleted. 
+and their sample information has been deleted.  Also, we are only
+considering samples where we actually got returned idat-files (pairs
+of raw data files for each samples). 
+
+The results of the QC might have fewer samples than the original due
+to samples excluded during QC. All these samples should be traceable
+through the QC-results (see above).
+
+Finally participants in MoBa might have asked to have their data
+deleted - this will no decrease the 'original number of samples' but
+the idat-files will be gone both from the raw-data and all
+intermediary QC-results.
 
 ## met001
 - NIPH reference of the project: PDB291/Biobankretrieval 406
