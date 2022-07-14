@@ -486,7 +486,7 @@ intermediary QC-results.
 - Chip used: Illumina Infinium 450k BeadChip
 - Date scanned: 2011?
 - Original number of samples: 1204 (including controls and failed/low
-  concentration)
+  concentration as well as duplicated)
 - Also referred in literature/other places as MoBa-1
 
 The set contains control-samples as well as samples with errors. Check
@@ -494,6 +494,8 @@ The set contains control-samples as well as samples with errors. Check
  later.
 
 Sample info: Singleton childs only, umbilical cord blood
+
+Warning: As of 14.7.22 there are duplicates in this set, this will be cleaned up. 
 
 ## met002
 - NIPH reference of the project: PDB594/Biobankretrieval 491
@@ -511,6 +513,8 @@ might be the result of a previous QC effort.
 We might clean up the set later.
 
 Sample info: Singleton childs only, umbilical cord blood
+
+Warning: As of 14.7.22 there are duplicates in this set, this will be cleaned up. 
 
 ## met003
 - NIPH reference of the project: PDB1152/Biobankretrieval 555/556
