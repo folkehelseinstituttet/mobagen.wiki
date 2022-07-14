@@ -48,6 +48,7 @@
   - [met007](#met007)
   - [met008](#met008)
   - [met009](#met009)
+  - [met010](#met010)
 
 # Introduction
 This page is about methylation data (raw data and QC results) are found on
@@ -600,3 +601,16 @@ Sample Info: Same as/see met004
 
 Sample info: Triads with [k1/k2/m](sampleTypes) blood for parents,
 umbilical cord blood for childs
+
+## met010
+For now this is a teaser - data has not been received nor QC'ed
+
+- NIPH reference of the project: PDB2240/Biobankretrieval 2715
+- Project lead: Robert Lyle
+- Processed by lab: Life and Brain Laboratory, Bonn, Germany
+- Chip used: Illumina Infinium  Human MethylationEPIC 
+- Date scanned: 
+- Original number of samples: 1059
+- Selection criteria: Use of paracetamol, anti-psychotic medication, no opiates/triptans
+
+
