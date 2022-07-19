@@ -43,8 +43,8 @@ will found under the result directories.
 
 ### What samples have been/will be deleted?
 
-You will find one or more files on a directories called
-`Methylation/Datasets/withdrawal`. Every time we delete, we document
+You will find one or more files on a TSD directories called
+`p229methylation/Datasets/withdrawal`. Every time we delete, we document
 everything that has been deleted, not only the most recent. You will
 find timestamped filenames that contains the SentrixID as well has
 what set they were part of.
