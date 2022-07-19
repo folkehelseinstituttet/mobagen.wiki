@@ -1,13 +1,10 @@
-<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
-**Table of Contents**
-
+# Table of contents <!-- :TOC_4_gh: -->
+- [Warning](#warning)
 - [Background](#background)
 - [Sample deletion](#sample-deletion)
-    - [Methylation](#methylation)
-        - [What do you delete](#what-do-you-delete)
-        - [What samples have been/will be deleted?](#what-samples-have-beenwill-be-deleted)
-
-<!-- markdown-toc end -->
+  - [Methylation](#methylation)
+    - [What do we delete](#what-do-we-delete)
+    - [What samples have been/will be deleted?](#what-samples-have-beenwill-be-deleted)
 
 # Warning 
 Due to wiki-schizophrenia, this page has serious overlap with
@@ -47,20 +44,13 @@ will found under the result directories.
 ### What samples have been/will be deleted?
 
 You will find one or more files on a directories called
-*Methylation/Datasets/withdrawal*. Here you will find file(s) with
-*sentrixList* as part of their name, possibly with a date. The files
-contain samples (identified by SentrixId) from individuals that have
+`Methylation/Datasets/withdrawal`. Every time we delete, we document
+everything that has been deleted, not only the most recent. You will
+find timestamped filenames that contains the SentrixID as well has
+what set they were part of.
+
+All samples (identified by SentrixId) are from individuals that have
 asked to have their data deleted from MoBa.
-
-The script *findIdats.sh* that can be run under linux and will look
-through all idat-files and show what data are to be deleted soon (or
-already has been deleted - of the script does not produce a list, the
-data has already been delete).  
-
-To reduce output and facilitate
-counting, the script only outputs the 'green' idats - however the
-'red' counterpart will be deleted as well . Results contain the path
-to the file so you can see what set it is part of)
 
 
 
