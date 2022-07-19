@@ -153,7 +153,7 @@ libraries.
 ## Participant withdrawal
 If participant in the MoBa cohort opt to withdraw, their idat-files
 will be deleted and the QC-rerun. This will be done in suitable
-intervals.
+intervals. See more details on the [withdrawal](withdrawal) page. 
 
 ## Details on what is done in the QC
 ### Set splitting
