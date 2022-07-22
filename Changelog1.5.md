@@ -2,6 +2,7 @@
 - [Status](#status)
 - [Changelog](#changelog)
   - [July 2022](#july-2022)
+    - [snpArray: Samples removed from all raw data sets](#snparray-samples-removed-from-all-raw-data-sets)
     - [snp019 replublished](#snp019-replublished)
   - [June 2022](#june-2022)
     - [snp017 republished](#snp017-republished)
@@ -48,6 +49,11 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 # Changelog
 
 ## July 2022
+### snpArray: Samples removed from all raw data sets
+22.7.22 See updated documentation on withdrawal [here](withdrawal) -
+The documentation also tells you how to identify the sets and which
+samples have been deleted (642).
+
 ### snp019 replublished
 5.7.22 The standard structure has been used for
 [snp019](MoBaGenetics1.5#snp019). We also discovered and are investigating 28 samples
