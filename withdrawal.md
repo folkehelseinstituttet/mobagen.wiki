@@ -1,15 +1,13 @@
 # Table of contents <!-- :TOC_4_gh: -->
-- [Warning](#warning)
 - [Background](#background)
 - [Sample deletion](#sample-deletion)
+  - [Common for all modalities](#common-for-all-modalities)
+    - [What samples have been/will be deleted?](#what-samples-have-beenwill-be-deleted)
   - [Methylation](#methylation)
     - [What do we delete](#what-do-we-delete)
-    - [What samples have been/will be deleted?](#what-samples-have-beenwill-be-deleted)
-
-# Warning 
-Due to wiki-schizophrenia, this page has serious overlap with
-information on the
-[devops-wiki](https://fhi.visualstudio.com/MoBa/_wiki/wikis/MoBa.wiki/689/Deltagere-som-trekker-seg-fra-MoBa).
+  - [snpArray/GWAS](#snparraygwas)
+    - [What do we delete](#what-do-we-delete-1)
+    - [Mobagenetics 1.0 vs 1.5](#mobagenetics-10-vs-15)
 
 # Background
 
@@ -27,6 +25,19 @@ samples have been/will be
 deleted?](#what-samples-have-beenwill-be-deleted)
 
 # Sample deletion
+## Common for all modalities
+All samples (identified by SentrixId) are from individuals that have
+asked to have their data deleted from MoBa.
+
+### What samples have been/will be deleted?
+You will find one or more files on a TSD directories called
+`Datasets/withdrawal` - this would be a sub-directory of the modality
+(p229mobagenetics or p229methylation) Every time we delete, we publish
+an (accumulated) list of deleted samples in a file named
+`modalityDeletionsyymmdd.csv`. The file contains the SentrixID as
+well has what set they were part of.
+
+
 ## Methylation
 ### What do we delete
 
@@ -37,20 +48,25 @@ When we delete samples we delete:
 
 We rerun QC on the pruned dataset. The effect of this is that the
 samples deleted will not contribute to the [QC
-results](Methylation#qc). Therefore no data on or including the sample
-will found under the result directories.
+results](Methylation#qc). In theory, this might change the QC-results of
+other samples.  No data on or including the sample will
+found under the result directories.
 
 
-### What samples have been/will be deleted?
+## snpArray/GWAS
+### What do we delete
 
-You will find one or more files on a TSD directories called
-`p229methylation/Datasets/withdrawal`. Every time we delete, we document
-everything that has been deleted, not only the most recent. You will
-find timestamped filenames that contains the SentrixID as well has
-what set they were part of.
+When we delete samples we delete from the raw-data:
+- Idat files
+- References to idat-files in samplesheets
+- The corresponding samples in the bedset (plink files). This also
+  means that some triads will be destroyed - if a father or mother
+  asks for deletion, the child will get that parent as unknown
+  
+### Mobagenetics 1.0 vs 1.5
+Since July 2022, Mobagenetics 1.0 does not contain raw data files,
+since these are the same as the ones in version 1.5. 
 
-All samples (identified by SentrixId) are from individuals that have
-asked to have their data deleted from MoBa.
 
 
 
