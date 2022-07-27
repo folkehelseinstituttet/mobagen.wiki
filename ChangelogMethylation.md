@@ -4,6 +4,8 @@ This page contains a history and to a certain degree a road map on
 # Table of contents <!-- :TOC_4_gh: -->
 - [Status](#status)
 - [Changelog](#changelog)
+  - [July 2022](#july-2022)
+    - [Participant withdrawal](#participant-withdrawal)
   - [May 2022](#may-2022)
     - [New dataset met009 published](#new-dataset-met009-published)
   - [February 2022](#february-2022)
@@ -34,8 +36,21 @@ This page contains a history and to a certain degree a road map on
   - [QC](#qc)
 
 # Status
-TSD p229methylation only contains raw data-set, and only for some of the sets.
+TSD p229methylation is complete with respect to data returned to us. 
+
 # Changelog
+
+## July 2022
+### Participant withdrawal
+27.07.22 A new round of participant deletion has been run. Details:
+- met001: 12 samples (first delete)
+- met002: 1 sample (first delete)
+- met003: 1 sample 
+- met004: 3 samples (2 childs and 1 parent)
+- met008: 3 samples (child)
+
+Documentation of deleted samples have now been improved according to
+the [withdrawal](withdrawal) page.
 
 ## May 2022
 ### New dataset met009 published
