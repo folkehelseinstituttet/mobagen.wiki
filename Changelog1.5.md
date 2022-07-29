@@ -2,8 +2,9 @@
 - [Status](#status)
 - [Changelog](#changelog)
   - [July 2022](#july-2022)
-    - [snpArray: Samples removed from all raw data sets](#snparray-samples-removed-from-all-raw-data-sets)
-    - [snp019 replublished](#snp019-replublished)
+    - [idatfiles/plink files removed from MobaGenetics 1.0](#idatfilesplink-files-removed-from-mobagenetics-10)
+    -  [snpArray: Samples removed from all raw data sets](#snparray-samples-removed-from-all-raw-data-sets)
+    - [snp019 republished](#snp019-republished)
   - [June 2022](#june-2022)
     - [snp017 republished](#snp017-republished)
     - [Updated samplesheets (snp00[1237]) and manifestfiles](#updated-samplesheets-snp001237-and-manifestfiles)
@@ -49,12 +50,25 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 # Changelog
 
 ## July 2022
-### snpArray: Samples removed from all raw data sets
+
+### idatfiles/plink files removed from MobaGenetics 1.0
+29.7.22 As described on the [withdrawal-page](withdrawal) - We have
+now deleted the duplicate raw-data files found both in version 1.0 and
+1.5. We have done so we don't have to maintain different versions of the
+datasets, a choice done by the MoBa.
+
+The legacy directory MoBa_harvest has been disabled for user for
+now. It contains data that has been incorporated in MoBaGenetics 1.0
+and 1.5 and should not be in use. Let us know if you rely on it -
+after a grace period we will delete it completely.
+
+###  snpArray: Samples removed from all raw data sets
 22.7.22 See updated documentation on withdrawal [here](withdrawal) -
 The documentation also tells you how to identify the sets and which
-samples have been deleted (642).
+samples have been deleted (642 - 637 of these exists in bedsets)
 
-### snp019 replublished
+
+### snp019 republished
 5.7.22 The standard structure has been used for
 [snp019](MoBaGenetics1.5#snp019). We also discovered and are investigating 28 samples
 that seem to be duplicates of the same person.
