@@ -3,10 +3,10 @@
   - [WARNING. PLEASE READ](#warning-please-read)
   - [DISCLAIMERS](#disclaimers)
   - [Changelog](#changelog)
+  - [Participant withdrawal](#participant-withdrawal)
   - [Naming conventions and historical comments](#naming-conventions-and-historical-comments)
 - [Documentation valid for all data-sets](#documentation-valid-for-all-data-sets)
   - [QC](#qc)
-    - [Participant withdrawal](#participant-withdrawal)
   - [adm](#adm)
   - [raw-data](#raw-data)
     - [idat files](#idat-files)
@@ -48,8 +48,12 @@ an idat-file can disappear or a samplesheet might change a little ...
 ## Changelog
 We are maintaining a [changelog for methylation data](ChangelogMethylation)
 
-## Naming conventions and historical comments
+## Participant withdrawal
+If participant in the MoBa cohort opt to withdraw, their idat-files
+will be deleted and the QC-rerun. This will be done in suitable
+intervals. See more details on the [withdrawal](withdrawal) page. 
 
+## Naming conventions and historical comments
 Various
 [PACE](https://www.niehs.nih.gov/research/atniehs/labs/epi/pi/genetics/pace/projects/index.cfm)
 publications/projects have historically denoted methylation sets from
@@ -61,8 +65,6 @@ convention for methylation data. In the same line of thoughts, GWAS
 To keep the naming confusion to a minimum, met001 will correspond to
 MoBa-1 and so on.
 
-
-
 # Documentation valid for all data-sets
 Every data-set will be found on its own sub-directory under Datasets.
 They are organized by batches named met*nnn*. This section is about info valid on for all sets.
@@ -71,11 +73,6 @@ You will also find a directory MetCommon  with some data common for all sets.
 ## QC 
 
 Refer to  [Methylation QC details](MethylationQC) for details on how the QC is performed and where the results are found - all in the subdirectory QC
-
-### Participant withdrawal
-If participant in the MoBa cohort opt to withdraw, their idat-files
-will be deleted and the QC-rerun. This will be done in suitable
-intervals. See more details on the [withdrawal](withdrawal) page. 
 
 ## adm
 These are various administrative files. 
