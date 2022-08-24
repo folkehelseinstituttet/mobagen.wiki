@@ -1,9 +1,8 @@
 # Table of contents <!-- :TOC_4_gh: -->
 - [Introduction](#introduction)
   - [WARNING. PLEASE READ](#warning-please-read)
-  - [DISCLAIMERS](#disclaimers)
+    - [Participant withdrawal](#participant-withdrawal)
   - [Changelog](#changelog)
-  - [Participant withdrawal](#participant-withdrawal)
   - [Naming conventions and historical comments](#naming-conventions-and-historical-comments)
 - [Documentation valid for all data-sets](#documentation-valid-for-all-data-sets)
   - [QC](#qc)
@@ -31,27 +30,19 @@ p229methylation/data/durable/Datasets on TSD. ([Getting access to TSD](Access-da
 (... and excuse the caps-lock. But this is really important).
 
 The NIPH has an obligation to remove all data (including methylation
-data) from MoBa participants that have withdrawn their consent. This
-means that raw-data and QC'ed results from withdrawn individuals has
-been removed. Furthermore more data will be removed with sort/no
-warning when more individuals withdraw their consent.
+data) from MoBa participants that have asked for deletion of their
+data. 
 
-See more details on the [withdrawal](withdrawal) page. 
+### Participant withdrawal
+If participant in the MoBa cohort opt to withdraw their data, their
+idat-files will, with little or no warning, be deleted and the
+QC-rerun. This will be done in suitable intervals and logged in the
+[changelog](ChangelogMethylation). See more details on the
+[withdrawal](withdrawal) page.
 
-
-## DISCLAIMERS
-We have not completely decided what the final 'product' is - this
-includes details about duplicate samples and how they will be
-handled. It has no practical implications for now - but be warned as
-an idat-file can disappear or a samplesheet might change a little ...
 
 ## Changelog
 We are maintaining a [changelog for methylation data](ChangelogMethylation)
-
-## Participant withdrawal
-If participant in the MoBa cohort opt to withdraw, their idat-files
-will be deleted and the QC-rerun. This will be done in suitable
-intervals. See more details on the [withdrawal](withdrawal) page. 
 
 ## Naming conventions and historical comments
 Various
