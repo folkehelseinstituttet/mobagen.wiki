@@ -101,9 +101,9 @@ these fields.
 Whenever Sex is included (it will normally be for methylation data), M
 means Male and F Female. Unknown might be both U or missing. 
 
-For sets that contain both children and parents, you might see 3 directories:
+For newer sets as well that all containing both children and parents, you might see 3 directories:
 - idats (all the individuals)
-- idats_child (only childs, files are softlinks to the ../idats directory)
+- idats_child (only childs, files are (hard) links to the ../idats directory)
 - idats_parents (left as an exercise for the reader)
 
 The subsets also contain the corresponding sampleSheets.
@@ -111,8 +111,9 @@ The subsets also contain the corresponding sampleSheets.
 #### Sample-sheets
 Sample-sheets might be augmented with extra information such as sex
 and [sampleTypes](sampleTypes) describing where the DNA was extracted
-from. This information comes from the NIPH biobank. The are found
-under the idats directory described above.
+from. This information comes from the NIPH biobank - sex is 'legal
+gender' and can therefore change. 
+Samplesheets are found under the idats directory described above.
 
 
 # Individual datasets
@@ -268,7 +269,7 @@ For now this is a teaser - data has not been received nor QC'ed
 - Processed by lab: Life and Brain Laboratory, Bonn, Germany
 - Chip used: Illumina Infinium  Human MethylationEPIC BeadChip V1 manifest B4
 - Date scanned: 2022.06.30
-- Original number of samples: 1020
-- Selection criteria: Use of paracetamol, anti-psychotic medication, no opiates/triptans
+- Original number of samples: 1020 (children)
+- Selection criteria: Mothers use of paracetamol, anti-psychotic medication, no opiates/triptans
 
-
+Sample info: Children only, umbilical cord blood
