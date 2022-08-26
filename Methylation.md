@@ -269,7 +269,7 @@ For now this is a teaser - data has not been received nor QC'ed
 - Processed by lab: Life and Brain Laboratory, Bonn, Germany
 - Chip used: Illumina Infinium  Human MethylationEPIC BeadChip V1 manifest B4
 - Date scanned: 2022.06.30
-- Original number of samples: 1020 (children)
+- Original number of samples: 1018 (children)
 - Selection criteria: Mothers use of paracetamol, anti-psychotic medication, no opiates/triptans
 
 Sample info: Children only, umbilical cord blood
