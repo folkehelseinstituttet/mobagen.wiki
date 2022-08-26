@@ -4,6 +4,8 @@ This page contains a history and to a certain degree a road map on
 # Table of contents <!-- :TOC_4_gh: -->
 - [Status](#status)
 - [Changelog](#changelog)
+  - [August 2022](#august-2022)
+    - [New set met010](#new-set-met010)
   - [July 2022](#july-2022)
     - [Participant withdrawal](#participant-withdrawal)
   - [May 2022](#may-2022)
@@ -39,6 +41,16 @@ This page contains a history and to a certain degree a road map on
 TSD p229methylation is complete with respect to data returned to us. 
 
 # Changelog
+
+## August 2022
+### New set met010
+[met010](Methylation#met010) has now had it's raw data published, as
+well as parts of the QC (up to identification of bad samples).
+
+QC documentation is now found on
+[MethylationQC](MethylationQC) - and the contents has been
+restructured.  The total QC will be published within a week - we first
+need to manually remove possible 'bad' samples.
 
 ## July 2022
 ### Participant withdrawal
