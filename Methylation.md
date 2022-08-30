@@ -273,3 +273,10 @@ For now this is a teaser - data has not been received nor QC'ed
 - Selection criteria: Mothers use of paracetamol, anti-psychotic medication, no opiates/triptans
 
 Sample info: Children only, umbilical cord blood
+
+Note: Upon visual inspection of PCA clustring during QC steps ([step
+3](MethylationQC#step-3---pca-plotboxplots-of-control-probes)), one
+chip containing 8 samples showed deviant clustering, indicating a
+potential performance problem with that particular chip.  We might
+later document this better when we get more details in further steps
+of the QC.
