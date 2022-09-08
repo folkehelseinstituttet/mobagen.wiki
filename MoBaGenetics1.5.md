@@ -419,7 +419,7 @@ sorted out.
 - NIPH Biobankretrieval id 887
 - Project lead: Ole Andreassen at NORMENT (Norwegian Centre for Mental Disorders Research) 
 - Processed by lab: DeCODE genetics, Island
-- Chip used: Illumina GSA24v1.0 with additional 50k custom SNPs added by Decode Genetics.
+- Chip used: Illumina GSA (probably 1.0) with additional 50k custom SNPs added by Decode Genetics.
 - Date scanned: End of 2017 (?)
 - Original number of samples: 9632 (approximately 3000 triads)
 
