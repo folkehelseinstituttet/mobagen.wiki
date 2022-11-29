@@ -1,27 +1,23 @@
-<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
-**Table of Contents**
-
+# Table of contents <!-- :TOC_4_gh: -->
 - [Background](#background)
-    - [Contacts and more information](#contacts-and-more-information)
-    - [Some historical details](#some-historical-details)
-    - [Definitions](#definitions)
-    - [Why we need the analysis results](#why-we-need-the-analysis-results)
-    - [Will my data be available to everybody?](#will-my-data-be-available-to-everybody)
-        - [Sharing data](#sharing-data)
+  - [Contacts and more information](#contacts-and-more-information)
+  - [Some historical details](#some-historical-details)
+  - [Definitions](#definitions)
+  - [Why we need the analysis results](#why-we-need-the-analysis-results)
+  - [Will my data be available to everybody?](#will-my-data-be-available-to-everybody)
+    - [Sharing data](#sharing-data)
 - [What we need from you](#what-we-need-from-you)
-    - [Project information](#project-information)
-    - [Info to order/get from the lab](#info-to-orderget-from-the-lab)
-        - [Common info](#common-info)
-        - [snpArray/GWAS details](#snparraygwas-details)
-        - [Methylation (EWAS) details](#methylation-ewas-details)
+  - [Project information](#project-information)
+  - [Info to order/get from the lab](#info-to-orderget-from-the-lab)
+    - [Common info](#common-info)
+    - [snpArray/GWAS details](#snparraygwas-details)
+    - [Methylation (EWAS) details](#methylation-ewas-details)
 - [How to send us data](#how-to-send-us-data)
-    - [Password/pass-phrase](#passwordpass-phrase)
-    - [File transfer](#file-transfer)
-        - [Upload voucher](#upload-voucher)
-        - [Download voucher](#download-voucher)
-        - [TSD](#tsd)
-
-<!-- markdown-toc end -->
+  - [Password/pass-phrase](#passwordpass-phrase)
+  - [File transfer](#file-transfer)
+    - [Upload voucher](#upload-voucher)
+    - [TSD](#tsd)
+    - [Download voucher](#download-voucher)
 
 # Background
 ## Contacts and more information
@@ -59,13 +55,13 @@ that is being returned and hence this page.
 ## Definitions
 In the following
 
-* Biological material is the batch of biological samples provided by
+- Biological material is the batch of biological samples provided by
   NIPH for use in the research project in question.
-* Lab is the facility that has scanners to produce digital data from
+- Lab is the facility that has scanners to produce digital data from
   biological material.
-* Analysis results are the results from analysis performed by the lab
+- Analysis results are the results from analysis performed by the lab
   on the biological material.
-* In situations where a research project relies on samples from
+- In situations where a research project relies on samples from
   multiple cohorts, the regulations described below pertains solely to
   results generated in samples from cohorts controlled by NIPH.
 
@@ -133,16 +129,15 @@ samples not in cohorts controlled by the institution.
 The information below is structured in two sections: Information about
 your project, and data you will receive from the lab you use to
 analyze the data (GWAS/EWAS, Telomere etc). You should tell the lab in
-advance, what is
-expected from them.
+advance, what is expected from them.
 
 ## Project information 
 
 General information about your project:
-* Project name
-* Contact person for feedback concerning data-delivery
-* NIPH project number (_PDBxxxx_) 
-* NIPH biobank retrieval/batch number you received with the samples
+- Project name
+- Contact person for feedback concerning data-delivery
+- NIPH project number (_PDBxxxx_) 
+- NIPH biobank retrieval/batch number you received with the samples
   (_nnnn_)
 
 ## Info to order/get from the lab
@@ -167,13 +162,13 @@ information get lost (like raw data or plate/location information).
 ### Common info
 Much of this could be found in the lab's own QC-report. 
 
-* Information about run date
-* Chip (version and year). If the chip is a custom chip, what extra
+- Information about run date
+- Chip (version and year). If the chip is a custom chip, what extra
   markers does it have and what standard chip is it based on.
-* A link to the chip’s documentation, typically a manifest file
-* Samplesheet(s) that at minimum maps chip-positions to the sample-id
+- A link to the chip’s documentation, typically a manifest file
+- Samplesheet(s) that at minimum maps chip-positions to the sample-id
   you got from the NIPH biobank (typically 6-digit numbers)
-* Analyzed data for all samples. If you got 1222 samples, we will also
+- Analyzed data for all samples. If you got 1222 samples, we will also
 need data about exactly 1222 samples. Sometime samples are of poor
 quality or tests failed for some reason. This is OK, but we still need
 a description of which samples could not be analyzed and why. 
@@ -185,19 +180,19 @@ In case of using different chips, don't mix the data. Note that the
 term GWAS is used loosely below - since these are really raw-data
 suitable for GWAS analysis rather then the GWAS itself.
 
-* Raw data files (.idat-files) that themselves can be identified by
+- Raw data files (.idat-files) that themselves can be identified by
   the chip-positions. These will normally have some companion files
   (like .xml files).
-* Plink-files that corresponds to the idat-files
-* Clusterinfo (.egt file) used to generate plink-files
-* Plate Information: What samples were on what plate (usually found on
+- Plink-files that corresponds to the idat-files
+- Clusterinfo (.egt file) used to generate plink-files
+- Plate Information: What samples were on what plate (usually found on
   the samplesheet)
 
 ### Methylation (EWAS) details
-* Raw data files (.idat-files) that themselves can be identified by
+- Raw data files (.idat-files) that themselves can be identified by
   the chip-positions. These will normally have some companion files
   (.xml or .jpg files).
-* Plate Information: What samples were on what plate (usually found on
+- Plate Information: What samples were on what plate (usually found on
   the samplesheet)
 
 # How to send us data
@@ -207,13 +202,13 @@ As stated before, the archive/compressed file must be encrypted with a
 strong passphrase before you send them to us.  (The pass-phrase should
 be at least 20 characters, typos are welcomed …)
 
-* If the files came pre-packed and strongly encrypted from the lab,
+- If the files came pre-packed and strongly encrypted from the lab,
   all is well
-* If not, just use a software like [7zip](https://www.7-zip.org/) to
+- If not, just use a software like [7zip](https://www.7-zip.org/) to
   make an archive. 7zip works on most platforms and let you encrypt
   the data as a bonus. You can also use zip, gpg and most standard
   encryption methods.
-* If you are using uncommon/licensed encryption software: Check before
+- If you are using uncommon/licensed encryption software: Check before
 sending that we actually will be able to de-crypt.
 
 The pass-phrase should be sent to us using a secure channel. Email is
@@ -221,11 +216,11 @@ _not_ secure!
 
 We suggest:
 
-* [Signal](https://signal.org/) Can be downloaded for desktop and
+- [Signal](https://signal.org/) Can be downloaded for desktop and
   PC. It has many advantages like being free/open source, encrypts
   messages and has the option for messages to time out
-* Voice (direct conversation or phone)
-* SMS
+- Voice (direct conversation or phone)
+- SMS
 
 Contact us to get signal/phone number. If you want, we can initiate
 the SMS/Signal connection (and create the password)
@@ -233,14 +228,16 @@ the SMS/Signal connection (and create the password)
 ## File transfer
 
 Our prefered solution is that we send you a link so you can deliver
-data directly to our secure server.
-### Upload voucher
-We can provide you with a voucher/link that lets you upload data. 
+data directly to our secure server. The link will work unless your data already is on TSD. If so, see next section.
 
-### Download voucher
-If you have access to a service that lets us download data, we are
-happy to do that. Just make sure to give us necessary
-credentials/links.
+### Upload voucher
+We can provide you with a voucher/link that lets you upload
+data. Remember to make an encrypted archive/zip file (see See [How to
+send us data](#how-to-send-us-data) concerning encryption.)
+
+Please let us know rougly what the size of the file you will upload,
+some of these file can be really big - and we need to order more
+storage if you file is huge (>1TB).
 
 ### TSD 
 If you allready have your data on
@@ -263,6 +260,12 @@ you have at least 3 choices:
    sharing](https://www.uio.no/english/services/it/research/sensitive-data/use-tsd/directories-files/project-subproject/index.html)
    functionality. This might be overkill if you want to do just one
    transfer, and you might get charged for disk-space.
+
+
+### Download voucher
+If you have access to a service that lets us download data, we are
+happy to do that. Just make sure to give us necessary
+credentials/links.
 
 
 
