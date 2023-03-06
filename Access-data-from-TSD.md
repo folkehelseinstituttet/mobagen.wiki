@@ -34,7 +34,7 @@ help you install software you need on TSD - [Contact
 TSD](https://www.uio.no/english/services/it/research/sensitive-data/contact/)
 directly.
 
-The home of the [MoBa Genetic data](MoBa-Genetics-Wikipage) on TSD is
+The Linux home of the [MoBa Genetic data](MoBa-Genetics-Wikipage) on TSD is
 `/tsd/p229mobagenetics/data/durable` (windows users will want to mount
 up `\\ess01\p229mobagenetics\data\durable` note slash vs backslash). Furthermore, almost everybody
 will want to access the structure MOBAGENETICS-V1.
