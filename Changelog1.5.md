@@ -53,7 +53,7 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 
 ## February 2023
 ### Participant withdrawal
-22.7.22 See updated documentation on withdrawal [here](withdrawal) -
+23.2.23 See updated documentation on withdrawal [here](withdrawal) -
 The documentation also tells you how to identify the sets and which
 samples have been deleted - (104 samples were deleted this time)
 

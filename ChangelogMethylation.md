@@ -4,10 +4,12 @@ This page contains a history and to a certain degree a road map on
 # Table of contents <!-- :TOC_4_gh: -->
 - [Status](#status)
 - [Changelog](#changelog)
+  - [February 2023](#february-2023)
+    - [Participant withdrawal](#participant-withdrawal)
   - [August 2022](#august-2022)
     - [New set met010](#new-set-met010)
   - [July 2022](#july-2022)
-    - [Participant withdrawal](#participant-withdrawal)
+    - [Participant withdrawal](#participant-withdrawal-1)
   - [May 2022](#may-2022)
     - [New dataset met009 published](#new-dataset-met009-published)
   - [February 2022](#february-2022)
@@ -41,6 +43,11 @@ This page contains a history and to a certain degree a road map on
 TSD p229methylation is complete with respect to data returned to us. 
 
 # Changelog
+## February 2023
+### Participant withdrawal
+13.2.23 See updated documentation on withdrawal [here](withdrawal) -
+The documentation also tells you how to identify the sets and which
+samples have been deleted - (12 samples were deleted this time)
 
 ## August 2022
 ### New set met010
