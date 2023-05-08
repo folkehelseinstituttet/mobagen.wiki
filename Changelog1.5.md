@@ -2,6 +2,7 @@
 - [Status](#status)
 - [Changelog](#changelog)
   - [February 2023](#february-2023)
+    - [Participant withdrawal](#participant-withdrawal)
   - [July 2022](#july-2022)
     - [idatfiles/plink files removed from MobaGenetics 1.0](#idatfilesplink-files-removed-from-mobagenetics-10)
     -  [snpArray: Samples removed from all raw data sets](#snparray-samples-removed-from-all-raw-data-sets)
@@ -51,6 +52,7 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 # Changelog
 
 ## February 2023
+### Participant withdrawal
 22.7.22 See updated documentation on withdrawal [here](withdrawal) -
 The documentation also tells you how to identify the sets and which
 samples have been deleted - (104 samples were deleted this time)
