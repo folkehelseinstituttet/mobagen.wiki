@@ -167,7 +167,7 @@ The samplesheet contains (for now) a column called Best_run. This
 might be the result of a previous QC effort. 
 We might clean up the set later.
 
-Sample info: Singleton childs only, umbilical cord blood
+Sample info: Singleton childs only, umbilical cord blood.
 
 Warning: 
 - As of 14.7.22 there are duplicates in this set, this will be cleaned up. 
