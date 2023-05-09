@@ -171,7 +171,9 @@ Sample info: Singleton childs only, umbilical cord blood
 
 Warning: 
 - As of 14.7.22 there are duplicates in this set, this will be cleaned up. 
-- Discovered 8.5.23 Some of the samples (19) are from non-MoBa adults (lab-controls) and must be removed. The QC assumes only cord-blood, but this is not the case for these 19 samples. 
+- Discovered 8.5.23 Some of the samples (19) are from non-MoBa adults
+  (lab-controls) and must be removed. The QC assumes only cord-blood,
+  but this is not the case for these 19 samples.
 
 ## met003
 - NIPH reference of the project: PDB1152/Biobankretrieval 555/556
