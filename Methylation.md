@@ -12,6 +12,7 @@
       - [Sample-sheets](#sample-sheets)
 - [Individual datasets](#individual-datasets)
   - [met001](#met001)
+    - [Special considerations](#special-considerations)
   - [met002](#met002)
   - [met003](#met003)
   - [met004](#met004)
@@ -149,6 +150,12 @@ The set contains control-samples as well as samples with errors. Check
  later.
 
 Sample info: Singleton childs only, umbilical cord blood
+
+### Special considerations
+Whenever this data-set is used, the project is responsible for
+inviting Stephanie London (london2@niehs.nih.gov) at the National
+Institute of Environmental Health Sciences (NIEHS) as a project
+member.
 
 Warning: As of 14.7.22 there are duplicates in this set, this will be cleaned up. 
 
