@@ -8,7 +8,7 @@ This page contains a history and to a certain degree a road map on
     - [met011 + info on met010](#met011--info-on-met010)
   - [February 2023](#february-2023)
     - [Participant withdrawal](#participant-withdrawal)
-  - [Septemeber 2022](#septemeber-2022)
+  - [September 2022](#september-2022)
     - [QC if  met010 available](#qc-if--met010-available)
   - [August 2022](#august-2022)
     - [New set met010](#new-set-met010)
@@ -49,20 +49,20 @@ TSD p229methylation is complete with respect to data returned to us.
 # Changelog
 ## October 2023
 ### met011 + info on met010
-[met010](Methylation#met011) has now had it's raw data published.
+05.10.23 [met011](Methylation#met011) has now had it's raw data published.
 
 [met010](Methylation#met010) has had it's QC published but the
 changelog was not updated. See a separate entry on September 2022.
 
 ## February 2023
 ### Participant withdrawal
-13.2.23 See updated documentation on withdrawal [here](withdrawal) -
+13.02.23 See updated documentation on withdrawal [here](withdrawal) -
 The documentation also tells you how to identify the sets and which
 samples have been deleted - (12 samples were deleted this time)
 
-## Septemeber 2022
+## September 2022
 ### QC if  met010 available
-[met010](Methylation#met010) has now had it's QC results published.
+02.09.22 [met010](Methylation#met010) has now had it's QC results published.
 
 QC documentation is now found on
 [MethylationQC](MethylationQC) - and the contents has been
