@@ -22,6 +22,7 @@
   - [met008](#met008)
   - [met009](#met009)
   - [met010](#met010)
+  - [met011](#met011)
 
 # Introduction
 This page is about methylation data (raw data and QC results) are found on
@@ -273,8 +274,6 @@ Sample info: Triads with [k1/k2/m](sampleTypes) blood for parents,
 umbilical cord blood for childs
 
 ## met010
-For now this is a teaser - data has not been received nor QC'ed
-
 - NIPH reference of the project: PDB2240/Biobankretrieval 2715
 - Project lead: Robert Lyle
 - Processed by lab: Life and Brain Laboratory, Bonn, Germany
@@ -285,9 +284,16 @@ For now this is a teaser - data has not been received nor QC'ed
 
 Sample info: Children only, umbilical cord blood
 
-Note: Upon visual inspection of PCA clustring during QC steps ([step
-3](MethylationQC#step-3---pca-plotboxplots-of-control-probes)), one
-chip containing 8 samples showed deviant clustering, indicating a
-potential performance problem with that particular chip.  We might
-later document this better when we get more details in further steps
-of the QC.
+## met011
+- NIPH reference of the project: PDB3245/Biobankretrieval 4069
+- Project lead: Per Magnus
+- Processed by lab: Life and Brain Laboratory, Bonn, Germany
+- Chip used: Illumina Infinium  Human Methylation EPIC-8v2-0_A1
+- Date scanned: 2023.07.06
+- Original number of samples: 109 (children) - should have been 110?
+- Selection criteria: Leukemia (55 children that later developped/55 without)
+
+Sample info: Children only, umbilical cord blood
+
+Note that as of 5.10.2023, only raw data is available. This is due to
+the quite new EPICv2 chip that we have not developed a QC for.
