@@ -1,6 +1,7 @@
 #### Table of contents <!-- :TOC_4: -->
 - [Status](#status)
 - [Changelog](#changelog)
+  - [December 2023](#december-2023)
   - [February 2023](#february-2023)
     - [Participant withdrawal](#participant-withdrawal)
   - [July 2022](#july-2022)
@@ -50,6 +51,12 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 [individual datasets](MobaGenetics1.5#individual-datasets) for more details.
 
 # Changelog
+
+## December 2023
+6.12.23 See updated documentation on withdrawal [here](withdrawal) -
+Note that from now, the latest deletion file (snpDeletions231204.csv)
+contains the date of when previous samples were deleted: You only need
+to check the newest one.
 
 ## February 2023
 ### Participant withdrawal

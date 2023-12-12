@@ -26,7 +26,7 @@ deleted?](#what-samples-have-beenwill-be-deleted)
 
 # Sample deletion
 ## Common for all modalities
-All samples (identified by SentrixId) are from individuals that have
+All samples (identified by SentrixId_well) are from individuals that have
 asked to have their data deleted from MoBa.
 
 ### What samples have been/will be deleted?
@@ -34,9 +34,10 @@ You will find one or more files on a TSD directories called
 `Datasets/withdrawal` - this would be a sub-directory of the modality
 (p229mobagenetics or p229methylation) Every time we delete, we publish
 an (accumulated) list of deleted samples in a file named
-`modalityDeletionsyymmdd.csv`. The file contains the SentrixID as
-well has what set they were part of.
-
+`modalityDeletionsyymmdd.csv`. The file contains 
+- Name of the set
+- Sample id as SentrixID_well
+- Approximate delete date (could be up to 10 days later)
 
 ## Methylation
 ### What do we delete
