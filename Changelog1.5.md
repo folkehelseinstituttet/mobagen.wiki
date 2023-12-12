@@ -59,6 +59,7 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 Note that from now, the latest deletion file (snpDeletions231204.csv)
 contains the date of when previous samples were deleted: You only need
 to check the newest one.
+118 samples were deleted.
 
 ## February 2023
 ### Participant withdrawal
