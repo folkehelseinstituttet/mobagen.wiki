@@ -2,8 +2,9 @@
 - [Status](#status)
 - [Changelog](#changelog)
   - [December 2023](#december-2023)
-  - [February 2023](#february-2023)
     - [Participant withdrawal](#participant-withdrawal)
+  - [February 2023](#february-2023)
+    - [Participant withdrawal](#participant-withdrawal-1)
   - [July 2022](#july-2022)
     - [idatfiles/plink files removed from MobaGenetics 1.0](#idatfilesplink-files-removed-from-mobagenetics-10)
     -  [snpArray: Samples removed from all raw data sets](#snparray-samples-removed-from-all-raw-data-sets)
@@ -53,6 +54,7 @@ NORMENT project has gentotyped since 2019 (all of it by deCODE). See
 # Changelog
 
 ## December 2023
+### Participant withdrawal
 6.12.23 See updated documentation on withdrawal [here](withdrawal) -
 Note that from now, the latest deletion file (snpDeletions231204.csv)
 contains the date of when previous samples were deleted: You only need
